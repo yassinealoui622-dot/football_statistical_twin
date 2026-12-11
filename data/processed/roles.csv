@@ -1,0 +1,1788 @@
+uid,sofascore_id,Season,Player,Position,Role,role_source,role_confidence
+151545-2526,151545,2025/26,Virgil van Dijk,Defender,Centre-back,Sofascore,1.0
+786175-2425,786175,2024/25,Federico Baschirotto,Defender,Centre-back,Sofascore,1.0
+958916-2425,958916,2024/25,Nathan Collins,Defender,Centre-back,Sofascore,1.0
+848287-2425,848287,2024/25,Evan Ndicka,Defender,Centre-back,Sofascore (main role chosen by model),0.87
+927083-2425,927083,2024/25,Bryan Mbeumo,Attacker,Winger,Sofascore (main role chosen by model),0.85
+927361-2526,927361,2025/26,James Garner,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.59
+332155-2425,332155,2024/25,Amir Rrahmani,Defender,Centre-back,Sofascore,1.0
+552884-2526,552884,2025/26,Jarrod Bowen,Midfielder,Winger,Sofascore (main role chosen by model),0.94
+999028-2526,999028,2025/26,Adrien Truffert,Defender,Full-back,Sofascore (main role chosen by model),0.97
+159665-2425,159665,2024/25,Mohamed Salah,Midfielder,Winger,Sofascore,1.0
+836168-2526,836168,2025/26,Nikola Milenković,Defender,Centre-back,Sofascore,1.0
+987650-2425,987650,2024/25,Moisés Caicedo,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.61
+894474-2425,894474,2024/25,Max Kilman,Defender,Centre-back,Model,0.92
+1097425-2425,1097425,2024/25,Miloš Kerkez,Defender,Full-back,Sofascore,1.0
+994546-2526,994546,2025/26,Elliot Anderson,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.54
+151545-2425,151545,2024/25,Virgil van Dijk,Defender,Centre-back,Sofascore,1.0
+153257-2425,153257,2024/25,Giovanni Di Lorenzo,Defender,Full-back,Sofascore (main role chosen by model),0.9
+836168-2425,836168,2024/25,Nikola Milenković,Defender,Centre-back,Sofascore,1.0
+145188-2526,145188,2025/26,James Tarkowski,Defender,Centre-back,Sofascore,1.0
+99090-2425,99090,2024/25,Dan Burn,Defender,Centre-back,Sofascore (main role chosen by model),0.93
+88528-2425,88528,2024/25,Florian Lejeune,Defender,Centre-back,Sofascore,1.0
+830659-2526,830659,2025/26,Marcos Senesi,Defender,Centre-back,Sofascore,1.0
+948261-2526,948261,2025/26,Morgan Rogers,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.76
+1016907-2526,1016907,2025/26,Igor Thiago,Attacker,Striker,Sofascore,1.0
+965330-2526,965330,2025/26,Pierre Kalulu,Defender,Full-back,Sofascore (main role chosen by model),0.72
+866469-2425,866469,2024/25,Bruno Guimarães,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.59
+964994-2425,964994,2024/25,Joško Gvardiol,Defender,Full-back,Model,0.87
+852404-2425,852404,2024/25,Mattéo Guendouzi,Midfielder,Box-to-box midfielder,Model,0.54
+811629-2526,811629,2025/26,Luis Milla,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.58
+1137431-2526,1137431,2025/26,Michael Kayode,Defender,Full-back,Sofascore,1.0
+1067582-2425,1067582,2024/25,Enzo Boyomo,Defender,Centre-back,Sofascore,1.0
+988275-2526,988275,2025/26,Tyrick Mitchell,Midfielder,Winger,Sofascore,1.0
+896073-2526,896073,2025/26,Nahuel Tenaglia,Defender,Centre-back,Sofascore (main role chosen by model),0.53
+870360-2425,870360,2024/25,Daniel Muñoz,Midfielder,Winger,Sofascore,1.0
+869856-2526,869856,2025/26,Dominik Szoboszlai,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.46
+88528-2526,88528,2025/26,Florian Lejeune,Defender,Centre-back,Sofascore,1.0
+1651825-2526,1651825,2025/26,Tiago Gabriel,Defender,Centre-back,Sofascore,1.0
+889785-2526,889785,2025/26,Johan Vásquez,Defender,Centre-back,Sofascore (main role chosen by model),0.62
+115516-2425,115516,2024/25,Remo Freuler,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.57
+841977-2526,841977,2025/26,Ylber Ramadani,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.55
+962012-2526,962012,2025/26,Jan Paul van Hecke,Defender,Centre-back,Sofascore,1.0
+807116-2425,807116,2024/25,Antonio Raíllo,Defender,Centre-back,Sofascore,1.0
+934354-2425,934354,2024/25,Antoine Semenyo,Midfielder,Winger,Sofascore,1.0
+927356-2526,927356,2025/26,Neco Williams,Defender,Full-back,Sofascore (main role chosen by model),0.69
+934354-2526,934354,2025/26,Antoine Semenyo,Midfielder,Winger,Sofascore,1.0
+982780-2425,982780,2024/25,Cole Palmer,Midfielder,Attacking midfielder,Sofascore,1.0
+1396048-2526,1396048,2025/26,Carlos Romero,Defender,Full-back,Sofascore,1.0
+1199282-2425,1199282,2024/25,Murillo,Defender,Centre-back,Sofascore (main role chosen by model),0.66
+949707-2526,949707,2025/26,Juan Iglesias,Defender,Full-back,Sofascore,1.0
+848355-2425,848355,2024/25,Angeliño,Midfielder,Full-back,Model,0.56
+904897-2425,904897,2024/25,Ryan Gravenberch,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.51
+803174-2425,803174,2024/25,Antonee Robinson,Defender,Full-back,Model,0.99
+286167-2526,286167,2025/26,Aleix Febas,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.52
+1064026-2425,1064026,2024/25,Omar El Hilali,Defender,Full-back,Sofascore,1.0
+863653-2425,863653,2024/25,Aaron Wan-Bissaka,Defender,Full-back,Sofascore (main role chosen by model),0.91
+227894-2526,227894,2025/26,Jesper Karlström,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.57
+877994-2526,877994,2025/26,Marc Guéhi,Defender,Centre-back,Sofascore (main role chosen by model),0.71
+996911-2425,996911,2024/25,Levi Colwill,Defender,Centre-back,Model,0.89
+611210-2425,611210,2024/25,Gianluca Mancini,Defender,Centre-back,Sofascore (main role chosen by model),0.57
+822518-2526,822518,2025/26,Dodô,Defender,Full-back,Sofascore (main role chosen by model),0.51
+1485300-2526,1485300,2025/26,Vitor Reis,Defender,Centre-back,Sofascore,1.0
+310874-2526,310874,2025/26,Vedat Muriqi,Attacker,Striker,Sofascore,1.0
+825844-2526,825844,2025/26,Ferdi Kadıoğlu,Defender,Full-back,Sofascore,1.0
+893549-2425,893549,2024/25,Tijjani Reijnders,Midfielder,Attacking midfielder,Model,0.5
+948261-2425,948261,2024/25,Morgan Rogers,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.6
+931278-2425,931278,2024/25,Rayan Aït-Nouri,Defender,Full-back,Model,0.99
+856719-2425,856719,2024/25,Dara O'Shea,Defender,Centre-back,Model,0.84
+847097-2526,847097,2025/26,Ethan Ampadu,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.63
+974505-2526,974505,2025/26,Enzo Fernández,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.36
+822518-2425,822518,2024/25,Dodô,Defender,Winger,Sofascore (main role chosen by model),0.54
+879674-2425,879674,2024/25,Maxence Lacroix,Defender,Centre-back,Sofascore,1.0
+855832-2526,855832,2025/26,Antonio Blanco,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.74
+1023567-2425,1023567,2024/25,Ilya Zabarnyi,Defender,Centre-back,Sofascore,1.0
+865912-2526,865912,2025/26,Morgan Gibbs-White,Midfielder,Attacking midfielder,Sofascore,1.0
+918440-2425,918440,2024/25,Morten Frendrup,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.64
+186855-2526,186855,2025/26,Bryan Cristante,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.54
+988275-2425,988275,2024/25,Tyrick Mitchell,Midfielder,Winger,Sofascore,1.0
+826215-2526,826215,2025/26,Ibrahima Konaté,Defender,Centre-back,Sofascore,1.0
+856714-2526,856714,2025/26,Declan Rice,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.56
+823631-2425,823631,2024/25,Dodi Lukebakio,Midfielder,Winger,Model,0.98
+1084399-2425,1084399,2024/25,Carlos Vicente,Midfielder,Winger,Model,0.94
+1089453-2526,1089453,2025/26,Saúl Coco,Defender,Centre-back,Sofascore (main role chosen by model),0.77
+918440-2526,918440,2025/26,Morten Frendrup,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.75
+797286-2425,797286,2024/25,Aarón Martín,Midfielder,Full-back,Sofascore (main role chosen by model),0.79
+879674-2526,879674,2025/26,Maxence Lacroix,Defender,Centre-back,Sofascore,1.0
+876643-2425,876643,2024/25,Vitaliy Mykolenko,Defender,Full-back,Sofascore,1.0
+1397736-2526,1397736,2025/26,Marco Palestra,Midfielder,Winger,Sofascore (main role chosen by model),0.85
+893998-2425,893998,2024/25,Luca Ranieri,Defender,Centre-back,Sofascore (main role chosen by model),0.86
+900792-2425,900792,2024/25,Alejandro Catena,Defender,Centre-back,Sofascore,1.0
+900792-2526,900792,2025/26,Alejandro Catena,Defender,Centre-back,Sofascore,1.0
+106337-2425,106337,2024/25,Idrissa Gana Gueye,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.6
+839156-2425,839156,2024/25,Nikola Krstović,Attacker,Striker,Sofascore,1.0
+965031-2425,965031,2024/25,Andrei Rațiu,Defender,Full-back,Sofascore,1.0
+288205-2526,288205,2025/26,Bruno Fernandes,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.48
+611210-2526,611210,2025/26,Gianluca Mancini,Defender,Full-back,Sofascore (main role chosen by model),0.55
+254429-2526,254429,2025/26,Patrick Mainka,Defender,Centre-back,Sofascore,1.0
+569784-2526,569784,2025/26,Maximilian Eggestein,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.53
+363042-2526,363042,2025/26,Jordan Lefort,Defender,Centre-back,Sofascore,1.0
+830803-2526,830803,2025/26,Danilho Doekhi,Defender,Centre-back,Sofascore (main role chosen by model),0.85
+363042-2425,363042,2024/25,Jordan Lefort,Defender,Centre-back,Sofascore,1.0
+877994-2425,877994,2024/25,Marc Guéhi,Defender,Centre-back,Sofascore (main role chosen by model),0.78
+254429-2425,254429,2024/25,Patrick Mainka,Defender,Centre-back,Sofascore,1.0
+1028307-2526,1028307,2025/26,Kaishu Sano,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.52
+100389-2425,100389,2024/25,Marten de Roon,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.54
+945616-2526,945616,2025/26,Antonino Gallo,Defender,Full-back,Sofascore,1.0
+357596-2526,357596,2025/26,Nikola Vlašić,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.63
+1028307-2425,1028307,2024/25,Kaishu Sano,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.53
+889785-2425,889785,2024/25,Johan Vásquez,Defender,Centre-back,Sofascore (main role chosen by model),0.81
+941168-2425,941168,2024/25,William Saliba,Defender,Centre-back,Sofascore,1.0
+827679-2526,827679,2025/26,Ezri Konsa,Defender,Centre-back,Sofascore,1.0
+831808-2425,831808,2024/25,Federico Valverde,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.5
+331737-2425,331737,2024/25,Youri Tielemans,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.55
+976141-2526,976141,2025/26,Jon Moncayola,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.55
+996928-2425,996928,2024/25,César Tárrega,Defender,Centre-back,Sofascore,1.0
+1142562-2526,1142562,2025/26,Mateus Fernandes,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.93
+288205-2425,288205,2024/25,Bruno Fernandes,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.36
+833956-2526,833956,2025/26,Matty Cash,Defender,Full-back,Sofascore,1.0
+801263-2526,801263,2025/26,Jakub Kamiński,Midfielder,Winger,Sofascore,1.0
+138024-2526,138024,2025/26,Vladimír Coufal,Defender,Full-back,Sofascore (main role chosen by model),0.72
+898815-2425,898815,2024/25,Sam Beukema,Defender,Centre-back,Model,0.86
+363860-2526,363860,2025/26,Manuel Locatelli,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.56
+787827-2526,787827,2025/26,Matthieu Udol,Midfielder,Winger,Sofascore (main role chosen by model),0.7
+966837-2526,966837,2025/26,Martín Zubimendi,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.5
+1110136-2526,1110136,2025/26,Mandela Keita,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.7
+865167-2526,865167,2025/26,Lloyd Kelly,Defender,Centre-back,Sofascore (main role chosen by model),0.83
+904897-2526,904897,2025/26,Ryan Gravenberch,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.52
+352770-2425,352770,2024/25,Alex Iwobi,Midfielder,Winger,Sofascore (main role chosen by model),0.92
+794939-2425,794939,2024/25,Marc Cucurella,Defender,Full-back,Sofascore,1.0
+830127-2526,830127,2025/26,Romano Schmid,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.94
+891511-2425,891511,2024/25,Javi Puado,Midfielder,Attacking midfielder,Model,0.59
+985329-2425,985329,2024/25,Aimar Oroz,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.62
+552884-2425,552884,2024/25,Jarrod Bowen,Midfielder,Striker,Sofascore (main role chosen by model),0.73
+548188-2425,548188,2024/25,Lewis Cook,Midfielder,Full-back,Model,0.55
+805137-2425,805137,2024/25,Omar Alderete,Defender,Centre-back,Sofascore,1.0
+50480-2425,50480,2024/25,Chris Wood,Attacker,Striker,Model,0.99
+893642-2425,893642,2024/25,Marash Kumbulla,Defender,Centre-back,Model,0.9
+253469-2425,253469,2024/25,Hauke Wahl,Defender,Centre-back,Sofascore (main role chosen by model),0.72
+227672-2425,227672,2024/25,Jonathan Tah,Defender,Centre-back,Sofascore,1.0
+830803-2425,830803,2024/25,Danilho Doekhi,Defender,Centre-back,Sofascore (main role chosen by model),0.78
+282229-2526,282229,2025/26,Nico Elvedi,Defender,Centre-back,Sofascore,1.0
+37318-2425,37318,2024/25,Ante Budimir,Attacker,Striker,Sofascore,1.0
+1014286-2526,1014286,2025/26,Malick Thiaw,Defender,Centre-back,Sofascore,1.0
+886930-2425,886930,2024/25,Jaka Bijol,Defender,Centre-back,Sofascore,1.0
+377234-2425,377234,2024/25,Sergio González,Defender,Centre-back,Model,0.87
+187313-2425,187313,2024/25,Lucas Torró,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.6
+966837-2425,966837,2024/25,Martín Zubimendi,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.57
+892979-2526,892979,2025/26,Oumar Solet,Defender,Centre-back,Sofascore (main role chosen by model),0.57
+962012-2425,962012,2024/25,Jan Paul van Hecke,Defender,Centre-back,Sofascore,1.0
+839956-2526,839956,2025/26,Erling Haaland,Attacker,Striker,Sofascore,1.0
+986245-2425,986245,2024/25,Sergi Cardona,Defender,Full-back,Sofascore,1.0
+1015240-2425,1015240,2024/25,José Ángel Carmona,Defender,Full-back,Sofascore,1.0
+37318-2526,37318,2025/26,Ante Budimir,Attacker,Striker,Sofascore,1.0
+988672-2526,988672,2025/26,David Affengruber,Defender,Centre-back,Sofascore,1.0
+136924-2526,136924,2025/26,Willi Orbán,Defender,Centre-back,Sofascore,1.0
+1001458-2526,1001458,2025/26,Issa Soumaré,Attacker,Striker,Sofascore (main role chosen by model),0.91
+928103-2425,928103,2024/25,Enrico Delprato,Defender,Centre-back,Sofascore (main role chosen by model),0.66
+974505-2425,974505,2024/25,Enzo Fernández,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.39
+146853-2425,146853,2024/25,Jeffrey Gouweleeuw,Defender,Centre-back,Model,0.82
+984014-2526,984014,2025/26,Enzo Le Fée,Midfielder,Winger,Sofascore (main role chosen by model),0.48
+879346-2425,879346,2024/25,Scott McTominay,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.59
+101882-2425,101882,2024/25,Fabian Schär,Defender,Centre-back,Model,0.63
+836675-2526,836675,2025/26,Pascal Struijk,Defender,Centre-back,Sofascore (main role chosen by model),0.87
+827679-2425,827679,2024/25,Ezri Konsa,Defender,Centre-back,Sofascore,1.0
+805123-2425,805123,2024/25,Yoane Wissa,Attacker,Striker,Model,0.72
+1050692-2425,1050692,2024/25,Diego Coppola,Defender,Centre-back,Model,0.89
+907072-2425,907072,2024/25,Mikkel Damsgaard,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.65
+826203-2526,826203,2025/26,Malang Sarr,Defender,Centre-back,Sofascore (main role chosen by model),0.8
+145188-2425,145188,2024/25,James Tarkowski,Defender,Centre-back,Sofascore,1.0
+896073-2425,896073,2024/25,Nahuel Tenaglia,Defender,Full-back,Sofascore (main role chosen by model),0.9
+1142562-2425,1142562,2024/25,Mateus Fernandes,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.58
+826643-2425,826643,2024/25,Kylian Mbappé,Attacker,Striker,Sofascore,1.0
+793167-2526,793167,2025/26,Sander Berge,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.58
+117777-2526,117777,2025/26,Granit Xhaka,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.55
+850891-2526,850891,2025/26,Michel Aebischer,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.77
+992587-2425,992587,2024/25,Pedri,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.6
+117777-2425,117777,2024/25,Granit Xhaka,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.51
+331209-2526,331209,2025/26,Bernardo Silva,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.48
+237068-2425,237068,2024/25,Julian Weigl,Midfielder,Defensive midfielder,Model,0.61
+946888-2425,946888,2024/25,Éderson,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.65
+979820-2425,979820,2024/25,Philipp Treu,Defender,Full-back,Sofascore (main role chosen by model),0.69
+362682-2526,362682,2025/26,Joachim Andersen,Defender,Centre-back,Sofascore,1.0
+1171451-2526,1171451,2025/26,Nico Paz,Midfielder,Attacking midfielder,Sofascore,1.0
+799046-2526,799046,2025/26,Waldemar Anton,Defender,Centre-back,Sofascore (main role chosen by model),0.85
+1064305-2526,1064305,2025/26,Nicolai Remberg,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.69
+580642-2526,580642,2025/26,Haris Belkebla,Midfielder,Defensive midfielder,Sofascore,1.0
+811629-2425,811629,2024/25,Luis Milla,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.52
+962710-2526,962710,2025/26,Germán Valera,Midfielder,Winger,Sofascore,1.0
+790965-2425,790965,2024/25,Ritsu Doan,Midfielder,Winger,Sofascore,1.0
+876259-2425,876259,2024/25,Hans Nicolussi Caviglia,Midfielder,Defensive midfielder,Model,0.48
+78893-2425,78893,2024/25,Romelu Lukaku,Attacker,Striker,Model,0.96
+965893-2526,965893,2025/26,Strahinja Pavlović,Defender,Centre-back,Sofascore (main role chosen by model),0.65
+81992-2425,81992,2024/25,Leandro Cabrera,Defender,Centre-back,Sofascore,1.0
+138150-2425,138150,2024/25,Mitchell Weiser,Midfielder,Winger,Model,0.5
+900433-2425,900433,2024/25,Luis Rioja,Midfielder,Winger,Sofascore,1.0
+945122-2526,945122,2025/26,Matheus Nunes,Defender,Full-back,Sofascore,1.0
+1154611-2425,1154611,2024/25,Valentin Atangana Edoa,Midfielder,Defensive midfielder,Model,0.32
+816763-2526,816763,2025/26,Pablo Fornals,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.5
+1402912-2425,1402912,2024/25,Lamine Yamal,Midfielder,Winger,Sofascore,1.0
+826198-2425,826198,2024/25,Andrea Pinamonti,Attacker,Striker,Sofascore,1.0
+1104986-2526,1104986,2025/26,Alex Scott,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.51
+787941-2425,787941,2024/25,Frank Anguissa,Midfielder,Box-to-box midfielder,Model,0.5
+1105779-2425,1105779,2024/25,Andrey Santos,Midfielder,Defensive midfielder,Model,0.66
+569784-2425,569784,2024/25,Maximilian Eggestein,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.53
+555386-2526,555386,2025/26,Ollie Watkins,Attacker,Striker,Sofascore,1.0
+847030-2425,847030,2024/25,Noussair Mazraoui,Defender,Full-back,Model,0.74
+945830-2425,945830,2024/25,Himad Abdelli,Midfielder,Attacking midfielder,Model,0.34
+1089453-2425,1089453,2024/25,Saúl Coco,Defender,Centre-back,Sofascore (main role chosen by model),0.84
+259117-2425,259117,2024/25,Joshua Kimmich,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.57
+831005-2425,831005,2024/25,Raphinha,Midfielder,Winger,Model,0.93
+115365-2526,115365,2025/26,Lewis Dunk,Defender,Centre-back,Sofascore,1.0
+980634-2425,980634,2024/25,Tino Livramento,Defender,Full-back,Model,0.96
+881931-2526,881931,2025/26,Weston McKennie,Midfielder,Winger,Sofascore (main role chosen by model),0.68
+363860-2425,363860,2024/25,Manuel Locatelli,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.59
+830127-2425,830127,2024/25,Romano Schmid,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.78
+1149011-2526,1149011,2025/26,Kenan Yıldız,Attacker,Winger,Sofascore (main role chosen by model),0.6
+1493305-2526,1493305,2025/26,Leon Avdullahu,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.64
+930189-2425,930189,2024/25,Samuele Ricci,Midfielder,Defensive midfielder,Model,0.49
+152813-2526,152813,2025/26,Clinton Mata,Defender,Centre-back,Sofascore,1.0
+142259-2526,142259,2025/26,Matthias Ginter,Defender,Centre-back,Sofascore,1.0
+1118177-2526,1118177,2025/26,Tarik Muharemović,Defender,Centre-back,Sofascore,1.0
+581302-2526,581302,2025/26,Robin Koch,Defender,Centre-back,Sofascore,1.0
+1151803-2526,1151803,2025/26,Kévin Danois,Midfielder,Defensive midfielder,Sofascore,1.0
+149479-2526,149479,2025/26,Rani Khedira,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.56
+856714-2425,856714,2024/25,Declan Rice,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.74
+542038-2425,542038,2024/25,Eric Smith,Defender,Defensive midfielder,Sofascore (main role chosen by model),0.5
+135256-2425,135256,2024/25,Christian Nørgaard,Midfielder,Defensive midfielder,Model,0.54
+235672-2425,235672,2024/25,Matteo Politano,Midfielder,Winger,Sofascore,1.0
+980637-2425,980637,2024/25,Taylor Harwood-Bellis,Defender,Centre-back,Model,0.84
+931844-2526,931844,2025/26,Chris Richards,Defender,Centre-back,Sofascore (main role chosen by model),0.8
+868812-2526,868812,2025/26,Vinícius Júnior,Attacker,Winger,Sofascore (main role chosen by model),0.65
+350560-2425,350560,2024/25,Diego Rico,Defender,Full-back,Sofascore,1.0
+343971-2526,343971,2025/26,Ludovic Ajorque,Attacker,Striker,Sofascore,1.0
+865912-2425,865912,2024/25,Morgan Gibbs-White,Midfielder,Attacking midfielder,Sofascore,1.0
+15466-2526,15466,2025/26,Luka Modrić,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.52
+383560-2526,383560,2025/26,Manuel Akanji,Defender,Centre-back,Sofascore (main role chosen by model),0.81
+942116-2425,942116,2024/25,Mason Greenwood,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.79
+843200-2425,843200,2024/25,Diogo Dalot,Defender,Full-back,Sofascore (main role chosen by model),0.88
+860461-2526,860461,2025/26,Robin Fellhauer,Midfielder,Winger,Sofascore (main role chosen by model),0.86
+965031-2526,965031,2025/26,Andrei Rațiu,Defender,Full-back,Sofascore,1.0
+316148-2425,316148,2024/25,Thomas Partey,Midfielder,Defensive midfielder,Model,0.59
+987650-2526,987650,2025/26,Moisés Caicedo,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.81
+805137-2526,805137,2025/26,Omar Alderete,Defender,Centre-back,Sofascore,1.0
+913654-2526,913654,2025/26,Pedro Porro,Defender,Full-back,Sofascore,1.0
+901891-2526,901891,2025/26,Alexis Saelemaekers,Midfielder,Winger,Sofascore,1.0
+917048-2526,917048,2025/26,Andrea Cambiaso,Midfielder,Winger,Sofascore (main role chosen by model),0.56
+879346-2526,879346,2025/26,Scott McTominay,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.62
+141080-2526,141080,2025/26,Kenny Lala,Defender,Full-back,Sofascore,1.0
+790989-2425,790989,2024/25,Ko Itakura,Defender,Centre-back,Model,0.87
+825956-2526,825956,2025/26,Christoph Baumgartner,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.74
+964153-2526,964153,2025/26,Adam Obert,Defender,Full-back,Sofascore (main role chosen by model),0.72
+780014-2526,780014,2025/26,Nordi Mukiele,Defender,Full-back,Sofascore (main role chosen by model),0.9
+914309-2526,914309,2025/26,Iliman Ndiaye,Midfielder,Winger,Sofascore,1.0
+999070-2425,999070,2024/25,Matthis Abline,Attacker,Striker,Sofascore (main role chosen by model),0.96
+826134-2526,826134,2025/26,Trevoh Chalobah,Defender,Centre-back,Sofascore (main role chosen by model),0.9
+927005-2526,927005,2025/26,Lassine Sinayoko,Attacker,Striker,Sofascore,1.0
+44864-2425,44864,2024/25,Daley Blind,Defender,Full-back,Sofascore (main role chosen by model),0.65
+67647-2425,67647,2024/25,Andrej Kramarić,Attacker,Attacking midfielder,Sofascore,1.0
+976396-2526,976396,2025/26,Joris Chotard,Midfielder,Defensive midfielder,Sofascore,1.0
+576266-2425,576266,2024/25,Philipp Lienhart,Defender,Centre-back,Model,0.8
+69408-2526,69408,2025/26,Marcos Alonso,Defender,Centre-back,Sofascore (main role chosen by model),0.75
+110783-2425,110783,2024/25,Sergi Darder,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.55
+287887-2425,287887,2024/25,Gautier Lloris,Defender,Centre-back,Sofascore (main role chosen by model),0.91
+823941-2425,823941,2024/25,Alexander Isak,Attacker,Striker,Model,0.93
+962408-2425,962408,2024/25,Bafodé Diakité,Defender,Centre-back,Model,0.94
+1035996-2526,1035996,2025/26,André,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.75
+300522-2425,300522,2024/25,Martin Valjent,Defender,Centre-back,Sofascore,1.0
+999028-2425,999028,2024/25,Adrien Truffert,Defender,Full-back,Sofascore (main role chosen by model),0.64
+924378-2526,924378,2025/26,Sepp van den Berg,Defender,Centre-back,Sofascore,1.0
+377302-2425,377302,2024/25,Georgios Kyriakopoulos,Defender,Full-back,Model,0.99
+921369-2425,921369,2024/25,Zuriko Davitashvili,Attacker,Attacking midfielder,Model,0.54
+758168-2526,758168,2025/26,Moussa Niakhaté,Defender,Centre-back,Sofascore,1.0
+826171-2526,826171,2025/26,Senne Lynen,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.72
+1134351-2526,1134351,2025/26,Ismael Koné,Midfielder,Box-to-box midfielder,Sofascore,1.0
+862967-2526,862967,2025/26,Cody Gakpo,Midfielder,Winger,Sofascore,1.0
+869792-2526,869792,2025/26,Gabriel Magalhães,Defender,Centre-back,Sofascore,1.0
+901882-2526,901882,2025/26,Angelo Stiller,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.53
+911848-2526,911848,2025/26,Lucas Da Cunha,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.58
+1086286-2526,1086286,2025/26,Máximo Perrone,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.71
+831808-2526,831808,2025/26,Federico Valverde,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.59
+581314-2526,581314,2025/26,Valentin Rongier,Midfielder,Defensive midfielder,Sofascore,1.0
+826171-2425,826171,2024/25,Senne Lynen,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.73
+855835-2425,855835,2024/25,Sergio Gómez,Defender,Winger,Sofascore (main role chosen by model),0.76
+901882-2425,901882,2024/25,Angelo Stiller,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.55
+1403348-2526,1403348,2025/26,Jacobo Ramón,Defender,Centre-back,Sofascore,1.0
+994546-2425,994546,2024/25,Elliot Anderson,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.58
+228981-2425,228981,2024/25,Tim Kleindienst,Attacker,Striker,Model,0.99
+965828-2425,965828,2024/25,Mario Gila,Defender,Centre-back,Sofascore,1.0
+859773-2425,859773,2024/25,Óscar Mingueza,Midfielder,Winger,Sofascore,1.0
+839956-2425,839956,2024/25,Erling Haaland,Attacker,Striker,Sofascore,1.0
+895576-2526,895576,2025/26,Marcus Tavernier,Midfielder,Winger,Sofascore,1.0
+876214-2526,876214,2025/26,Eric García,Defender,Centre-back,Sofascore (main role chosen by model),0.39
+893008-2526,893008,2025/26,Zeki Çelik,Defender,Full-back,Sofascore (main role chosen by model),0.74
+937324-2425,937324,2024/25,Nicolò Rovella,Midfielder,Defensive midfielder,Model,0.75
+208988-2425,208988,2024/25,Pablo Marí,Defender,Centre-back,Model,0.89
+758168-2425,758168,2024/25,Moussa Niakhaté,Defender,Centre-back,Sofascore,1.0
+831253-2526,831253,2025/26,Toni Martínez,Attacker,Striker,Sofascore,1.0
+845286-2425,845286,2024/25,Ismaïla Sarr,Attacker,Winger,Sofascore (main role chosen by model),0.89
+1049538-2526,1049538,2025/26,Ousmane Camara,Defender,Centre-back,Sofascore,1.0
+982319-2526,982319,2025/26,Moustapha Mbow,Defender,Centre-back,Sofascore,1.0
+1002033-2425,1002033,2024/25,Guéla Doué,Defender,Full-back,Sofascore (main role chosen by model),0.77
+149593-2526,149593,2025/26,Pierre-Emile Højbjerg,Midfielder,Defensive midfielder,Sofascore,1.0
+596736-2425,596736,2024/25,Tommaso Augello,Midfielder,Full-back,Model,0.93
+823622-2526,823622,2025/26,Mikel Oyarzabal,Attacker,Striker,Sofascore,1.0
+997244-2526,997244,2025/26,Adrián de la Fuente,Defender,Centre-back,Sofascore,1.0
+835601-2425,835601,2024/25,Moise Kean,Attacker,Striker,Sofascore,1.0
+965778-2425,965778,2024/25,Arthur Theate,Defender,Centre-back,Sofascore (main role chosen by model),0.57
+84531-2526,84531,2025/26,Yuri Berchiche,Defender,Full-back,Sofascore,1.0
+1402913-2526,1402913,2025/26,Pau Cubarsí,Defender,Centre-back,Sofascore,1.0
+855835-2526,855835,2025/26,Sergio Gómez,Defender,Full-back,Sofascore (main role chosen by model),0.95
+988351-2526,988351,2025/26,Samú Costa,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.53
+293581-2425,293581,2024/25,Mattia Zaccagni,Attacker,Winger,Sofascore,1.0
+878938-2425,878938,2024/25,Cristian Cásseres Jr.,Midfielder,Defensive midfielder,Sofascore,1.0
+1086547-2526,1086547,2025/26,Leopold Querfeld,Defender,Centre-back,Sofascore,1.0
+827506-2425,827506,2024/25,Gaëtan Perrin,Midfielder,Attacking midfielder,Model,0.5
+284361-2526,284361,2025/26,Federico Dimarco,Midfielder,Winger,Sofascore,1.0
+100389-2526,100389,2025/26,Marten de Roon,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.56
+976575-2526,976575,2025/26,Nicolas Seiwald,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.61
+846471-2425,846471,2024/25,Anthony Caci,Midfielder,Winger,Model,0.64
+966621-2526,966621,2025/26,Esteban Lepaul,Attacker,Striker,Sofascore,1.0
+783278-2425,783278,2024/25,Junya Ito,Midfielder,Winger,Model,0.94
+1049775-2425,1049775,2024/25,Alexsandro Ribeiro,Defender,Centre-back,Model,0.93
+1171451-2425,1171451,2024/25,Nico Paz,Midfielder,Attacking midfielder,Sofascore,1.0
+965008-2526,965008,2025/26,Sebastiano Esposito,Attacker,Attacking midfielder,Sofascore (main role chosen by model),0.95
+861324-2526,861324,2025/26,Hugo Magnetti,Midfielder,Defensive midfielder,Sofascore,1.0
+97926-2526,97926,2025/26,Danny da Costa,Defender,Full-back,Sofascore (main role chosen by model),0.7
+788027-2425,788027,2024/25,Theo Hernández,Defender,Full-back,Model,0.96
+863133-2425,863133,2024/25,Aron Dønnum,Midfielder,Winger,Sofascore (main role chosen by model),0.56
+1002764-2526,1002764,2025/26,Sergio Carreira,Midfielder,Winger,Sofascore,1.0
+960006-2526,960006,2025/26,Lucien Agoumé,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.61
+51665-2425,51665,2024/25,Benjamin André,Midfielder,Defensive midfielder,Sofascore,1.0
+859025-2425,859025,2024/25,Aurélien Tchouaméni,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.63
+355528-2526,355528,2025/26,Harry Wilson,Midfielder,Winger,Sofascore (main role chosen by model),0.83
+231946-2526,231946,2025/26,Adrien Thomasson,Midfielder,Defensive midfielder,Sofascore,1.0
+110783-2526,110783,2025/26,Sergi Darder,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.68
+933707-2425,933707,2024/25,Jan Schöppner,Midfielder,Defensive midfielder,Sofascore,1.0
+141080-2425,141080,2024/25,Kenny Lala,Defender,Full-back,Sofascore,1.0
+848287-2526,848287,2025/26,Evan Ndicka,Defender,Centre-back,Sofascore (main role chosen by model),0.85
+1010421-2526,1010421,2025/26,Pep Chavarría,Defender,Full-back,Sofascore,1.0
+41789-2425,41789,2024/25,Robert Lewandowski,Attacker,Striker,Model,0.95
+1084081-2526,1084081,2025/26,Arnau Martínez,Defender,Full-back,Sofascore,1.0
+170129-2425,170129,2024/25,Florent Hanin,Defender,Full-back,Model,0.95
+796047-2526,796047,2025/26,Aleix García,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.52
+227864-2425,227864,2024/25,Alessio Romagnoli,Defender,Centre-back,Sofascore,1.0
+975079-2526,975079,2025/26,João Pedro,Attacker,Striker,Sofascore (main role chosen by model),0.88
+788216-2526,788216,2025/26,Pablo Maffeo,Defender,Full-back,Sofascore,1.0
+331209-2425,331209,2024/25,Bernardo Silva,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.51
+1199043-2425,1199043,2024/25,Carlos Baleba,Midfielder,Defensive midfielder,Model,0.56
+1002837-2425,1002837,2024/25,Piero Hincapié,Defender,Centre-back,Sofascore (main role chosen by model),0.62
+44241-2526,44241,2025/26,Nemanja Matić,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.61
+916041-2425,916041,2024/25,Mahdi Camara,Midfielder,Defensive midfielder,Model,0.38
+1145642-2526,1145642,2025/26,Víctor Muñoz,Midfielder,Winger,Sofascore,1.0
+227864-2526,227864,2025/26,Alessio Romagnoli,Defender,Centre-back,Sofascore,1.0
+1155423-2526,1155423,2025/26,Alessandro Circati,Defender,Centre-back,Sofascore,1.0
+149593-2425,149593,2024/25,Pierre-Emile Højbjerg,Midfielder,Defensive midfielder,Sofascore,1.0
+385888-2425,385888,2024/25,Mauro Arambarri,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.61
+362682-2425,362682,2024/25,Joachim Andersen,Defender,Centre-back,Sofascore,1.0
+905352-2425,905352,2024/25,Keito Nakamura,Midfielder,Attacking midfielder,Model,0.68
+537552-2425,537552,2024/25,Jae-sung Lee,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.51
+1159759-2526,1159759,2025/26,Nathaniel Brown,Defender,Full-back,Sofascore (main role chosen by model),0.6
+773409-2425,773409,2024/25,Che Adams,Attacker,Striker,Sofascore,1.0
+354878-2425,354878,2024/25,Dimitrios Giannoulis,Midfielder,Winger,Sofascore (main role chosen by model),0.65
+69408-2425,69408,2024/25,Marcos Alonso,Defender,Centre-back,Sofascore (main role chosen by model),0.62
+988351-2425,988351,2024/25,Samú Costa,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.64
+848276-2425,848276,2024/25,Jean-Philippe Mateta,Attacker,Striker,Sofascore,1.0
+783374-2425,783374,2024/25,Iñaki Williams,Midfielder,Winger,Sofascore (main role chosen by model),0.93
+151003-2425,151003,2024/25,Berat Djimsiti,Defender,Centre-back,Sofascore,1.0
+1142703-2526,1142703,2025/26,Nico O'Reilly,Defender,Full-back,Sofascore (main role chosen by model),0.68
+150383-2425,150383,2024/25,Stanislav Lobotka,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.52
+891346-2526,891346,2025/26,Emanuele Valeri,Midfielder,Winger,Sofascore (main role chosen by model),0.86
+879349-2526,879349,2025/26,Pedro Neto,Midfielder,Winger,Sofascore,1.0
+329195-2425,329195,2024/25,Jubal,Defender,Centre-back,Model,0.94
+177177-2425,177177,2024/25,Alejandro Grimaldo,Midfielder,Winger,Sofascore (main role chosen by model),0.53
+825681-2526,825681,2025/26,Romain Del Castillo,Midfielder,Winger,Sofascore,1.0
+319735-2526,319735,2025/26,Viktor Tsygankov,Midfielder,Winger,Sofascore,1.0
+254125-2425,254125,2024/25,Maximilian Wittek,Defender,Full-back,Model,0.98
+1084081-2425,1084081,2024/25,Arnau Martínez,Defender,Full-back,Sofascore,1.0
+1048650-2526,1048650,2025/26,Rocco Reitz,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.59
+900433-2526,900433,2025/26,Luis Rioja,Midfielder,Winger,Sofascore,1.0
+861970-2526,861970,2025/26,Kiernan Dewsbury-Hall,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.55
+877201-2425,877201,2024/25,Gabriel Strefezza,Attacker,Attacking midfielder,Model,0.71
+892673-2425,892673,2024/25,Sandro Tonali,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.58
+801030-2425,801030,2024/25,Atakan Karazor,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.64
+911848-2425,911848,2024/25,Lucas Da Cunha,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.58
+873221-2526,873221,2025/26,Ayumu Seko,Defender,Centre-back,Sofascore,1.0
+879746-2526,879746,2025/26,Leo Østigård,Defender,Centre-back,Sofascore,1.0
+231946-2425,231946,2024/25,Adrien Thomasson,Midfielder,Defensive midfielder,Sofascore,1.0
+913654-2425,913654,2024/25,Pedro Porro,Defender,Full-back,Sofascore,1.0
+859025-2526,859025,2025/26,Aurélien Tchouaméni,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.54
+927083-2526,927083,2025/26,Bryan Mbeumo,Attacker,Winger,Sofascore (main role chosen by model),0.37
+330051-2425,330051,2024/25,Moses Simon,Attacker,Winger,Sofascore,1.0
+1402913-2425,1402913,2024/25,Pau Cubarsí,Defender,Centre-back,Sofascore,1.0
+977679-2425,977679,2024/25,Luís Henrique,Midfielder,Winger,Model,0.89
+110846-2526,110846,2025/26,Michael Keane,Defender,Centre-back,Sofascore,1.0
+827504-2425,827504,2024/25,Léo Pétrot,Defender,Full-back,Model,0.84
+226974-2425,226974,2024/25,Marc Oliver Kempf,Defender,Centre-back,Sofascore,1.0
+843200-2526,843200,2025/26,Diogo Dalot,Defender,Full-back,Sofascore (main role chosen by model),0.79
+932643-2526,932643,2025/26,Armand Laurienté,Attacker,Winger,Sofascore,1.0
+945616-2425,945616,2024/25,Antonino Gallo,Defender,Full-back,Sofascore,1.0
+973418-2425,973418,2024/25,Toti Gomes,Defender,Centre-back,Model,0.73
+941168-2526,941168,2025/26,William Saliba,Defender,Centre-back,Sofascore,1.0
+818481-2425,818481,2024/25,Jhon Lucumí,Defender,Centre-back,Sofascore,1.0
+910978-2425,910978,2024/25,Dani Vivian,Defender,Centre-back,Sofascore,1.0
+1855502-2526,1855502,2025/26,Arsène Kouassi,Midfielder,Winger,Sofascore (main role chosen by model),0.54
+555386-2425,555386,2024/25,Ollie Watkins,Attacker,Striker,Sofascore,1.0
+44864-2526,44864,2025/26,Daley Blind,Defender,Centre-back,Sofascore (main role chosen by model),0.71
+181581-2425,181581,2024/25,Jackson Irvine,Midfielder,Defensive midfielder,Sofascore,1.0
+879618-2526,879618,2025/26,Montassar Talbi,Defender,Centre-back,Sofascore,1.0
+936849-2425,936849,2024/25,Kaoru Mitoma,Midfielder,Winger,Sofascore,1.0
+911851-2526,911851,2025/26,Yann Gboho,Attacker,Attacking midfielder,Sofascore (main role chosen by model),0.5
+895324-2425,895324,2024/25,Alexis Mac Allister,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.55
+827212-2425,827212,2024/25,Jules Koundé,Defender,Full-back,Sofascore,1.0
+826643-2526,826643,2025/26,Kylian Mbappé,Attacker,Striker,Sofascore,1.0
+1174457-2526,1174457,2025/26,Samuele Angori,Midfielder,Winger,Sofascore,1.0
+910031-2425,910031,2024/25,Alex Baena,Midfielder,Winger,Model,0.53
+328027-2425,328027,2024/25,Serhou Guirassy,Attacker,Striker,Sofascore,1.0
+886363-2425,886363,2024/25,Matheus Cunha,Attacker,Attacking midfielder,Sofascore (main role chosen by model),0.61
+864921-2425,864921,2024/25,Eberechi Eze,Midfielder,Attacking midfielder,Sofascore,1.0
+927356-2425,927356,2024/25,Neco Williams,Defender,Full-back,Sofascore (main role chosen by model),0.79
+885864-2425,885864,2024/25,Frank Onyeka,Midfielder,Defensive midfielder,Model,0.44
+122951-2526,122951,2025/26,Casemiro,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.6
+887055-2526,887055,2025/26,Cucho Hernández,Attacker,Striker,Sofascore,1.0
+842419-2425,842419,2024/25,Valentin Rosier,Defender,Full-back,Sofascore,1.0
+253469-2526,253469,2025/26,Hauke Wahl,Defender,Centre-back,Sofascore (main role chosen by model),0.63
+1020744-2425,1020744,2024/25,Charlie Cresswell,Defender,Centre-back,Sofascore,1.0
+889861-2425,889861,2024/25,Anton Stach,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.55
+581302-2425,581302,2024/25,Robin Koch,Defender,Centre-back,Sofascore,1.0
+954061-2425,954061,2024/25,Arnaud Kalimuendo,Attacker,Striker,Model,0.96
+1010421-2425,1010421,2024/25,Pep Chavarría,Defender,Full-back,Sofascore,1.0
+924378-2425,924378,2024/25,Sepp van den Berg,Defender,Centre-back,Sofascore,1.0
+930245-2425,930245,2024/25,Evann Guessand,Attacker,Winger,Model,0.46
+911853-2425,911853,2024/25,Logan Costa,Defender,Centre-back,Model,0.83
+974087-2425,974087,2024/25,Manu Koné,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.61
+843678-2425,843678,2024/25,Santi Comesaña,Midfielder,Box-to-box midfielder,Sofascore,1.0
+132318-2526,132318,2025/26,Davide Zappacosta,Midfielder,Winger,Sofascore,1.0
+1048422-2425,1048422,2024/25,Hugo Ekitiké,Attacker,Striker,Sofascore,1.0
+823984-2425,823984,2024/25,Lautaro Martínez,Attacker,Striker,Sofascore,1.0
+883262-2526,883262,2025/26,Edmond Tapsoba,Defender,Centre-back,Sofascore (main role chosen by model),0.89
+1009268-2425,1009268,2024/25,Mattia Viti,Defender,Centre-back,Model,0.7
+360396-2425,360396,2024/25,Yerry Mina,Defender,Centre-back,Sofascore,1.0
+1142233-2425,1142233,2024/25,Diego Moreira,Midfielder,Winger,Sofascore,1.0
+855829-2526,855829,2025/26,Juan Miranda,Defender,Full-back,Sofascore,1.0
+992026-2526,992026,2025/26,Rassoul Ndiaye,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.73
+799041-2425,799041,2024/25,Tomáš Souček,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.45
+798124-2526,798124,2025/26,Rasmus Nicolaisen,Defender,Centre-back,Sofascore (main role chosen by model),0.78
+1129935-2425,1129935,2024/25,Tom Bischof,Midfielder,Defensive midfielder,Model,0.42
+345111-2425,345111,2024/25,Álvaro García,Midfielder,Winger,Sofascore,1.0
+142259-2425,142259,2024/25,Matthias Ginter,Defender,Centre-back,Sofascore,1.0
+826215-2425,826215,2024/25,Ibrahima Konaté,Defender,Centre-back,Sofascore,1.0
+988639-2526,988639,2025/26,Eric Martel,Midfielder,Centre-back,Sofascore (main role chosen by model),0.8
+901850-2526,901850,2025/26,Nicolò Fagioli,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.51
+788255-2526,788255,2025/26,Fikayo Tomori,Defender,Centre-back,Sofascore (main role chosen by model),0.51
+1444690-2526,1444690,2025/26,Arthur Atta,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.8
+1109771-2526,1109771,2025/26,Adam Wharton,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.59
+84972-2425,84972,2024/25,Kike García,Attacker,Striker,Sofascore,1.0
+1396048-2425,1396048,2024/25,Carlos Romero,Defender,Full-back,Sofascore,1.0
+935564-2425,935564,2024/25,Jonathan David,Attacker,Striker,Sofascore,1.0
+135666-2425,135666,2024/25,Leandro Trossard,Attacker,Winger,Sofascore,1.0
+856076-2526,856076,2025/26,David Raum,Defender,Full-back,Sofascore,1.0
+996908-2425,996908,2024/25,Pierre Ekwah,Midfielder,Defensive midfielder,Model,0.71
+963198-2425,963198,2024/25,Chrislain Matsima,Defender,Centre-back,Model,0.71
+250737-2526,250737,2025/26,Adrien Rabiot,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.6
+825771-2526,825771,2025/26,Marco Friedl,Defender,Centre-back,Sofascore,1.0
+168903-2526,168903,2025/26,Robert Andrich,Defender,Centre-back,Sofascore (main role chosen by model),0.69
+328035-2526,328035,2025/26,Brendan Chardonnet,Defender,Centre-back,Sofascore,1.0
+860307-2425,860307,2024/25,Facundo Medina,Defender,Full-back,Model,0.59
+1086223-2425,1086223,2024/25,Ange-Yoan Bonny,Attacker,Striker,Model,0.79
+861972-2526,861972,2025/26,Calvin Bassey,Defender,Centre-back,Sofascore,1.0
+892673-2526,892673,2025/26,Sandro Tonali,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.55
+877262-2526,877262,2025/26,Edu Expósito,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.69
+786175-2526,786175,2025/26,Federico Baschirotto,Defender,Centre-back,Sofascore,1.0
+973699-2526,973699,2025/26,Iván Martín,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.47
+829093-2425,829093,2024/25,Ibrahima Sissoko,Midfielder,Defensive midfielder,Model,0.45
+286085-2425,286085,2024/25,Jan Bednarek,Defender,Centre-back,Model,0.93
+829022-2526,829022,2025/26,Konstantinos Mavropanos,Defender,Centre-back,Sofascore,1.0
+151003-2526,151003,2025/26,Berat Djimsiti,Defender,Centre-back,Sofascore,1.0
+35612-2526,35612,2025/26,Axel Witsel,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.6
+363856-2526,363856,2025/26,Nicolò Barella,Midfielder,Box-to-box midfielder,Sofascore,1.0
+1020744-2526,1020744,2025/26,Charlie Cresswell,Defender,Centre-back,Sofascore,1.0
+1102502-2526,1102502,2025/26,Quentin Merlin,Defender,Full-back,Sofascore (main role chosen by model),0.66
+821728-2526,821728,2025/26,Jonathan Clauss,Midfielder,Full-back,Sofascore (main role chosen by model),0.7
+826195-2526,826195,2025/26,Matteo Gabbia,Defender,Centre-back,Sofascore,1.0
+377118-2425,377118,2024/25,Robin Gosens,Defender,Full-back,Sofascore (main role chosen by model),0.79
+827942-2425,827942,2024/25,Sergio Akieme,Defender,Full-back,Model,0.95
+363856-2425,363856,2024/25,Nicolò Barella,Midfielder,Box-to-box midfielder,Sofascore,1.0
+979563-2425,979563,2024/25,Jarrad Branthwaite,Defender,Centre-back,Model,0.88
+979118-2526,979118,2025/26,Tyler Morton,Midfielder,Defensive midfielder,Sofascore,1.0
+177177-2526,177177,2025/26,Alejandro Grimaldo,Midfielder,Winger,Sofascore (main role chosen by model),0.52
+284363-2526,284363,2025/26,Federico Bonazzoli,Attacker,Striker,Sofascore,1.0
+305278-2425,305278,2024/25,Diego Llorente,Defender,Centre-back,Model,0.92
+1014595-2526,1014595,2025/26,Marc Aguado,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.63
+940871-2526,940871,2025/26,Nico Schlotterbeck,Defender,Centre-back,Sofascore (main role chosen by model),0.73
+870263-2526,870263,2025/26,Alessandro Buongiorno,Defender,Centre-back,Sofascore (main role chosen by model),0.84
+944656-2425,944656,2024/25,Julián Alvarez,Attacker,Striker,Sofascore,1.0
+921789-2425,921789,2024/25,Rasmus Kristensen,Defender,Full-back,Sofascore (main role chosen by model),0.88
+1526627-2425,1526627,2024/25,Javi Rodríguez,Defender,Centre-back,Sofascore (main role chosen by model),0.73
+353138-2425,353138,2024/25,Marcos Llorente,Defender,Full-back,Sofascore,1.0
+883262-2425,883262,2024/25,Edmond Tapsoba,Defender,Centre-back,Sofascore (main role chosen by model),0.55
+840414-2425,840414,2024/25,Ardian Ismajli,Defender,Centre-back,Sofascore,1.0
+945062-2425,945062,2024/25,Youssouf Fofana,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.55
+963298-2425,963298,2024/25,Dilane Bakwa,Midfielder,Winger,Model,0.94
+856553-2526,856553,2025/26,Ridle Baku,Defender,Full-back,Sofascore (main role chosen by model),0.88
+979232-2425,979232,2024/25,Anthony Elanga,Attacker,Winger,Model,0.94
+192442-2425,192442,2024/25,Raúl Jiménez,Attacker,Striker,Sofascore,1.0
+343971-2425,343971,2024/25,Ludovic Ajorque,Attacker,Striker,Sofascore,1.0
+886363-2526,886363,2025/26,Matheus Cunha,Attacker,Attacking midfielder,Sofascore (main role chosen by model),0.76
+1884145-2425,1884145,2024/25,Christantus Uche,Attacker,Striker,Model,0.73
+878938-2526,878938,2025/26,Cristian Cásseres Jr.,Midfielder,Defensive midfielder,Sofascore,1.0
+999070-2526,999070,2025/26,Matthis Abline,Attacker,Winger,Sofascore (main role chosen by model),0.52
+990209-2526,990209,2025/26,Yannick Engelhardt,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.64
+869856-2425,869856,2024/25,Dominik Szoboszlai,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.52
+1035996-2425,1035996,2024/25,André,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.8
+1387156-2425,1387156,2024/25,Clement Akpa,Defender,Centre-back,Sofascore (main role chosen by model),0.65
+826185-2425,826185,2024/25,Raoul Bellanova,Midfielder,Winger,Model,0.71
+825846-2526,825846,2025/26,Jordan Teze,Midfielder,Full-back,Sofascore,1.0
+991011-2425,991011,2024/25,Jude Bellingham,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.71
+173883-2425,173883,2024/25,Iñigo Martínez,Defender,Centre-back,Model,0.92
+934384-2526,934384,2025/26,Adrián Bernabé,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.4
+1012444-2526,1012444,2025/26,Alberto Moleiro,Midfielder,Winger,Sofascore,1.0
+817957-2425,817957,2024/25,Christian Pulišić,Attacker,Attacking midfielder,Model,0.63
+1184855-2526,1184855,2025/26,Konstantinos Koulierakis,Defender,Centre-back,Sofascore (main role chosen by model),0.82
+352768-2526,352768,2025/26,Ainsley Maitland-Niles,Defender,Full-back,Sofascore,1.0
+1087359-2526,1087359,2025/26,Renato Veiga,Defender,Centre-back,Sofascore,1.0
+900003-2526,900003,2025/26,Jorge de Frutos,Attacker,Striker,Sofascore (main role chosen by model),0.58
+250737-2425,250737,2024/25,Adrien Rabiot,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.51
+85859-2425,85859,2024/25,Antoine Griezmann,Attacker,Winger,Model,0.89
+1107591-2425,1107591,2024/25,Mohamed Amoura,Attacker,Striker,Sofascore (main role chosen by model),0.62
+327755-2425,327755,2024/25,Nadiem Amiri,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.56
+965828-2526,965828,2025/26,Mario Gila,Defender,Centre-back,Sofascore,1.0
+917005-2526,917005,2025/26,Crysencio Summerville,Midfielder,Winger,Sofascore,1.0
+187207-2425,187207,2024/25,Matúš Bero,Midfielder,Winger,Model,0.56
+893998-2526,893998,2025/26,Luca Ranieri,Defender,Centre-back,Sofascore (main role chosen by model),0.71
+2087085-2526,2087085,2025/26,Yan Diomande,Attacker,Winger,Sofascore,1.0
+1184855-2425,1184855,2024/25,Konstantinos Koulierakis,Defender,Centre-back,Sofascore (main role chosen by model),0.81
+1138804-2526,1138804,2025/26,Hakon Arnar Haraldsson,Midfielder,Attacking midfielder,Sofascore,1.0
+1063373-2526,1063373,2025/26,Thomas Kristensen,Defender,Centre-back,Sofascore (main role chosen by model),0.83
+788949-2425,788949,2024/25,Maximilian Mittelstädt,Defender,Full-back,Sofascore,1.0
+942116-2526,942116,2025/26,Mason Greenwood,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.94
+830142-2526,830142,2025/26,Jens Stage,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.56
+583806-2526,583806,2025/26,Kevin Diks,Defender,Centre-back,Sofascore (main role chosen by model),0.87
+908716-2425,908716,2024/25,Miguel Gutiérrez,Defender,Full-back,Model,1.0
+835480-2425,835480,2024/25,Loïs Openda,Attacker,Striker,Model,0.83
+293127-2425,293127,2024/25,Denis Vavro,Defender,Centre-back,Model,0.96
+148824-2526,148824,2025/26,Florian Thauvin,Attacker,Attacking midfielder,Sofascore (main role chosen by model),0.84
+958380-2526,958380,2025/26,Antony,Midfielder,Winger,Sofascore,1.0
+974087-2526,974087,2025/26,Manu Koné,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.58
+855663-2425,855663,2024/25,Diogo Leite,Defender,Centre-back,Sofascore (main role chosen by model),0.67
+924973-2526,924973,2025/26,Kristian Thorstvedt,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.64
+875677-2526,875677,2025/26,Giorgi Tsitaishvili,Midfielder,Winger,Sofascore,1.0
+958959-2526,958959,2025/26,Jurriën Timber,Defender,Full-back,Sofascore,1.0
+1134200-2526,1134200,2025/26,Wesley,Midfielder,Winger,Sofascore (main role chosen by model),0.8
+866469-2526,866469,2025/26,Bruno Guimarães,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.57
+939880-2526,939880,2025/26,Philipp Sander,Defender,Centre-back,Sofascore (main role chosen by model),0.7
+904832-2526,904832,2025/26,Khéphren Thuram,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.5
+1142672-2526,1142672,2025/26,Warren Zaïre-Emery,Midfielder,Full-back,Sofascore,1.0
+856553-2425,856553,2024/25,Ridle Baku,Defender,Winger,Sofascore (main role chosen by model),0.88
+171961-2425,171961,2024/25,Vincenzo Grifo,Midfielder,Winger,Sofascore,1.0
+1021272-2526,1021272,2025/26,Daniel Svensson,Midfielder,Full-back,Sofascore (main role chosen by model),0.61
+976104-2526,976104,2025/26,Federico Viñas,Attacker,Striker,Sofascore,1.0
+372430-2425,372430,2024/25,Frédéric Guilbert,Defender,Full-back,Model,0.91
+883537-2526,883537,2025/26,Luis Díaz,Midfielder,Winger,Sofascore,1.0
+914902-2425,914902,2024/25,Anthony Gordon,Attacker,Winger,Sofascore,1.0
+1390489-2526,1390489,2025/26,Davide Bartesaghi,Midfielder,Full-back,Sofascore (main role chosen by model),0.63
+1405212-2526,1405212,2025/26,Luka Vušković,Defender,Centre-back,Sofascore,1.0
+150383-2526,150383,2025/26,Stanislav Lobotka,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.63
+914309-2425,914309,2024/25,Iliman Ndiaye,Midfielder,Winger,Sofascore,1.0
+1000269-2526,1000269,2025/26,Albian Hajdari,Defender,Centre-back,Sofascore (main role chosen by model),0.75
+916946-2526,916946,2025/26,Wouter Burger,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.6
+856250-2425,856250,2024/25,Ladislav Krejčí,Defender,Centre-back,Sofascore (main role chosen by model),0.82
+985923-2425,985923,2024/25,Hicham Boudaoui,Midfielder,Defensive midfielder,Sofascore,1.0
+260031-2425,260031,2024/25,Rubén García,Midfielder,Winger,Sofascore,1.0
+548178-2526,548178,2025/26,Rolando Mandragora,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.54
+798303-2526,798303,2025/26,Miro Muheim,Midfielder,Full-back,Sofascore (main role chosen by model),0.73
+839493-2425,839493,2024/25,Amir Murillo,Defender,Full-back,Model,0.64
+122810-2526,122810,2025/26,Aïssa Mandi,Defender,Centre-back,Sofascore (main role chosen by model),0.92
+927340-2526,927340,2025/26,Han-Noah Massengo,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.51
+352770-2526,352770,2025/26,Alex Iwobi,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.44
+807771-2526,807771,2025/26,Dávid Hancko,Defender,Full-back,Sofascore (main role chosen by model),0.52
+258325-2425,258325,2024/25,Marvin Ducksch,Attacker,Winger,Model,0.67
+798820-2425,798820,2024/25,Artem Dovbyk,Attacker,Striker,Model,0.99
+135116-2425,135116,2024/25,David López,Defender,Centre-back,Model,0.9
+1473092-2526,1473092,2025/26,Kojo Peprah Oppong,Defender,Centre-back,Sofascore,1.0
+863133-2526,863133,2025/26,Aron Dønnum,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.85
+958959-2425,958959,2024/25,Jurriën Timber,Defender,Full-back,Sofascore,1.0
+1176744-2425,1176744,2024/25,Dean Huijsen,Defender,Centre-back,Sofascore,1.0
+826188-2425,826188,2024/25,Alessandro Bastoni,Defender,Centre-back,Sofascore (main role chosen by model),0.54
+105734-2526,105734,2025/26,Christian Eriksen,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.52
+328035-2425,328035,2024/25,Brendan Chardonnet,Defender,Centre-back,Sofascore,1.0
+843678-2526,843678,2025/26,Santi Comesaña,Midfielder,Box-to-box midfielder,Sofascore,1.0
+1119487-2526,1119487,2025/26,Nathan Ngoy,Defender,Centre-back,Sofascore (main role chosen by model),0.89
+1130939-2526,1130939,2025/26,Maghnes Akliouche,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.56
+37151-2425,37151,2024/25,Henrikh Mkhitaryan,Midfielder,Box-to-box midfielder,Model,0.55
+883537-2425,883537,2024/25,Luis Díaz,Midfielder,Winger,Sofascore,1.0
+1130939-2425,1130939,2024/25,Maghnes Akliouche,Midfielder,Winger,Sofascore (main role chosen by model),0.54
+794412-2425,794412,2024/25,Vincent Sierro,Midfielder,Defensive midfielder,Model,0.42
+1149011-2425,1149011,2024/25,Kenan Yıldız,Attacker,Winger,Sofascore (main role chosen by model),0.69
+986397-2425,986397,2024/25,Benjamin Šeško,Attacker,Striker,Model,0.94
+922759-2526,922759,2025/26,Mark McKenzie,Defender,Centre-back,Sofascore (main role chosen by model),0.53
+560128-2425,560128,2024/25,Joelinton,Midfielder,Box-to-box midfielder,Sofascore,1.0
+805465-2425,805465,2024/25,Pervis Estupiñán,Midfielder,Full-back,Model,0.67
+870360-2526,870360,2025/26,Daniel Muñoz,Midfielder,Winger,Sofascore,1.0
+1142211-2425,1142211,2024/25,Hugo Larsson,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.53
+246319-2425,246319,2024/25,Ondrej Duda,Midfielder,Defensive midfielder,Model,0.63
+914501-2425,914501,2024/25,Mateo Retegui,Attacker,Striker,Model,0.89
+287887-2526,287887,2025/26,Gautier Lloris,Defender,Centre-back,Sofascore (main role chosen by model),0.93
+1400106-2526,1400106,2025/26,Yankuba Minteh,Midfielder,Winger,Sofascore,1.0
+593526-2526,593526,2025/26,Nicolas Pépé,Midfielder,Winger,Sofascore (main role chosen by model),0.95
+877013-2425,877013,2024/25,Valentín Castellanos,Attacker,Striker,Model,0.97
+928124-2425,928124,2024/25,Dejan Kulusevski,Midfielder,Attacking midfielder,Model,0.46
+108579-2425,108579,2024/25,Harry Kane,Attacker,Striker,Sofascore,1.0
+1019322-2526,1019322,2025/26,Florian Wirtz,Midfielder,Attacking midfielder,Sofascore,1.0
+1023567-2526,1023567,2025/26,Ilya Zabarnyi,Defender,Centre-back,Sofascore,1.0
+281277-2425,281277,2024/25,Thilo Kehrer,Defender,Centre-back,Sofascore (main role chosen by model),0.88
+839981-2425,839981,2024/25,Lucas Paquetá,Midfielder,Defensive midfielder,Model,0.41
+1468046-2526,1468046,2025/26,Santiago Mouriño,Defender,Full-back,Sofascore (main role chosen by model),0.73
+880218-2425,880218,2024/25,Takefusa Kubo,Midfielder,Winger,Model,0.94
+108579-2526,108579,2025/26,Harry Kane,Attacker,Striker,Sofascore,1.0
+372336-2425,372336,2024/25,Jacob Murphy,Midfielder,Winger,Model,0.8
+790965-2526,790965,2025/26,Ritsu Doan,Midfielder,Winger,Sofascore,1.0
+1149144-2526,1149144,2025/26,Matías Fernández-Pardo,Attacker,Striker,Sofascore,1.0
+889861-2526,889861,2025/26,Anton Stach,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.59
+795064-2425,795064,2024/25,Trent Alexander-Arnold,Defender,Full-back,Model,1.0
+990201-2526,990201,2025/26,Jamie Leweling,Midfielder,Winger,Sofascore,1.0
+788216-2425,788216,2024/25,Pablo Maffeo,Defender,Full-back,Sofascore,1.0
+805078-2425,805078,2024/25,Mathías Olivera,Defender,Full-back,Model,0.64
+152813-2425,152813,2024/25,Clinton Mata,Defender,Centre-back,Sofascore,1.0
+1154657-2425,1154657,2024/25,Mamadou Sarr,Defender,Centre-back,Model,0.94
+869792-2425,869792,2024/25,Gabriel Magalhães,Defender,Centre-back,Sofascore,1.0
+799216-2425,799216,2024/25,Pedro Chirivella,Midfielder,Defensive midfielder,Model,0.5
+962364-2425,962364,2024/25,Lorenzo Lucca,Attacker,Striker,Model,1.0
+929620-2526,929620,2025/26,Fabian Rieder,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.71
+147289-2425,147289,2024/25,Maximilian Arnold,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.55
+281277-2526,281277,2025/26,Thilo Kehrer,Defender,Centre-back,Sofascore (main role chosen by model),0.79
+96538-2425,96538,2024/25,Lucas Digne,Defender,Full-back,Sofascore,1.0
+1128532-2425,1128532,2024/25,Habib Diarra,Midfielder,Winger,Model,0.46
+851596-2425,851596,2024/25,Justin Kluivert,Midfielder,Winger,Model,0.7
+371222-2425,371222,2024/25,Saša Lukić,Midfielder,Defensive midfielder,Sofascore,1.0
+1019322-2425,1019322,2024/25,Florian Wirtz,Midfielder,Attacking midfielder,Sofascore,1.0
+980621-2425,980621,2024/25,Paul Nebel,Midfielder,Attacking midfielder,Sofascore,1.0
+1010117-2526,1010117,2025/26,Fisnik Asllani,Attacker,Striker,Sofascore (main role chosen by model),0.84
+842391-2526,842391,2025/26,Gauthier Hein,Midfielder,Attacking midfielder,Sofascore,1.0
+904424-2526,904424,2025/26,Elisha Owusu,Midfielder,Defensive midfielder,Sofascore,1.0
+592012-2425,592012,2024/25,Álex Berenguer,Midfielder,Winger,Sofascore,1.0
+328027-2526,328027,2025/26,Serhou Guirassy,Attacker,Striker,Sofascore,1.0
+54308-2526,54308,2025/26,Loic Négo,Defender,Full-back,Sofascore (main role chosen by model),0.92
+978838-2425,978838,2024/25,Michael Olise,Midfielder,Winger,Sofascore,1.0
+152206-2526,152206,2025/26,Dominik Kohr,Defender,Centre-back,Sofascore (main role chosen by model),0.51
+971037-2526,971037,2025/26,Amad Diallo,Midfielder,Winger,Sofascore (main role chosen by model),0.71
+339909-2425,339909,2024/25,Guillermo Maripán,Defender,Centre-back,Sofascore,1.0
+965008-2425,965008,2024/25,Sebastiano Esposito,Attacker,Attacking midfielder,Sofascore (main role chosen by model),0.6
+1085081-2526,1085081,2025/26,Álvaro Carreras,Defender,Full-back,Sofascore,1.0
+343067-2425,343067,2024/25,Corentin Tolisso,Midfielder,Attacking midfielder,Sofascore,1.0
+911851-2425,911851,2024/25,Yann Gboho,Attacker,Winger,Sofascore (main role chosen by model),0.6
+156682-2425,156682,2024/25,Teji Savanier,Midfielder,Box-to-box midfielder,Model,0.37
+48480-2425,48480,2024/25,Pascal Groß,Midfielder,Defensive midfielder,Model,0.44
+1564180-2526,1564180,2025/26,Ayyoub Bouaddi,Midfielder,Defensive midfielder,Sofascore,1.0
+904832-2425,904832,2024/25,Khéphren Thuram,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.54
+1142588-2425,1142588,2024/25,Pablo Barrios,Midfielder,Defensive midfielder,Model,0.6
+787885-2425,787885,2024/25,Wilfred Ndidi,Midfielder,Full-back,Model,0.46
+965330-2425,965330,2024/25,Pierre Kalulu,Defender,Centre-back,Sofascore (main role chosen by model),0.76
+998490-2425,998490,2024/25,Evanilson,Attacker,Striker,Sofascore,1.0
+51665-2526,51665,2025/26,Benjamin André,Midfielder,Defensive midfielder,Sofascore,1.0
+844942-2526,844942,2025/26,Gideon Mensah,Defender,Full-back,Sofascore,1.0
+1035988-2526,1035988,2025/26,Arouna Sangante,Defender,Centre-back,Sofascore (main role chosen by model),0.65
+832427-2526,832427,2025/26,Carlos Soler,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.62
+851284-2425,851284,2024/25,Rafael Leão,Attacker,Winger,Sofascore (main role chosen by model),0.51
+1184308-2526,1184308,2025/26,Álex Jiménez,Defender,Full-back,Sofascore,1.0
+149732-2425,149732,2024/25,Abdoulaye Touré,Midfielder,Defensive midfielder,Model,0.52
+547410-2425,547410,2024/25,Martin Ødegaard,Midfielder,Attacking midfielder,Model,0.6
+280551-2425,280551,2024/25,Manolis Saliakas,Defender,Full-back,Model,0.91
+1064697-2526,1064697,2025/26,Mamadou Sangare,Midfielder,Defensive midfielder,Sofascore,1.0
+575852-2425,575852,2024/25,Sandi Lovrić,Midfielder,Attacking midfielder,Model,0.35
+970361-2425,970361,2024/25,Jeremie Frimpong,Defender,Full-back,Model,1.0
+1568123-2526,1568123,2025/26,Bazoumana Touré,Midfielder,Winger,Sofascore,1.0
+1157713-2425,1157713,2024/25,Isak Hien,Defender,Centre-back,Sofascore,1.0
+296434-2526,296434,2025/26,Laurent Abergel,Midfielder,Defensive midfielder,Sofascore,1.0
+226974-2526,226974,2025/26,Marc Oliver Kempf,Defender,Centre-back,Sofascore,1.0
+1395746-2425,1395746,2024/25,Thierno Barry,Attacker,Striker,Sofascore,1.0
+346948-2526,346948,2025/26,Stefano Moreo,Attacker,Striker,Sofascore (main role chosen by model),0.85
+881931-2425,881931,2024/25,Weston McKennie,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.48
+828571-2526,828571,2025/26,Bernardo,Defender,Full-back,Sofascore (main role chosen by model),0.58
+226978-2425,226978,2024/25,Julian Brandt,Attacker,Attacking midfielder,Sofascore (main role chosen by model),0.87
+978838-2526,978838,2025/26,Michael Olise,Midfielder,Winger,Sofascore,1.0
+809034-2425,809034,2024/25,Augusto Douglas,Midfielder,Defensive midfielder,Model,0.66
+542038-2526,542038,2025/26,Eric Smith,Defender,Centre-back,Sofascore (main role chosen by model),0.86
+821728-2425,821728,2024/25,Jonathan Clauss,Midfielder,Winger,Sofascore (main role chosen by model),0.58
+1006387-2425,1006387,2024/25,Kevin Schade,Midfielder,Striker,Sofascore (main role chosen by model),0.79
+796206-2425,796206,2024/25,Kristijan Jakić,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.53
+1003339-2526,1003339,2025/26,Jarell Quansah,Defender,Full-back,Sofascore (main role chosen by model),0.55
+343067-2526,343067,2025/26,Corentin Tolisso,Midfielder,Attacking midfielder,Sofascore,1.0
+927005-2425,927005,2024/25,Lassine Sinayoko,Attacker,Striker,Sofascore,1.0
+1116577-2425,1116577,2024/25,Santiago Castro,Attacker,Striker,Sofascore,1.0
+152206-2425,152206,2024/25,Dominik Kohr,Defender,Centre-back,Sofascore (main role chosen by model),0.65
+806076-2425,806076,2024/25,Ludovic Blas,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.5
+1048333-2425,1048333,2024/25,Emmanuel Emegha,Attacker,Striker,Model,0.97
+818481-2526,818481,2025/26,Jhon Lucumí,Defender,Centre-back,Sofascore,1.0
+922573-2425,922573,2024/25,Gabriel Martinelli,Attacker,Winger,Model,0.63
+142622-2425,142622,2024/25,Antonio Rüdiger,Defender,Centre-back,Model,0.96
+791702-2425,791702,2024/25,Marcus Thuram,Attacker,Striker,Sofascore,1.0
+863271-2526,863271,2025/26,Jeff Chabot,Defender,Centre-back,Sofascore,1.0
+997035-2425,997035,2024/25,Alejandro Balde,Defender,Full-back,Sofascore,1.0
+855829-2425,855829,2024/25,Juan Miranda,Defender,Full-back,Sofascore,1.0
+896569-2425,896569,2024/25,Kim Min-jae,Defender,Centre-back,Sofascore,1.0
+1014042-2526,1014042,2025/26,Iván Romero,Attacker,Striker,Sofascore,1.0
+340719-2425,340719,2024/25,Philipp Hofmann,Attacker,Striker,Model,0.94
+844942-2425,844942,2024/25,Gideon Mensah,Defender,Full-back,Sofascore,1.0
+964191-2425,964191,2024/25,Tuta,Defender,Centre-back,Model,0.75
+879349-2425,879349,2024/25,Pedro Neto,Midfielder,Winger,Sofascore,1.0
+863271-2425,863271,2024/25,Jeff Chabot,Defender,Centre-back,Sofascore,1.0
+259117-2526,259117,2025/26,Joshua Kimmich,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.5
+1106451-2526,1106451,2025/26,Dango Ouattara,Midfielder,Winger,Sofascore,1.0
+865847-2425,865847,2024/25,Mickaël Nadé,Defender,Centre-back,Model,0.88
+153257-2526,153257,2025/26,Giovanni Di Lorenzo,Defender,Full-back,Sofascore (main role chosen by model),0.81
+894863-2526,894863,2025/26,Anastasios Douvikas,Attacker,Striker,Sofascore,1.0
+799251-2526,799251,2025/26,Mathias Jensen,Midfielder,Box-to-box midfielder,Sofascore,1.0
+39182-2425,39182,2024/25,Dani Parejo,Midfielder,Box-to-box midfielder,Model,0.47
+928236-2425,928236,2024/25,Leonardo Balerdi,Defender,Centre-back,Sofascore,1.0
+318941-2425,318941,2024/25,Rúben Dias,Defender,Centre-back,Sofascore,1.0
+867575-2526,867575,2025/26,Koffi Kouao,Defender,Full-back,Sofascore,1.0
+800951-2526,800951,2025/26,Julian Ryerson,Midfielder,Winger,Sofascore (main role chosen by model),0.64
+360718-2425,360718,2024/25,Carl Starfelt,Defender,Centre-back,Model,0.96
+794995-2526,794995,2025/26,Niklas Dorsch,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.51
+800951-2425,800951,2024/25,Julian Ryerson,Midfielder,Full-back,Sofascore (main role chosen by model),0.84
+827212-2526,827212,2025/26,Jules Koundé,Defender,Full-back,Sofascore,1.0
+864898-2526,864898,2025/26,Nicolò Zaniolo,Attacker,Striker,Sofascore (main role chosen by model),0.64
+1402912-2526,1402912,2025/26,Lamine Yamal,Midfielder,Winger,Sofascore,1.0
+1496360-2526,1496360,2025/26,Matias Moreno,Defender,Centre-back,Sofascore,1.0
+936234-2425,936234,2024/25,Juan Cruz,Midfielder,Winger,Model,0.94
+839585-2425,839585,2024/25,Yangel Herrera,Midfielder,Defensive midfielder,Model,0.4
+233826-2526,233826,2025/26,Valentino Lazaro,Midfielder,Winger,Sofascore,1.0
+855810-2526,855810,2025/26,Timothy Weah,Midfielder,Winger,Sofascore (main role chosen by model),0.61
+824200-2425,824200,2024/25,Ademola Lookman,Attacker,Winger,Model,0.9
+58351-2526,58351,2025/26,Christian Kabasele,Defender,Centre-back,Sofascore (main role chosen by model),0.82
+893008-2425,893008,2024/25,Zeki Çelik,Defender,Full-back,Sofascore (main role chosen by model),0.8
+868812-2425,868812,2024/25,Vinícius Júnior,Attacker,Winger,Sofascore (main role chosen by model),0.68
+1011375-2526,1011375,2025/26,Abdessamad Ezzalzouli,Midfielder,Winger,Sofascore,1.0
+827519-2526,827519,2025/26,Romain Perraud,Defender,Full-back,Sofascore,1.0
+988907-2526,988907,2025/26,Lilian Brassier,Defender,Full-back,Sofascore (main role chosen by model),0.6
+957615-2526,957615,2025/26,Robin Hranáč,Defender,Centre-back,Sofascore (main role chosen by model),0.95
+958517-2526,958517,2025/26,Lautaro Valenti,Defender,Centre-back,Sofascore (main role chosen by model),0.6
+1466116-2526,1466116,2025/26,Jon Martin,Defender,Centre-back,Sofascore,1.0
+195850-2526,195850,2025/26,Ruslan Malinovskyi,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.76
+826188-2526,826188,2025/26,Alessandro Bastoni,Defender,Full-back,Sofascore (main role chosen by model),0.63
+794298-2526,794298,2025/26,Deniz Undav,Attacker,Striker,Sofascore (main role chosen by model),0.99
+260031-2526,260031,2025/26,Rubén García,Midfielder,Winger,Sofascore,1.0
+250223-2425,250223,2024/25,John McGinn,Midfielder,Winger,Sofascore (main role chosen by model),0.52
+934237-2526,934237,2025/26,Folarin Balogun,Attacker,Striker,Sofascore,1.0
+255999-2526,255999,2025/26,Omar Mascarell,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.67
+1097719-2425,1097719,2024/25,Kike Salas,Defender,Centre-back,Sofascore (main role chosen by model),0.77
+155818-2425,155818,2024/25,Takumi Minamino,Midfielder,Winger,Model,0.74
+1495844-2425,1495844,2024/25,Mikel Jauregizar,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.69
+45853-2425,45853,2024/25,İlkay Gündoğan,Midfielder,Box-to-box midfielder,Model,0.5
+591706-2425,591706,2024/25,Ellyes Skhiri,Midfielder,Defensive midfielder,Model,0.57
+1085381-2425,1085381,2024/25,Nicolas Jackson,Attacker,Striker,Model,0.96
+84539-2526,84539,2025/26,Koke,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.64
+946888-2526,946888,2025/26,Éderson,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.62
+879694-2425,879694,2024/25,Pape Gueye,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.56
+826948-2526,826948,2025/26,Pepelu,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.61
+804764-2526,804764,2025/26,Chidozie Awaziem,Defender,Centre-back,Sofascore,1.0
+96365-2526,96365,2025/26,Iñigo Ruiz de Galarreta,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.53
+284361-2425,284361,2024/25,Federico Dimarco,Midfielder,Winger,Sofascore,1.0
+53739-2425,53739,2024/25,Kiko Femenía,Defender,Full-back,Sofascore,1.0
+1049442-2526,1049442,2025/26,Ilan Kebbal,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.93
+976381-2425,976381,2024/25,Gustav Isaksen,Attacker,Winger,Model,0.61
+934235-2526,934235,2025/26,Bukayo Saka,Attacker,Winger,Sofascore,1.0
+136924-2425,136924,2024/25,Willi Orbán,Defender,Centre-back,Sofascore,1.0
+876600-2526,876600,2025/26,Mousa Al-Tamari,Midfielder,Winger,Sofascore (main role chosen by model),0.77
+909485-2425,909485,2024/25,Marvin Pieringer,Attacker,Striker,Sofascore,1.0
+67647-2526,67647,2025/26,Andrej Kramarić,Attacker,Attacking midfielder,Sofascore,1.0
+917048-2425,917048,2024/25,Andrea Cambiaso,Midfielder,Full-back,Sofascore (main role chosen by model),0.66
+187423-2425,187423,2024/25,Kevin Akpoguma,Defender,Centre-back,Model,0.61
+255239-2425,255239,2024/25,Lucas Vázquez,Midfielder,Full-back,Model,0.55
+867442-2425,867442,2024/25,Callum Hudson Odoi,Midfielder,Winger,Sofascore,1.0
+115516-2526,115516,2025/26,Remo Freuler,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.61
+287057-2526,287057,2025/26,Roberto Gagliardini,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.65
+904835-2526,904835,2025/26,Fábio Vieira,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.49
+1087514-2526,1087514,2025/26,Brooke Norton-Cuffy,Midfielder,Full-back,Sofascore (main role chosen by model),0.54
+1128063-2425,1128063,2024/25,Federico Gatti,Defender,Centre-back,Model,0.85
+235672-2526,235672,2025/26,Matteo Politano,Midfielder,Winger,Sofascore,1.0
+830142-2425,830142,2024/25,Jens Stage,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.56
+1097719-2526,1097719,2025/26,Kike Salas,Defender,Centre-back,Sofascore (main role chosen by model),0.71
+136710-2425,136710,2024/25,Mateo Kovačić,Midfielder,Defensive midfielder,Model,0.49
+361420-2425,361420,2024/25,Dominic Solanke,Attacker,Striker,Model,0.95
+1087316-2425,1087316,2024/25,Enzo Barrenechea,Midfielder,Defensive midfielder,Model,0.55
+904887-2526,904887,2025/26,Jürgen Ekkelenkamp,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.52
+1126569-2425,1126569,2024/25,Bilal El Khannouss,Midfielder,Attacking midfielder,Sofascore,1.0
+1210848-2425,1210848,2024/25,Pietro Comuzzo,Defender,Centre-back,Model,0.88
+1154587-2526,1154587,2025/26,Álvaro Rodriguez,Attacker,Striker,Sofascore,1.0
+886802-2425,886802,2024/25,Cédric Kipré,Defender,Centre-back,Model,0.82
+364612-2526,364612,2025/26,João Palhinha,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.7
+1469180-2425,1469180,2024/25,Moise Bombito,Defender,Centre-back,Model,0.89
+1410925-2526,1410925,2025/26,Joaquin Panichelli,Attacker,Striker,Sofascore,1.0
+799054-2526,799054,2025/26,Djibril Sow,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.51
+788949-2526,788949,2025/26,Maximilian Mittelstädt,Defender,Full-back,Sofascore,1.0
+960080-2425,960080,2024/25,Boulaye Dia,Attacker,Striker,Model,0.78
+1136730-2425,1136730,2024/25,Lewis Hall,Defender,Full-back,Sofascore,1.0
+996952-2425,996952,2024/25,Bradley Barcola,Attacker,Winger,Sofascore,1.0
+842364-2425,842364,2024/25,Joakim Mæhle,Defender,Full-back,Model,0.95
+899982-2425,899982,2024/25,Isi Palazón,Midfielder,Attacking midfielder,Sofascore,1.0
+851271-2425,851271,2024/25,Fran García,Defender,Full-back,Model,0.97
+876858-2425,876858,2024/25,Robin Hack,Midfielder,Attacking midfielder,Model,0.61
+960441-2526,960441,2025/26,Charles De Ketelaere,Attacker,Attacking midfielder,Sofascore (main role chosen by model),0.93
+1085180-2425,1085180,2024/25,Brennan Johnson,Attacker,Winger,Sofascore,1.0
+797286-2526,797286,2025/26,Aarón Martín,Midfielder,Full-back,Sofascore (main role chosen by model),0.59
+907463-2526,907463,2025/26,Felix Nmecha,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.6
+353138-2526,353138,2025/26,Marcos Llorente,Defender,Full-back,Sofascore,1.0
+1142248-2526,1142248,2025/26,Arijon Ibrahimović,Midfielder,Attacking midfielder,Sofascore,1.0
+1136730-2526,1136730,2025/26,Lewis Hall,Defender,Full-back,Sofascore,1.0
+823984-2526,823984,2025/26,Lautaro Martínez,Attacker,Striker,Sofascore,1.0
+976421-2526,976421,2025/26,Castello Lukeba,Defender,Centre-back,Sofascore,1.0
+845286-2526,845286,2025/26,Ismaïla Sarr,Attacker,Winger,Sofascore (main role chosen by model),0.69
+963299-2526,963299,2025/26,Johann Lepenant,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.92
+349526-2425,349526,2024/25,Dani Rodríguez,Midfielder,Winger,Model,0.64
+885197-2526,885197,2025/26,Gleison Bremer,Defender,Centre-back,Sofascore,1.0
+909119-2425,909119,2024/25,Hugo Duro,Attacker,Striker,Sofascore,1.0
+1507384-2526,1507384,2025/26,Adama Camara,Midfielder,Full-back,Sofascore,1.0
+1127057-2526,1127057,2025/26,Valentín Barco,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.67
+250223-2526,250223,2025/26,John McGinn,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.76
+254119-2425,254119,2024/25,Marius Wolf,Midfielder,Winger,Model,0.76
+1082406-2526,1082406,2025/26,Matías Soulé,Attacker,Attacking midfielder,Sofascore,1.0
+855831-2526,855831,2025/26,Víctor Chust,Defender,Centre-back,Sofascore,1.0
+825771-2425,825771,2024/25,Marco Friedl,Defender,Centre-back,Sofascore,1.0
+973838-2526,973838,2025/26,Abner Vinícius,Defender,Full-back,Sofascore,1.0
+826195-2425,826195,2024/25,Matteo Gabbia,Defender,Centre-back,Sofascore,1.0
+818986-2425,818986,2024/25,Gabriel Suazo,Defender,Full-back,Sofascore (main role chosen by model),0.71
+913679-2425,913679,2024/25,Pathé Ismaël Ciss,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.6
+123388-2526,123388,2025/26,Djibril Sidibé,Midfielder,Full-back,Sofascore (main role chosen by model),0.83
+997183-2425,997183,2024/25,Xavi Simons,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.82
+360396-2526,360396,2025/26,Yerry Mina,Defender,Centre-back,Sofascore,1.0
+787751-2425,787751,2024/25,Robin Le Normand,Defender,Centre-back,Sofascore,1.0
+257091-2526,257091,2025/26,Duje Ćaleta-Car,Defender,Centre-back,Sofascore,1.0
+985329-2526,985329,2025/26,Aimar Oroz,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.53
+339909-2526,339909,2025/26,Guillermo Maripán,Defender,Centre-back,Sofascore,1.0
+944327-2425,944327,2024/25,Dan Ndoye,Midfielder,Winger,Model,0.92
+857205-2526,857205,2025/26,Fernando Calero,Defender,Centre-back,Sofascore,1.0
+770677-2425,770677,2024/25,Denis Zakaria,Midfielder,Defensive midfielder,Sofascore,1.0
+1195241-2526,1195241,2025/26,Yassin Belkhdim,Midfielder,Defensive midfielder,Model,0.53
+318941-2526,318941,2025/26,Rúben Dias,Defender,Centre-back,Sofascore,1.0
+159665-2526,159665,2025/26,Mohamed Salah,Midfielder,Winger,Sofascore,1.0
+958878-2526,958878,2025/26,Daniel Ballard,Defender,Centre-back,Sofascore,1.0
+944164-2526,944164,2025/26,Sofiane Diop,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.8
+1090374-2425,1090374,2024/25,Kialonda Gaspar,Defender,Centre-back,Sofascore,1.0
+879694-2526,879694,2025/26,Pape Gueye,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.55
+965778-2526,965778,2025/26,Arthur Theate,Defender,Centre-back,Sofascore (main role chosen by model),0.76
+990169-2425,990169,2024/25,Johnny Cardoso,Midfielder,Full-back,Model,0.44
+1605921-2526,1605921,2025/26,Samir El Mourabet,Midfielder,Defensive midfielder,Sofascore,1.0
+966889-2425,966889,2024/25,David Nemeth,Defender,Centre-back,Model,0.76
+1094827-2526,1094827,2025/26,Gerard Martín,Defender,Centre-back,Sofascore (main role chosen by model),0.74
+962890-2425,962890,2024/25,Ilaix Moriba,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.5
+282229-2425,282229,2024/25,Nico Elvedi,Defender,Centre-back,Sofascore,1.0
+996951-2526,996951,2025/26,Sinaly Diomandé,Defender,Centre-back,Sofascore (main role chosen by model),0.78
+1199282-2526,1199282,2025/26,Murillo,Defender,Centre-back,Sofascore (main role chosen by model),0.69
+322391-2425,322391,2024/25,Ryan Christie,Midfielder,Box-to-box midfielder,Model,0.45
+793645-2526,793645,2025/26,Riccardo Orsolini,Midfielder,Winger,Sofascore,1.0
+979480-2425,979480,2024/25,Willian Pacho,Defender,Centre-back,Sofascore,1.0
+960006-2425,960006,2024/25,Lucien Agoumé,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.74
+357596-2425,357596,2024/25,Nikola Vlašić,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.51
+803031-2425,803031,2024/25,Matthijs de Ligt,Defender,Centre-back,Model,0.86
+822877-2425,822877,2024/25,Alexis Claude-Maurice,Attacker,Attacking midfielder,Sofascore,1.0
+155997-2526,155997,2025/26,Emerson,Defender,Full-back,Sofascore,1.0
+962068-2425,962068,2024/25,Sebastian Nanasi,Midfielder,Winger,Model,0.69
+33902-2425,33902,2024/25,Danny Welbeck,Attacker,Striker,Sofascore,1.0
+902029-2526,902029,2025/26,Vitinha,Midfielder,Defensive midfielder,Model,0.62
+143047-2425,143047,2024/25,Matt Doherty,Defender,Centre-back,Model,0.63
+1156586-2526,1156586,2025/26,James Hill,Defender,Centre-back,Sofascore (main role chosen by model),0.77
+939830-2425,939830,2024/25,Jonathan Burkardt,Attacker,Striker,Model,0.89
+123388-2425,123388,2024/25,Djibril Sidibé,Midfielder,Full-back,Sofascore (main role chosen by model),0.78
+1009372-2526,1009372,2025/26,Georges Mikautadze,Attacker,Striker,Sofascore,1.0
+111505-2425,111505,2024/25,Son Heung-min,Attacker,Winger,Model,0.64
+369650-2425,369650,2024/25,Jonathan Gradit,Defender,Centre-back,Model,0.77
+1465307-2526,1465307,2025/26,Arthur Avom Ebong,Midfielder,Defensive midfielder,Sofascore,1.0
+293581-2526,293581,2025/26,Mattia Zaccagni,Attacker,Winger,Sofascore,1.0
+249399-2425,249399,2024/25,Rodrigo De Paul,Midfielder,Defensive midfielder,Model,0.48
+900008-2526,900008,2025/26,Óscar Valentín,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.63
+98440-2425,98440,2024/25,Matija Nastasić,Defender,Centre-back,Model,0.85
+976141-2425,976141,2024/25,Jon Moncayola,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.55
+138156-2425,138156,2024/25,Emre Can,Defender,Centre-back,Model,0.87
+838907-2425,838907,2024/25,Dany Mota,Attacker,Striker,Model,0.7
+229544-2425,229544,2024/25,Niklas Stark,Defender,Centre-back,Model,0.88
+1099352-2526,1099352,2025/26,Giuliano Simeone,Midfielder,Winger,Sofascore,1.0
+992587-2526,992587,2025/26,Pedri,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.59
+859765-2526,859765,2025/26,Phil Foden,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.87
+822877-2526,822877,2025/26,Alexis Claude-Maurice,Attacker,Attacking midfielder,Sofascore,1.0
+892924-2425,892924,2024/25,Hamed Junior Traorè,Midfielder,Attacking midfielder,Model,0.77
+978285-2425,978285,2024/25,Wilfried Singo,Defender,Centre-back,Model,0.69
+99519-2425,99519,2024/25,Marc Bartra,Defender,Centre-back,Sofascore,1.0
+106337-2526,106337,2025/26,Idrissa Gana Gueye,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.5
+984624-2526,984624,2025/26,Yéremy Pino,Attacker,Attacking midfielder,Sofascore (main role chosen by model),0.61
+1120615-2526,1120615,2025/26,Antoine Mendy,Defender,Centre-back,Sofascore (main role chosen by model),0.71
+979222-2526,979222,2025/26,Francisco Conceição,Attacker,Winger,Sofascore (main role chosen by model),0.62
+353130-2526,353130,2025/26,Mario Hermoso,Defender,Centre-back,Sofascore (main role chosen by model),0.62
+1518931-2526,1518931,2025/26,Johan Manzambi,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.41
+327755-2526,327755,2025/26,Nadiem Amiri,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.68
+859026-2425,859026,2024/25,Amine Gouiri,Attacker,Striker,Model,0.75
+1122610-2526,1122610,2025/26,Javier Guerra,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.63
+976575-2425,976575,2024/25,Nicolas Seiwald,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.6
+843754-2526,843754,2025/26,Ibrahim Sangaré,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.66
+960441-2425,960441,2024/25,Charles De Ketelaere,Attacker,Attacking midfielder,Sofascore (main role chosen by model),0.74
+830858-2526,830858,2025/26,Keinan Davis,Attacker,Striker,Sofascore,1.0
+907072-2526,907072,2025/26,Mikkel Damsgaard,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.51
+856495-2425,856495,2024/25,Azor Matusiwa,Midfielder,Box-to-box midfielder,Model,0.58
+1090694-2425,1090694,2024/25,Vanderson,Defender,Full-back,Model,0.94
+789071-2526,789071,2025/26,Dani Olmo,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.59
+833956-2425,833956,2024/25,Matty Cash,Defender,Full-back,Sofascore,1.0
+132318-2425,132318,2024/25,Davide Zappacosta,Midfielder,Winger,Sofascore,1.0
+345333-2526,345333,2025/26,David Costas,Defender,Centre-back,Sofascore,1.0
+138126-2526,138126,2025/26,Phillipp Mwene,Midfielder,Winger,Sofascore,1.0
+807116-2526,807116,2025/26,Antonio Raíllo,Defender,Centre-back,Sofascore,1.0
+887500-2526,887500,2025/26,Danel Sinani,Attacker,Attacking midfielder,Sofascore (main role chosen by model),0.71
+799054-2425,799054,2024/25,Djibril Sow,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.61
+141832-2526,141832,2025/26,Pedro Bigas,Defender,Full-back,Sofascore (main role chosen by model),0.53
+934498-2526,934498,2025/26,Félix Correia,Midfielder,Winger,Sofascore,1.0
+310874-2425,310874,2024/25,Vedat Muriqi,Attacker,Striker,Sofascore,1.0
+814594-2425,814594,2024/25,Achraf Hakimi,Defender,Full-back,Model,1.0
+1389846-2425,1389846,2024/25,Lamine Camara,Midfielder,Defensive midfielder,Sofascore,1.0
+963299-2425,963299,2024/25,Johann Lepenant,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.93
+1002033-2526,1002033,2025/26,Guéla Doué,Defender,Full-back,Sofascore (main role chosen by model),0.79
+50070-2425,50070,2024/25,Alexandre Lacazette,Attacker,Striker,Model,0.95
+867445-2425,867445,2024/25,Emile Smith Rowe,Midfielder,Attacking midfielder,Sofascore,1.0
+966547-2425,966547,2024/25,Noni Madueke,Attacker,Winger,Model,0.54
+149734-2526,149734,2025/26,Aymeric Laporte,Defender,Centre-back,Sofascore,1.0
+138605-2526,138605,2025/26,Piotr Zieliński,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.62
+979128-2425,979128,2024/25,Rayan Cherki,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.71
+795044-2425,795044,2024/25,Patrick Cutrone,Attacker,Striker,Model,0.91
+1142672-2425,1142672,2024/25,Warren Zaïre-Emery,Midfielder,Full-back,Sofascore,1.0
+84531-2425,84531,2024/25,Yuri Berchiche,Defender,Full-back,Sofascore,1.0
+186855-2425,186855,2024/25,Bryan Cristante,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.52
+51498-2526,51498,2025/26,Pierre-Emerick Aubameyang,Attacker,Striker,Sofascore,1.0
+188407-2425,188407,2024/25,Sandro Ramírez,Midfielder,Winger,Model,0.9
+1142233-2526,1142233,2025/26,Diego Moreira,Midfielder,Winger,Sofascore,1.0
+1176744-2526,1176744,2025/26,Dean Huijsen,Defender,Centre-back,Sofascore,1.0
+980628-2526,980628,2025/26,Maximilian Beier,Attacker,Attacking midfielder,Sofascore (main role chosen by model),0.52
+1121923-2526,1121923,2025/26,Antonio Nusa,Attacker,Winger,Sofascore,1.0
+577726-2425,577726,2024/25,Ramy Bensebaini,Defender,Full-back,Model,0.71
+902029-2425,902029,2024/25,Vitinha,Midfielder,Box-to-box midfielder,Model,0.49
+770677-2526,770677,2025/26,Denis Zakaria,Midfielder,Defensive midfielder,Sofascore,1.0
+916943-2526,916943,2025/26,Ramon Hendriks,Defender,Centre-back,Sofascore (main role chosen by model),0.51
+891651-2526,891651,2025/26,Keven Schlotterbeck,Defender,Centre-back,Sofascore (main role chosen by model),0.87
+1384847-2425,1384847,2024/25,Daniele Ghilardi,Defender,Centre-back,Model,0.55
+44241-2425,44241,2024/25,Nemanja Matić,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.52
+605374-2425,605374,2024/25,Tete Morente,Midfielder,Box-to-box midfielder,Model,0.36
+1091116-2526,1091116,2025/26,Arda Güler,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.53
+847128-2526,847128,2025/26,Marc Roca,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.72
+227672-2526,227672,2025/26,Jonathan Tah,Defender,Centre-back,Sofascore,1.0
+330051-2526,330051,2025/26,Moses Simon,Attacker,Winger,Sofascore,1.0
+988907-2425,988907,2024/25,Lilian Brassier,Defender,Centre-back,Sofascore (main role chosen by model),0.77
+285949-2425,285949,2024/25,Andreas Pereira,Midfielder,Attacking midfielder,Model,0.62
+96544-2425,96544,2024/25,Geoffrey Kondogbia,Midfielder,Full-back,Model,0.8
+846147-2425,846147,2024/25,Abdul Mumin,Defender,Centre-back,Model,0.77
+383560-2425,383560,2024/25,Manuel Akanji,Defender,Full-back,Sofascore (main role chosen by model),0.53
+815612-2526,815612,2025/26,Marco Grüll,Attacker,Winger,Sofascore (main role chosen by model),0.93
+1408080-2526,1408080,2025/26,Ismaelo Ganiou,Defender,Centre-back,Sofascore (main role chosen by model),0.57
+352768-2425,352768,2024/25,Ainsley Maitland-Niles,Defender,Full-back,Sofascore,1.0
+1106451-2425,1106451,2024/25,Dango Ouattara,Midfielder,Winger,Sofascore,1.0
+1108441-2425,1108441,2024/25,Lucas Beraldo,Defender,Centre-back,Sofascore,1.0
+227862-2526,227862,2025/26,Wesley Saïd,Attacker,Striker,Sofascore (main role chosen by model),0.84
+1035986-2425,1035986,2024/25,Josué Casimir,Midfielder,Winger,Sofascore,1.0
+973564-2526,973564,2025/26,Nicolás Capaldo,Defender,Box-to-box midfielder,Sofascore (main role chosen by model),0.78
+351434-2425,351434,2024/25,Hassane Kamara,Midfielder,Winger,Sofascore,1.0
+135666-2526,135666,2025/26,Leandro Trossard,Attacker,Winger,Sofascore,1.0
+913679-2526,913679,2025/26,Pathé Ismaël Ciss,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.35
+1085400-2425,1085400,2024/25,Nico Williams,Midfielder,Winger,Model,0.95
+928236-2526,928236,2025/26,Leonardo Balerdi,Defender,Centre-back,Sofascore,1.0
+845693-2425,845693,2024/25,André Almeida,Midfielder,Box-to-box midfielder,Model,0.36
+355492-2526,355492,2025/26,Konrad Laimer,Defender,Full-back,Sofascore,1.0
+803033-2425,803033,2024/25,Teun Koopmeiners,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.57
+280609-2526,280609,2025/26,Patrik Schick,Attacker,Striker,Sofascore,1.0
+1011375-2425,1011375,2024/25,Abdessamad Ezzalzouli,Midfielder,Winger,Sofascore,1.0
+325355-2425,325355,2024/25,José María Giménez,Defender,Centre-back,Model,0.95
+317301-2526,317301,2025/26,Danilo Cataldi,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.54
+891510-2425,891510,2024/25,Chris Führich,Midfielder,Winger,Sofascore (main role chosen by model),0.85
+1016788-2526,1016788,2025/26,Cesare Casadei,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.63
+280453-2526,280453,2025/26,Franck Honorat,Midfielder,Winger,Sofascore,1.0
+1031499-2425,1031499,2024/25,Viti Rozada,Defender,Full-back,Model,0.89
+855833-2526,855833,2025/26,Ferran Torres,Attacker,Striker,Sofascore (main role chosen by model),0.84
+99519-2526,99519,2025/26,Marc Bartra,Defender,Centre-back,Sofascore,1.0
+1012410-2526,1012410,2025/26,Álvaro Núñez,Defender,Full-back,Sofascore (main role chosen by model),0.94
+940871-2425,940871,2024/25,Nico Schlotterbeck,Defender,Centre-back,Sofascore (main role chosen by model),0.89
+981815-2526,981815,2025/26,Igor Paixão,Midfielder,Winger,Sofascore,1.0
+826134-2425,826134,2024/25,Trevoh Chalobah,Defender,Centre-back,Sofascore (main role chosen by model),0.67
+309078-2526,309078,2025/26,Alexander Sørloth,Attacker,Striker,Sofascore,1.0
+984623-2526,984623,2025/26,Rafa Marín,Defender,Centre-back,Sofascore,1.0
+156004-2425,156004,2024/25,Jean-Eudes Aholou,Midfielder,Defensive midfielder,Model,0.73
+1137814-2425,1137814,2024/25,Sergi Altimira,Midfielder,Defensive midfielder,Model,0.66
+345195-2425,345195,2024/25,Ayoze Pérez,Attacker,Striker,Model,0.6
+1462778-2526,1462778,2025/26,Lilian Raolisoa,Defender,Full-back,Sofascore,1.0
+826069-2425,826069,2024/25,Jonas Wind,Attacker,Striker,Model,0.84
+580550-2425,580550,2024/25,Clément Lenglet,Defender,Centre-back,Model,0.94
+826064-2425,826064,2024/25,Jens Odgaard,Midfielder,Winger,Model,0.4
+148824-2425,148824,2024/25,Florian Thauvin,Attacker,Attacking midfielder,Sofascore (main role chosen by model),0.69
+253367-2526,253367,2025/26,Domenico Berardi,Attacker,Winger,Sofascore,1.0
+855663-2526,855663,2025/26,Diogo Leite,Defender,Centre-back,Sofascore (main role chosen by model),0.72
+871765-2425,871765,2024/25,Nicolás Domínguez,Midfielder,Defensive midfielder,Model,0.62
+190437-2425,190437,2024/25,Mario Pašalić,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.58
+859773-2526,859773,2025/26,Óscar Mingueza,Midfielder,Winger,Sofascore,1.0
+1198074-2526,1198074,2025/26,Aljoscha Kemlein,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.54
+3577-2425,3577,2024/25,Dante,Defender,Centre-back,Model,0.75
+801306-2526,801306,2025/26,Pierre Lees Melou,Midfielder,Defensive midfielder,Sofascore,1.0
+982780-2526,982780,2025/26,Cole Palmer,Midfielder,Attacking midfielder,Sofascore,1.0
+801003-2526,801003,2025/26,Jordan Torunarigha,Defender,Centre-back,Sofascore (main role chosen by model),0.83
+1157713-2526,1157713,2025/26,Isak Hien,Defender,Centre-back,Sofascore,1.0
+925910-2425,925910,2024/25,Shuto Machino,Attacker,Striker,Model,0.8
+1606792-2526,1606792,2025/26,Abdulai Juma Bah,Defender,Centre-back,Sofascore,1.0
+885908-2526,885908,2025/26,Reece James,Defender,Full-back,Sofascore (main role chosen by model),0.52
+135700-2425,135700,2024/25,Hakan Çalhanoğlu,Midfielder,Defensive midfielder,Model,0.56
+352802-2526,352802,2025/26,Maxime López,Midfielder,Defensive midfielder,Sofascore,1.0
+1022084-2526,1022084,2025/26,Tanner Tessmann,Midfielder,Defensive midfielder,Sofascore,1.0
+1800475-2526,1800475,2025/26,Said El Mala,Midfielder,Winger,Sofascore,1.0
+840217-2526,840217,2025/26,Richarlison,Attacker,Striker,Sofascore,1.0
+184661-2526,184661,2025/26,Leon Goretzka,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.54
+318645-2526,318645,2025/26,Jari Vandeputte,Midfielder,Winger,Sofascore (main role chosen by model),0.83
+975079-2425,975079,2024/25,João Pedro,Attacker,Striker,Sofascore (main role chosen by model),0.68
+1159759-2425,1159759,2024/25,Nathaniel Brown,Defender,Winger,Sofascore (main role chosen by model),0.59
+560128-2526,560128,2025/26,Joelinton,Midfielder,Box-to-box midfielder,Sofascore,1.0
+787505-2526,787505,2025/26,Benjamin Pavard,Defender,Centre-back,Sofascore (main role chosen by model),0.54
+1110006-2425,1110006,2024/25,Dário Essugo,Midfielder,Defensive midfielder,Model,0.8
+128587-2425,128587,2024/25,Thomas Meunier,Defender,Full-back,Sofascore,1.0
+759520-2425,759520,2024/25,Denzel Dumfries,Defender,Full-back,Model,0.98
+927353-2526,927353,2025/26,Curtis Jones,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.5
+1099352-2425,1099352,2024/25,Giuliano Simeone,Midfielder,Winger,Sofascore,1.0
+604232-2526,604232,2025/26,Diego Carlos,Defender,Centre-back,Sofascore,1.0
+984624-2425,984624,2024/25,Yéremy Pino,Attacker,Winger,Sofascore (main role chosen by model),0.96
+799046-2425,799046,2024/25,Waldemar Anton,Defender,Centre-back,Sofascore (main role chosen by model),0.77
+996951-2425,996951,2024/25,Sinaly Diomandé,Defender,Centre-back,Sofascore (main role chosen by model),0.62
+862967-2425,862967,2024/25,Cody Gakpo,Midfielder,Winger,Sofascore,1.0
+942836-2526,942836,2025/26,Haissem Hassan,Midfielder,Winger,Sofascore,1.0
+1471683-2526,1471683,2025/26,Sadibou Sané,Defender,Centre-back,Sofascore,1.0
+906075-2425,906075,2024/25,Melvin Bard,Defender,Full-back,Sofascore (main role chosen by model),0.79
+885892-2526,885892,2025/26,James Sands,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.54
+895576-2425,895576,2024/25,Marcus Tavernier,Midfielder,Winger,Sofascore,1.0
+983572-2425,983572,2024/25,Destiny Udogie,Defender,Full-back,Model,0.96
+910536-2425,910536,2024/25,Rodrygo,Attacker,Winger,Model,0.79
+1107591-2526,1107591,2025/26,Mohamed Amoura,Attacker,Winger,Sofascore (main role chosen by model),0.53
+985934-2425,985934,2024/25,Youssouf Ndayishimiye,Defender,Centre-back,Model,0.76
+190437-2526,190437,2025/26,Mario Pašalić,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.47
+845170-2425,845170,2024/25,Caio Henrique,Defender,Full-back,Sofascore,1.0
+784655-2425,784655,2024/25,Fabián Ruiz,Midfielder,Box-to-box midfielder,Model,0.5
+42694-2526,42694,2025/26,Jordan Henderson,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.54
+84539-2425,84539,2024/25,Koke,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.67
+870263-2425,870263,2024/25,Alessandro Buongiorno,Defender,Centre-back,Sofascore (main role chosen by model),0.86
+259995-2425,259995,2024/25,Adam Masina,Defender,Centre-back,Model,0.78
+906275-2526,906275,2025/26,Yann Bisseck,Defender,Full-back,Sofascore (main role chosen by model),0.54
+319735-2425,319735,2024/25,Viktor Tsygankov,Midfielder,Winger,Sofascore,1.0
+991011-2526,991011,2025/26,Jude Bellingham,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.5
+827681-2526,827681,2025/26,James Justin,Defender,Full-back,Sofascore (main role chosen by model),0.74
+979480-2526,979480,2025/26,Willian Pacho,Defender,Centre-back,Sofascore,1.0
+128587-2526,128587,2025/26,Thomas Meunier,Defender,Full-back,Sofascore,1.0
+840414-2526,840414,2025/26,Ardian Ismajli,Defender,Centre-back,Sofascore,1.0
+855864-2425,855864,2024/25,Ethan Pinnock,Defender,Centre-back,Model,0.87
+791702-2526,791702,2025/26,Marcus Thuram,Attacker,Striker,Sofascore,1.0
+886930-2526,886930,2025/26,Jaka Bijol,Defender,Centre-back,Sofascore,1.0
+192308-2425,192308,2024/25,Alassane Pléa,Midfielder,Winger,Model,0.5
+548178-2425,548178,2024/25,Rolando Mandragora,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.54
+168861-2526,168861,2025/26,Marnon Busch,Defender,Full-back,Sofascore,1.0
+851222-2526,851222,2025/26,Mehdi Léris,Midfielder,Winger,Sofascore,1.0
+902019-2526,902019,2025/26,Gianluca Gaetano,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.51
+158243-2425,158243,2024/25,Nicolás Tagliafico,Defender,Full-back,Model,0.86
+1001458-2425,1001458,2024/25,Issa Soumaré,Attacker,Striker,Sofascore (main role chosen by model),0.77
+886737-2526,886737,2025/26,Derrick Köhn,Midfielder,Winger,Sofascore (main role chosen by model),0.69
+984184-2526,984184,2025/26,Nicola Zalewski,Midfielder,Winger,Sofascore (main role chosen by model),0.91
+802159-2526,802159,2025/26,Habibou Diallo,Attacker,Striker,Sofascore,1.0
+142148-2425,142148,2024/25,Sead Kolašinac,Defender,Full-back,Model,0.77
+1069159-2526,1069159,2025/26,Otávio,Defender,Centre-back,Sofascore,1.0
+971037-2425,971037,2024/25,Amad Diallo,Midfielder,Winger,Sofascore (main role chosen by model),0.54
+794338-2526,794338,2025/26,Daichi Kamada,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.6
+148899-2526,148899,2025/26,Leonardo Spinazzola,Midfielder,Winger,Sofascore (main role chosen by model),0.69
+1010656-2526,1010656,2025/26,Carlos Álvarez,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.6
+944656-2526,944656,2025/26,Julián Alvarez,Attacker,Striker,Sofascore,1.0
+354878-2526,354878,2025/26,Dimitrios Giannoulis,Midfielder,Winger,Sofascore (main role chosen by model),0.68
+864921-2526,864921,2025/26,Eberechi Eze,Midfielder,Attacking midfielder,Sofascore,1.0
+1131540-2526,1131540,2025/26,Théo Le Bris,Midfielder,Winger,Sofascore,1.0
+801030-2526,801030,2025/26,Atakan Karazor,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.55
+1136731-2425,1136731,2024/25,Rico Lewis,Defender,Full-back,Model,0.94
+873947-2425,873947,2024/25,Dani Raba,Attacker,Winger,Model,0.62
+983540-2425,983540,2024/25,Tiago Tomás,Attacker,Striker,Model,0.41
+377118-2526,377118,2025/26,Robin Gosens,Defender,Full-back,Sofascore (main role chosen by model),0.55
+973556-2526,973556,2025/26,Julio Enciso,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.5
+793645-2425,793645,2024/25,Riccardo Orsolini,Midfielder,Winger,Sofascore,1.0
+993952-2526,993952,2025/26,Noah Cadiou,Midfielder,Defensive midfielder,Sofascore,1.0
+10589-2425,10589,2024/25,Ashley Young,Defender,Full-back,Model,0.96
+280009-2425,280009,2024/25,Lucas Höler,Attacker,Striker,Sofascore (main role chosen by model),0.93
+954076-2425,954076,2024/25,Fábio Silva,Attacker,Striker,Model,0.96
+48557-2526,48557,2025/26,Christopher Trimmel,Midfielder,Full-back,Sofascore (main role chosen by model),0.68
+1126521-2425,1126521,2024/25,Lucas Stassin,Attacker,Striker,Model,0.87
+836705-2425,836705,2024/25,Kai Havertz,Attacker,Winger,Model,0.69
+963801-2425,963801,2024/25,Adam Hložek,Attacker,Striker,Model,0.64
+829932-2526,829932,2025/26,Cristian Romero,Defender,Centre-back,Sofascore,1.0
+965893-2425,965893,2024/25,Strahinja Pavlović,Defender,Centre-back,Sofascore (main role chosen by model),0.74
+351434-2526,351434,2025/26,Hassane Kamara,Midfielder,Winger,Sofascore,1.0
+927066-2526,927066,2025/26,Pablo Martínez,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.66
+331737-2526,331737,2025/26,Youri Tielemans,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.63
+878081-2425,878081,2024/25,Ermedin Demirović,Attacker,Striker,Model,0.98
+147289-2526,147289,2025/26,Maximilian Arnold,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.56
+851284-2526,851284,2025/26,Rafael Leão,Attacker,Striker,Sofascore (main role chosen by model),0.73
+1407524-2526,1407524,2025/26,Ibrahim Maza,Attacker,Attacking midfielder,Sofascore (main role chosen by model),0.9
+1086286-2425,1086286,2024/25,Máximo Perrone,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.72
+190159-2526,190159,2025/26,André Silva,Attacker,Striker,Sofascore,1.0
+1190933-2425,1190933,2024/25,João Neves,Midfielder,Defensive midfielder,Model,0.61
+927407-2526,927407,2025/26,Josip Stanišić,Defender,Full-back,Sofascore,1.0
+1084730-2425,1084730,2024/25,Bryan Zaragoza,Attacker,Winger,Model,0.89
+1400106-2425,1400106,2024/25,Yankuba Minteh,Midfielder,Winger,Sofascore,1.0
+1142315-2425,1142315,2024/25,Jack Hinshelwood,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.86
+1389846-2526,1389846,2025/26,Lamine Camara,Midfielder,Defensive midfielder,Sofascore,1.0
+957889-2425,957889,2024/25,Enzo Millot,Midfielder,Attacking midfielder,Model,0.65
+142525-2425,142525,2024/25,Lukas Kübler,Defender,Full-back,Sofascore,1.0
+867442-2526,867442,2025/26,Callum Hudson Odoi,Midfielder,Winger,Sofascore,1.0
+1468046-2425,1468046,2024/25,Santiago Mouriño,Defender,Centre-back,Sofascore (main role chosen by model),0.65
+1397168-2425,1397168,2024/25,Patrick Dorgu,Midfielder,Box-to-box midfielder,Model,0.34
+1048650-2425,1048650,2024/25,Rocco Reitz,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.65
+280979-2526,280979,2025/26,Gonçalo Guedes,Midfielder,Winger,Sofascore (main role chosen by model),0.8
+149730-2425,149730,2024/25,Gaëtan Laborde,Attacker,Striker,Model,0.83
+910046-2526,910046,2025/26,Sven Botman,Defender,Centre-back,Sofascore,1.0
+319853-2425,319853,2024/25,Lukas Klostermann,Defender,Centre-back,Model,0.71
+791079-2526,791079,2025/26,Xaver Schlager,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.72
+816763-2425,816763,2024/25,Pablo Fornals,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.5
+973290-2526,973290,2025/26,Tajon Buchanan,Midfielder,Winger,Sofascore,1.0
+1099117-2526,1099117,2025/26,Samson Baidoo,Defender,Centre-back,Sofascore,1.0
+15466-2425,15466,2024/25,Luka Modrić,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.52
+1090374-2526,1090374,2025/26,Kialonda Gaspar,Defender,Centre-back,Sofascore,1.0
+356398-2425,356398,2024/25,James Maddison,Midfielder,Winger,Model,0.55
+1142211-2526,1142211,2025/26,Hugo Larsson,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.51
+133908-2526,133908,2025/26,Marcel Sabitzer,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.57
+825133-2526,825133,2025/26,Javi Galán,Defender,Full-back,Sofascore,1.0
+157377-2526,157377,2025/26,Silvan Widmer,Midfielder,Winger,Sofascore (main role chosen by model),0.82
+795228-2526,795228,2025/26,Odsonne Édouard,Attacker,Striker,Sofascore,1.0
+1012176-2526,1012176,2025/26,Giorgio Scalvini,Defender,Full-back,Sofascore (main role chosen by model),0.76
+914902-2526,914902,2025/26,Anthony Gordon,Attacker,Winger,Sofascore,1.0
+893062-2526,893062,2025/26,Aitor Ruibal,Defender,Full-back,Sofascore,1.0
+990743-2425,990743,2024/25,Morgan Guilavogui,Attacker,Winger,Model,0.6
+802138-2526,802138,2025/26,Jean Victor Makengo,Attacker,Attacking midfielder,Sofascore,1.0
+1112327-2526,1112327,2025/26,Ísak Bergmann Jóhannesson,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.48
+227922-2425,227922,2024/25,José Luis Gayà,Defender,Full-back,Sofascore,1.0
+949156-2425,949156,2024/25,Luka Sučić,Midfielder,Defensive midfielder,Model,0.31
+1048422-2526,1048422,2025/26,Hugo Ekitiké,Attacker,Striker,Sofascore,1.0
+875137-2526,875137,2025/26,Zian Flemming,Attacker,Striker,Sofascore,1.0
+1001828-2526,1001828,2025/26,Koni De Winter,Defender,Centre-back,Sofascore (main role chosen by model),0.86
+822110-2425,822110,2024/25,Deiver Machado,Defender,Full-back,Model,0.98
+1010231-2425,1010231,2024/25,Jamal Musiala,Midfielder,Winger,Model,0.59
+1014286-2425,1014286,2024/25,Malick Thiaw,Defender,Centre-back,Sofascore,1.0
+190877-2526,190877,2025/26,Kenny Tete,Defender,Full-back,Sofascore,1.0
+930272-2526,930272,2025/26,Tom Krauß,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.66
+1134083-2526,1134083,2025/26,Jobe Bellingham,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.55
+332155-2526,332155,2025/26,Amir Rrahmani,Defender,Centre-back,Sofascore,1.0
+1082406-2425,1082406,2024/25,Matías Soulé,Attacker,Attacking midfielder,Sofascore,1.0
+1899647-2526,1899647,2025/26,Mateus Mané,Attacker,Attacking midfielder,Sofascore,1.0
+1140599-2425,1140599,2024/25,Jamie Gittens,Midfielder,Winger,Model,0.97
+788921-2425,788921,2024/25,Florian Sotoca,Attacker,Winger,Model,0.5
+1192318-2526,1192318,2025/26,Farès Chaïbi,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.54
+832208-2425,832208,2024/25,Dušan Vlahović,Attacker,Striker,Model,0.99
+1153270-2526,1153270,2025/26,Fermín López,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.85
+814882-2526,814882,2025/26,Nikola Moro,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.63
+798583-2526,798583,2025/26,Dayot Upamecano,Defender,Centre-back,Sofascore,1.0
+1426597-2526,1426597,2025/26,Lucas Høgsberg,Defender,Centre-back,Sofascore (main role chosen by model),0.86
+580642-2425,580642,2024/25,Haris Belkebla,Midfielder,Defensive midfielder,Sofascore,1.0
+979128-2526,979128,2025/26,Rayan Cherki,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.76
+1002837-2526,1002837,2025/26,Piero Hincapié,Defender,Full-back,Sofascore (main role chosen by model),0.78
+842188-2425,842188,2024/25,Elvis Rexhbeçaj,Midfielder,Winger,Model,0.36
+787751-2526,787751,2025/26,Robin Le Normand,Defender,Centre-back,Sofascore,1.0
+987504-2425,987504,2024/25,Patrick Wimmer,Midfielder,Winger,Sofascore,1.0
+826004-2526,826004,2025/26,Manu Morlanes,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.54
+856076-2425,856076,2024/25,David Raum,Defender,Full-back,Sofascore,1.0
+807648-2425,807648,2024/25,Yeray Álvarez,Defender,Centre-back,Model,0.87
+1130942-2425,1130942,2024/25,Félix Lemaréchal,Midfielder,Attacking midfielder,Model,0.42
+928033-2526,928033,2025/26,Charles Vanhoutte,Midfielder,Defensive midfielder,Sofascore,1.0
+859765-2425,859765,2024/25,Phil Foden,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.75
+1087805-2526,1087805,2025/26,Marvin Senaya,Defender,Full-back,Sofascore (main role chosen by model),0.85
+934386-2526,934386,2025/26,Jérémy Doku,Midfielder,Winger,Sofascore,1.0
+783126-2526,783126,2025/26,Emiliano Buendía,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.9
+1091303-2526,1091303,2025/26,Petar Sučić,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.5
+190877-2425,190877,2024/25,Kenny Tete,Defender,Full-back,Sofascore,1.0
+800419-2526,800419,2025/26,Tyler Adams,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.58
+979290-2526,979290,2025/26,Vinícius Souza,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.6
+901325-2425,901325,2024/25,Nicolás González,Midfielder,Winger,Model,0.65
+923973-2526,923973,2025/26,Amadou Onana,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.66
+137673-2425,137673,2024/25,Ivan Ordets,Defender,Centre-back,Model,0.91
+851100-2425,851100,2024/25,Jadon Sancho,Midfielder,Winger,Model,0.93
+1174462-2526,1174462,2025/26,Pablo Pagis,Attacker,Attacking midfielder,Sofascore,1.0
+1046795-2425,1046795,2024/25,Sávio,Midfielder,Winger,Model,0.71
+966862-2526,966862,2025/26,Ander Barrenetxea,Midfielder,Winger,Sofascore,1.0
+997183-2526,997183,2025/26,Xavi Simons,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.74
+964985-2425,964985,2024/25,Kirian Rodríguez,Midfielder,Defensive midfielder,Model,0.58
+317301-2425,317301,2024/25,Danilo Cataldi,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.63
+991421-2526,991421,2025/26,Azzedine Ounahi,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.89
+855647-2425,855647,2024/25,Harvey Barnes,Midfielder,Winger,Sofascore,1.0
+929199-2526,929199,2025/26,Carlos Augusto,Defender,Full-back,Sofascore (main role chosen by model),0.62
+1138804-2425,1138804,2024/25,Hakon Arnar Haraldsson,Midfielder,Attacking midfielder,Sofascore,1.0
+1156353-2526,1156353,2025/26,Kamory Doumbia,Midfielder,Attacking midfielder,Sofascore,1.0
+149380-2425,149380,2024/25,Harry Maguire,Defender,Centre-back,Model,0.91
+857740-2526,857740,2025/26,Ozan Kabak,Defender,Centre-back,Sofascore (main role chosen by model),0.91
+877102-2425,877102,2024/25,Nayef Aguerd,Defender,Centre-back,Model,0.98
+933398-2425,933398,2024/25,Felix Agu,Defender,Full-back,Model,0.95
+798583-2425,798583,2024/25,Dayot Upamecano,Defender,Centre-back,Sofascore,1.0
+814590-2526,814590,2025/26,Marcus Rashford,Attacker,Winger,Sofascore,1.0
+911350-2526,911350,2025/26,Lameck Banda,Midfielder,Winger,Sofascore,1.0
+965011-2425,965011,2024/25,Matteo Ruggeri,Defender,Full-back,Sofascore (main role chosen by model),0.98
+1394353-2425,1394353,2024/25,Eliesse Ben Seghir,Attacker,Attacking midfielder,Model,0.63
+859999-2425,859999,2024/25,Lisandro Martínez,Defender,Centre-back,Model,0.63
+253993-2526,253993,2025/26,Grischa Prömel,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.62
+352370-2526,352370,2025/26,Lucas Hernández,Defender,Centre-back,Sofascore (main role chosen by model),0.53
+996952-2526,996952,2025/26,Bradley Barcola,Attacker,Winger,Sofascore,1.0
+1086547-2425,1086547,2024/25,Leopold Querfeld,Defender,Centre-back,Sofascore,1.0
+1010383-2526,1010383,2025/26,Jon Ander Olasagasti,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.51
+798926-2425,798926,2024/25,Cedric Zesiger,Defender,Centre-back,Sofascore (main role chosen by model),0.61
+19356-2425,19356,2024/25,Iago Aspas,Attacker,Attacking midfielder,Model,0.78
+1129365-2526,1129365,2025/26,Anton Kade,Midfielder,Winger,Sofascore,1.0
+798002-2526,798002,2025/26,Toma Bašić,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.54
+48557-2425,48557,2024/25,Christopher Trimmel,Midfielder,Full-back,Sofascore (main role chosen by model),0.59
+826948-2425,826948,2024/25,Pepelu,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.52
+378340-2425,378340,2024/25,Marius Bülter,Attacker,Winger,Sofascore (main role chosen by model),0.86
+1597260-2526,1597260,2025/26,Noahkai Banks,Defender,Centre-back,Sofascore (main role chosen by model),0.65
+1017649-2526,1017649,2025/26,Matteo Cancellieri,Attacker,Winger,Sofascore,1.0
+818244-2425,818244,2024/25,Ousmane Dembélé,Attacker,Attacking midfielder,Model,0.6
+579576-2526,579576,2025/26,Ruben Aguilar,Midfielder,Full-back,Sofascore (main role chosen by model),0.79
+122810-2425,122810,2024/25,Aïssa Mandi,Defender,Centre-back,Sofascore (main role chosen by model),0.72
+934235-2425,934235,2024/25,Bukayo Saka,Attacker,Winger,Sofascore,1.0
+927353-2425,927353,2024/25,Curtis Jones,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.65
+910026-2425,910026,2024/25,Bryan Gil,Midfielder,Winger,Model,0.78
+1800245-2526,1800245,2025/26,Jesús Rodriguez,Midfielder,Winger,Sofascore,1.0
+1154605-2425,1154605,2024/25,Désiré Doué,Attacker,Winger,Model,0.55
+794298-2425,794298,2024/25,Deniz Undav,Attacker,Striker,Sofascore (main role chosen by model),0.86
+923894-2526,923894,2025/26,Wesley Fofana,Defender,Centre-back,Sofascore (main role chosen by model),0.83
+877544-2526,877544,2025/26,Ragnar Ache,Attacker,Striker,Sofascore,1.0
+155995-2425,155995,2024/25,Marquinhos,Defender,Centre-back,Model,0.98
+991479-2526,991479,2025/26,Anthony Rouault,Defender,Centre-back,Sofascore,1.0
+1215906-2526,1215906,2025/26,Afonso Moreira,Attacker,Winger,Sofascore,1.0
+891510-2526,891510,2025/26,Chris Führich,Midfielder,Winger,Sofascore (main role chosen by model),0.84
+936849-2526,936849,2025/26,Kaoru Mitoma,Midfielder,Winger,Sofascore,1.0
+171961-2526,171961,2025/26,Vincenzo Grifo,Midfielder,Winger,Sofascore,1.0
+91046-2425,91046,2024/25,Stefan de Vrij,Defender,Centre-back,Model,0.95
+836711-2526,836711,2025/26,Jan-Niklas Beste,Midfielder,Winger,Sofascore,1.0
+70996-2425,70996,2024/25,Kevin De Bruyne,Midfielder,Attacking midfielder,Model,0.73
+126816-2425,126816,2024/25,Francesco Acerbi,Defender,Centre-back,Model,0.89
+984527-2425,984527,2024/25,Abdoulaye Ndiaye,Defender,Centre-back,Model,0.93
+901892-2526,901892,2025/26,Albert Sambi Lokonga,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.51
+1014287-2526,1014287,2025/26,Jamil Siebert,Defender,Centre-back,Model,0.82
+957602-2526,957602,2025/26,Riccardo Calafiori,Defender,Full-back,Model,0.89
+1156645-2526,1156645,2025/26,Raúl Asencio,Defender,Centre-back,Model,0.83
+355492-2425,355492,2024/25,Konrad Laimer,Defender,Full-back,Sofascore,1.0
+856739-2526,856739,2025/26,Lutsharel Geertruida,Defender,Full-back,Model,0.64
+985933-2425,985933,2024/25,Joseph Okumu,Defender,Centre-back,Model,0.82
+944973-2425,944973,2024/25,Nuno Tavares,Defender,Full-back,Model,1.0
+894733-2425,894733,2024/25,Marshall Munetsi,Midfielder,Box-to-box midfielder,Model,0.32
+280609-2425,280609,2024/25,Patrik Schick,Attacker,Striker,Sofascore,1.0
+985923-2526,985923,2025/26,Hicham Boudaoui,Midfielder,Defensive midfielder,Sofascore,1.0
+608362-2526,608362,2025/26,Oliver Burke,Attacker,Winger,Sofascore (main role chosen by model),0.54
+828571-2425,828571,2024/25,Bernardo,Defender,Centre-back,Sofascore (main role chosen by model),0.87
+592098-2425,592098,2024/25,Jorge Sáenz,Defender,Centre-back,Model,0.94
+1426228-2526,1426228,2025/26,Eli Junior Kroupi,Midfielder,Attacking midfielder,Model,0.72
+975798-2526,975798,2025/26,Malik Tillman,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.54
+1085400-2526,1085400,2025/26,Nico Williams,Midfielder,Winger,Model,0.97
+898815-2526,898815,2025/26,Sam Beukema,Defender,Centre-back,Model,0.78
+108484-2526,108484,2025/26,Juan Jesus,Defender,Centre-back,Model,0.94
+822340-2425,822340,2024/25,Phillip Tietz,Attacker,Striker,Sofascore,1.0
+989768-2425,989768,2024/25,Nuno Mendes,Defender,Full-back,Model,0.97
+945122-2425,945122,2024/25,Matheus Nunes,Defender,Full-back,Sofascore,1.0
+100621-2425,100621,2024/25,Joshua King,Attacker,Striker,Model,0.9
+1473491-2526,1473491,2025/26,Senny Mayulu,Midfielder,Attacking midfielder,Model,0.4
+1063235-2526,1063235,2025/26,Mohamed Ali Cho,Attacker,Striker,Sofascore (main role chosen by model),0.75
+143344-2425,143344,2024/25,Massadio Haïdara,Defender,Full-back,Model,0.95
+864169-2526,864169,2025/26,Pau Torres,Defender,Centre-back,Model,0.81
+990201-2425,990201,2024/25,Jamie Leweling,Midfielder,Winger,Sofascore,1.0
+892979-2425,892979,2024/25,Oumar Solet,Defender,Centre-back,Sofascore (main role chosen by model),0.71
+1445625-2526,1445625,2025/26,Jérémy Jacquet,Defender,Centre-back,Sofascore,1.0
+1156645-2425,1156645,2024/25,Raúl Asencio,Defender,Centre-back,Model,0.85
+845385-2526,845385,2025/26,Brais Méndez,Midfielder,Winger,Model,0.68
+1142175-2526,1142175,2025/26,Kobbie Mainoo,Midfielder,Box-to-box midfielder,Model,0.48
+949962-2526,949962,2025/26,Ferrán Jutglà,Attacker,Striker,Model,0.77
+1031548-2425,1031548,2024/25,Alieu Fadera,Attacker,Winger,Model,0.87
+149380-2526,149380,2025/26,Harry Maguire,Defender,Centre-back,Model,0.92
+1142588-2526,1142588,2025/26,Pablo Barrios,Midfielder,Box-to-box midfielder,Model,0.59
+917087-2425,917087,2024/25,Kang-in Lee,Midfielder,Attacking midfielder,Model,0.54
+974581-2526,974581,2025/26,Ivan Smolčić,Defender,Full-back,Model,0.74
+318963-2526,318963,2025/26,Aleksandr Golovin,Midfielder,Winger,Sofascore (main role chosen by model),0.51
+791190-2425,791190,2024/25,Rodrigo Bentancur,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.56
+1006489-2526,1006489,2025/26,Loïc Badé,Defender,Centre-back,Sofascore,1.0
+920680-2425,920680,2024/25,Gabriel Osho,Defender,Centre-back,Model,0.86
+1002764-2425,1002764,2024/25,Sergio Carreira,Midfielder,Winger,Sofascore,1.0
+796206-2526,796206,2025/26,Kristijan Jakić,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.62
+929199-2425,929199,2024/25,Carlos Augusto,Defender,Full-back,Sofascore (main role chosen by model),0.5
+135700-2526,135700,2025/26,Hakan Çalhanoğlu,Midfielder,Defensive midfielder,Model,0.56
+906275-2425,906275,2024/25,Yann Bisseck,Defender,Centre-back,Sofascore (main role chosen by model),0.67
+855810-2425,855810,2024/25,Timothy Weah,Midfielder,Winger,Sofascore (main role chosen by model),0.71
+1197153-2526,1197153,2025/26,Junior Mwanga,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.88
+893549-2526,893549,2025/26,Tijjani Reijnders,Midfielder,Winger,Model,0.7
+966621-2425,966621,2024/25,Esteban Lepaul,Attacker,Striker,Sofascore,1.0
+1082981-2526,1082981,2025/26,Pablo Torre,Midfielder,Winger,Model,0.35
+904970-2425,904970,2024/25,Conor Gallagher,Midfielder,Defensive midfielder,Model,0.43
+795222-2526,795222,2025/26,Frenkie de Jong,Midfielder,Box-to-box midfielder,Model,0.63
+1516324-2526,1516324,2025/26,Mariano Troilo,Defender,Centre-back,Model,0.89
+1020422-2526,1020422,2025/26,Yuito Suzuki,Midfielder,Attacking midfielder,Sofascore,1.0
+980623-2425,980623,2024/25,Nick Woltemade,Attacker,Striker,Sofascore,1.0
+48480-2526,48480,2025/26,Pascal Groß,Midfielder,Full-back,Model,0.64
+1063235-2425,1063235,2024/25,Mohamed Ali Cho,Attacker,Striker,Sofascore (main role chosen by model),0.51
+1126569-2526,1126569,2025/26,Bilal El Khannouss,Midfielder,Attacking midfielder,Sofascore,1.0
+987504-2526,987504,2025/26,Patrick Wimmer,Midfielder,Winger,Sofascore,1.0
+293519-2425,293519,2024/25,Leroy Sané,Midfielder,Winger,Model,0.88
+555540-2425,555540,2024/25,Lorenzo Pellegrini,Attacker,Winger,Model,0.44
+189061-2526,189061,2025/26,Jack Grealish,Midfielder,Winger,Model,0.45
+923973-2425,923973,2024/25,Amadou Onana,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.51
+226978-2526,226978,2025/26,Julian Brandt,Attacker,Attacking midfielder,Sofascore (main role chosen by model),0.84
+977679-2526,977679,2025/26,Luís Henrique,Midfielder,Winger,Model,0.41
+966801-2425,966801,2024/25,Oihan Sancet,Midfielder,Attacking midfielder,Sofascore,1.0
+1000483-2425,1000483,2024/25,Marc Casadó,Midfielder,Defensive midfielder,Model,0.72
+588566-2526,588566,2025/26,Unai López,Midfielder,Defensive midfielder,Model,0.61
+896569-2526,896569,2025/26,Kim Min-jae,Defender,Centre-back,Sofascore,1.0
+560756-2526,560756,2025/26,Dani Calvo,Defender,Centre-back,Model,0.95
+887275-2526,887275,2025/26,Matteo Tramoni,Attacker,Winger,Model,0.91
+137155-2425,137155,2024/25,Joel Pohjanpalo,Attacker,Striker,Model,0.96
+1190938-2526,1190938,2025/26,Martial Godo,Midfielder,Winger,Sofascore,1.0
+168903-2425,168903,2024/25,Robert Andrich,Defender,Defensive midfielder,Sofascore (main role chosen by model),0.69
+817957-2526,817957,2025/26,Christian Pulišić,Attacker,Winger,Model,0.64
+788255-2425,788255,2024/25,Fikayo Tomori,Defender,Centre-back,Sofascore (main role chosen by model),0.86
+1065261-2526,1065261,2025/26,Jonathan Rowe,Attacker,Winger,Model,0.84
+845742-2425,845742,2024/25,Adrian Beck,Midfielder,Attacking midfielder,Model,0.51
+997012-2425,997012,2024/25,Ansgar Knauff,Attacker,Winger,Model,0.95
+920525-2425,920525,2024/25,Moritz Jenz,Defender,Centre-back,Sofascore,1.0
+378340-2526,378340,2025/26,Marius Bülter,Attacker,Striker,Sofascore (main role chosen by model),0.78
+1128530-2425,1128530,2024/25,Neil El Aynaoui,Midfielder,Defensive midfielder,Model,0.45
+973536-2526,973536,2025/26,Martín Satriano,Attacker,Attacking midfielder,Model,0.45
+1102502-2425,1102502,2024/25,Quentin Merlin,Defender,Winger,Sofascore (main role chosen by model),0.78
+122848-2425,122848,2024/25,Cristiano Biraghi,Defender,Full-back,Model,0.99
+927361-2425,927361,2024/25,James Garner,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.6
+976381-2526,976381,2025/26,Gustav Isaksen,Attacker,Winger,Model,0.4
+592010-2425,592010,2024/25,Mikel Merino,Midfielder,Attacking midfielder,Model,0.4
+1195784-2425,1195784,2024/25,Malick Fofana,Midfielder,Winger,Model,0.98
+831400-2425,831400,2024/25,Mathias Pereira Lage,Attacker,Winger,Sofascore,1.0
+84251-2425,84251,2024/25,Kevin Kampl,Midfielder,Full-back,Model,0.53
+1090019-2526,1090019,2025/26,Martin Baturina,Midfielder,Attacking midfielder,Model,0.54
+980628-2425,980628,2024/25,Maximilian Beier,Attacker,Attacking midfielder,Sofascore (main role chosen by model),0.61
+800417-2526,800417,2025/26,Ola Aina,Defender,Full-back,Model,0.93
+257091-2425,257091,2024/25,Duje Ćaleta-Car,Defender,Centre-back,Sofascore,1.0
+581314-2425,581314,2024/25,Valentin Rongier,Midfielder,Defensive midfielder,Sofascore,1.0
+787505-2425,787505,2024/25,Benjamin Pavard,Defender,Centre-back,Sofascore (main role chosen by model),0.71
+246999-2425,246999,2024/25,Raphaël Guerreiro,Midfielder,Box-to-box midfielder,Model,0.34
+996910-2526,996910,2025/26,Bashir Humphreys,Defender,Full-back,Model,0.64
+976421-2425,976421,2024/25,Castello Lukeba,Defender,Centre-back,Sofascore,1.0
+193554-2526,193554,2025/26,Will Hughes,Midfielder,Box-to-box midfielder,Model,0.47
+978062-2425,978062,2024/25,Alexander Prass,Midfielder,Full-back,Model,0.81
+876214-2425,876214,2024/25,Eric García,Defender,Full-back,Sofascore (main role chosen by model),0.48
+954056-2526,954056,2025/26,Nico González,Midfielder,Defensive midfielder,Model,0.54
+52663-2425,52663,2024/25,Óscar de Marcos,Defender,Full-back,Model,0.93
+998253-2425,998253,2024/25,Jake O'Brien,Defender,Centre-back,Sofascore (main role chosen by model),0.53
+865523-2526,865523,2025/26,Noah Okafor,Attacker,Winger,Model,0.59
+1012177-2526,1012177,2025/26,Lorenzo Bernasconi,Midfielder,Full-back,Model,0.63
+910031-2526,910031,2025/26,Alex Baena,Midfielder,Winger,Model,0.87
+1019321-2526,1019321,2025/26,Igor Matanović,Attacker,Striker,Sofascore,1.0
+1108441-2526,1108441,2025/26,Lucas Beraldo,Defender,Centre-back,Sofascore,1.0
+957604-2526,957604,2025/26,Pavel Šulc,Attacker,Attacking midfielder,Sofascore,1.0
+1121923-2425,1121923,2024/25,Antonio Nusa,Attacker,Winger,Sofascore,1.0
+921789-2526,921789,2025/26,Rasmus Kristensen,Defender,Full-back,Sofascore (main role chosen by model),0.95
+874705-2425,874705,2024/25,Samuel Lino,Midfielder,Attacking midfielder,Model,0.52
+843665-2425,843665,2024/25,Alphonso Davies,Defender,Full-back,Model,0.99
+835484-2526,835484,2025/26,Fran Beltrán,Midfielder,Defensive midfielder,Model,0.5
+1400993-2526,1400993,2025/26,Michel Diaz,Defender,Centre-back,Sofascore,1.0
+309078-2425,309078,2024/25,Alexander Sørloth,Attacker,Striker,Sofascore,1.0
+116955-2425,116955,2024/25,Saúl Ñíguez,Midfielder,Defensive midfielder,Model,0.55
+37151-2526,37151,2025/26,Henrikh Mkhitaryan,Midfielder,Box-to-box midfielder,Model,0.33
+76132-2425,76132,2024/25,Milan Đurić,Attacker,Striker,Model,1.0
+95381-2425,95381,2024/25,Kevin Stöger,Midfielder,Attacking midfielder,Model,0.36
+1010726-2526,1010726,2025/26,Jan Uwe Thielmann,Midfielder,Winger,Sofascore (main role chosen by model),0.97
+794937-2425,794937,2024/25,Carles Aleñá,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.79
+103417-2425,103417,2024/25,Isco,Midfielder,Attacking midfielder,Model,0.76
+806076-2526,806076,2025/26,Ludovic Blas,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.6
+66518-2425,66518,2024/25,Mario Götze,Midfielder,Attacking midfielder,Model,0.59
+905163-2526,905163,2025/26,Mohammed Kudus,Midfielder,Winger,Model,0.95
+1160559-2526,1160559,2025/26,Oliver Provstgaard,Defender,Centre-back,Model,0.92
+1083832-2526,1083832,2025/26,Kervin Arriaga,Midfielder,Box-to-box midfielder,Model,0.42
+845170-2526,845170,2025/26,Caio Henrique,Defender,Full-back,Sofascore,1.0
+901850-2425,901850,2024/25,Nicolò Fagioli,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.55
+358084-2425,358084,2024/25,Cameron Burgess,Defender,Centre-back,Model,0.92
+913695-2425,913695,2024/25,José Copete,Defender,Centre-back,Sofascore,1.0
+934386-2425,934386,2024/25,Jérémy Doku,Midfielder,Winger,Sofascore,1.0
+973887-2526,973887,2025/26,Eduardo Camavinga,Midfielder,Defensive midfielder,Model,0.57
+892430-2425,892430,2024/25,Fali Candé,Defender,Centre-back,Model,0.73
+971005-2526,971005,2025/26,Nicolò Cambiaghi,Attacker,Winger,Model,0.91
+577726-2526,577726,2025/26,Ramy Bensebaini,Defender,Full-back,Model,0.63
+801306-2425,801306,2024/25,Pierre Lees Melou,Midfielder,Defensive midfielder,Sofascore,1.0
+972886-2526,972886,2025/26,Fabiano Parisi,Defender,Full-back,Model,0.99
+873189-2425,873189,2024/25,Juan Foyth,Defender,Centre-back,Model,0.92
+917087-2526,917087,2025/26,Kang-in Lee,Midfielder,Box-to-box midfielder,Model,0.39
+869888-2425,869888,2024/25,Alessio Zerbin,Attacker,Winger,Model,0.97
+839981-2526,839981,2025/26,Lucas Paquetá,Midfielder,Winger,Model,0.26
+792122-2526,792122,2025/26,Josh Cullen,Midfielder,Defensive midfielder,Model,0.43
+851254-2425,851254,2024/25,Amos Pieper,Defender,Centre-back,Model,0.92
+827606-2526,827606,2025/26,Rodri,Midfielder,Defensive midfielder,Model,0.56
+857482-2526,857482,2025/26,Filip Ugrinić,Midfielder,Full-back,Model,0.53
+1154687-2425,1154687,2024/25,Nathan Zeze,Defender,Centre-back,Model,0.89
+122951-2425,122951,2024/25,Casemiro,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.74
+1418649-2526,1418649,2025/26,Finn Jeltsch,Defender,Centre-back,Model,0.55
+907463-2425,907463,2024/25,Felix Nmecha,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.56
+880218-2526,880218,2025/26,Takefusa Kubo,Midfielder,Winger,Model,0.97
+1392592-2425,1392592,2024/25,Roberto Fernández,Attacker,Striker,Sofascore,1.0
+794953-2526,794953,2025/26,Kevin Danso,Defender,Centre-back,Model,0.82
+878081-2526,878081,2025/26,Ermedin Demirović,Attacker,Striker,Model,0.97
+851254-2526,851254,2025/26,Amos Pieper,Defender,Centre-back,Model,0.87
+328701-2425,328701,2024/25,Ryan Manning,Defender,Full-back,Model,0.98
+593526-2425,593526,2024/25,Nicolas Pépé,Midfielder,Winger,Sofascore (main role chosen by model),0.84
+1400650-2526,1400650,2025/26,Lewis Miley,Midfielder,Full-back,Model,0.52
+901891-2425,901891,2024/25,Alexis Saelemaekers,Midfielder,Winger,Sofascore,1.0
+963198-2526,963198,2025/26,Chrislain Matsima,Defender,Centre-back,Model,0.78
+542634-2526,542634,2025/26,Pacha,Defender,Full-back,Model,1.0
+360718-2526,360718,2025/26,Carl Starfelt,Defender,Centre-back,Model,0.97
+944973-2526,944973,2025/26,Nuno Tavares,Defender,Full-back,Model,1.0
+142622-2526,142622,2025/26,Antonio Rüdiger,Defender,Centre-back,Model,0.94
+803174-2526,803174,2025/26,Antonee Robinson,Defender,Full-back,Model,0.98
+96365-2425,96365,2024/25,Iñigo Ruiz de Galarreta,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.52
+908716-2526,908716,2025/26,Miguel Gutiérrez,Defender,Full-back,Model,0.92
+866810-2425,866810,2024/25,Andoni Gorosabel,Defender,Full-back,Model,0.89
+859027-2526,859027,2025/26,Maxence Caqueret,Midfielder,Box-to-box midfielder,Model,0.5
+39482-2425,39482,2024/25,Milan Badelj,Midfielder,Defensive midfielder,Model,0.53
+1119502-2526,1119502,2025/26,Ernest Poku,Attacker,Winger,Model,0.71
+889259-2526,889259,2025/26,Khvicha Kvaratskhelia,Attacker,Attacking midfielder,Model,0.64
+803039-2526,803039,2025/26,Donyell Malen,Attacker,Striker,Model,1.0
+555540-2526,555540,2025/26,Lorenzo Pellegrini,Attacker,Winger,Model,0.76
+85859-2526,85859,2025/26,Antoine Griezmann,Attacker,Winger,Model,0.88
+856729-2425,856729,2024/25,Samuele Birindelli,Midfielder,Winger,Model,0.64
+146101-2425,146101,2024/25,Eric Dier,Defender,Centre-back,Model,0.94
+877302-2425,877302,2024/25,András Schäfer,Midfielder,Defensive midfielder,Model,0.48
+1151803-2425,1151803,2024/25,Kévin Danois,Midfielder,Defensive midfielder,Sofascore,1.0
+1397168-2526,1397168,2025/26,Patrick Dorgu,Midfielder,Winger,Model,0.84
+934384-2425,934384,2024/25,Adrián Bernabé,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.56
+1142251-2526,1142251,2025/26,Aleksandar Pavlović,Midfielder,Defensive midfielder,Model,0.54
+901325-2526,901325,2025/26,Nicolás González,Midfielder,Attacking midfielder,Model,0.45
+796047-2425,796047,2024/25,Aleix García,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.61
+1142251-2425,1142251,2024/25,Aleksandar Pavlović,Midfielder,Defensive midfielder,Model,0.68
+798835-2425,798835,2024/25,Giovani Lo Celso,Midfielder,Attacking midfielder,Model,0.64
+873554-2425,873554,2024/25,Omar Marmoush,Attacker,Striker,Model,0.64
+161717-2425,161717,2024/25,James Ward-Prowse,Midfielder,Defensive midfielder,Model,0.48
+280453-2425,280453,2024/25,Franck Honorat,Midfielder,Winger,Sofascore,1.0
+814873-2526,814873,2025/26,Vitaly Janelt,Midfielder,Defensive midfielder,Model,0.37
+940054-2425,940054,2024/25,Karim Adeyemi,Attacker,Striker,Model,0.65
+1525367-2526,1525367,2025/26,Ebenezer Akinsanmiro,Midfielder,Defensive midfielder,Model,0.48
+1009372-2425,1009372,2024/25,Georges Mikautadze,Attacker,Striker,Sofascore,1.0
+997152-2526,997152,2025/26,Maxim De Cuyper,Defender,Full-back,Model,0.99
+352668-2425,352668,2024/25,Tosin Adarabioyo,Defender,Centre-back,Model,0.95
+106662-2425,106662,2024/25,Stefan Bell,Defender,Centre-back,Model,0.85
+852404-2526,852404,2025/26,Mattéo Guendouzi,Midfielder,Box-to-box midfielder,Model,0.48
+1194333-2526,1194333,2025/26,Abdukodir Khusanov,Defender,Centre-back,Model,0.76
+814590-2425,814590,2024/25,Marcus Rashford,Attacker,Winger,Sofascore,1.0
+877036-2425,877036,2024/25,Anass Zaroury,Midfielder,Winger,Model,0.83
+801411-2425,801411,2024/25,Derek Cornelius,Defender,Centre-back,Model,0.91
+344751-2425,344751,2024/25,Baptiste Santamaria,Midfielder,Defensive midfielder,Model,0.7
+829932-2425,829932,2024/25,Cristian Romero,Defender,Centre-back,Sofascore,1.0
+954061-2526,954061,2025/26,Arnaud Kalimuendo,Attacker,Striker,Model,0.83
+256219-2425,256219,2024/25,Paulo Dybala,Attacker,Attacking midfielder,Model,0.6
+826204-2526,826204,2025/26,Boubacar Kamara,Midfielder,Defensive midfielder,Model,0.67
+919027-2425,919027,2024/25,Ali Abdi,Defender,Full-back,Model,0.99
+944899-2425,944899,2024/25,Valentin Gendrey,Defender,Full-back,Model,0.98
+1597145-2526,1597145,2025/26,Abdelhamid Ait Boudlal,Defender,Centre-back,Model,0.81
+591750-2425,591750,2024/25,Joan Jordán,Midfielder,Box-to-box midfielder,Model,0.43
+1092769-2425,1092769,2024/25,Yáser Asprilla,Midfielder,Winger,Model,0.79
+142018-2425,142018,2024/25,Iván Sánchez,Midfielder,Winger,Model,0.78
+1013842-2425,1013842,2024/25,Emmanuel Agbadou,Defender,Centre-back,Model,0.93
+1008259-2526,1008259,2025/26,Javier Rueda,Midfielder,Winger,Model,0.76
+1534422-2526,1534422,2025/26,Oso,Midfielder,Winger,Model,0.86
+835485-2425,835485,2024/25,Brahim Díaz,Midfielder,Attacking midfielder,Model,0.65
+1129360-2526,1129360,2025/26,Clemens Riedel,Defender,Centre-back,Model,0.89
+959806-2526,959806,2025/26,Kenneth Taylor,Midfielder,Box-to-box midfielder,Model,0.47
+877102-2526,877102,2025/26,Nayef Aguerd,Defender,Centre-back,Model,0.9
+1067120-2526,1067120,2025/26,Eren Dinkçi,Attacker,Attacking midfielder,Model,0.62
+1002711-2526,1002711,2025/26,Pape Matar Sarr,Midfielder,Full-back,Model,0.56
+39182-2526,39182,2025/26,Dani Parejo,Midfielder,Defensive midfielder,Model,0.55
+1066042-2526,1066042,2025/26,Julian Niehues,Midfielder,Box-to-box midfielder,Model,0.46
+798835-2526,798835,2025/26,Giovani Lo Celso,Midfielder,Attacking midfielder,Model,0.52
+355486-2526,355486,2025/26,Stefan Posch,Defender,Centre-back,Model,0.64
+1012179-2425,1012179,2024/25,Jacopo Fazzini,Midfielder,Winger,Model,0.55
+286909-2425,286909,2024/25,Przemysław Frankowski,Midfielder,Full-back,Model,0.7
+831005-2526,831005,2025/26,Raphinha,Midfielder,Attacking midfielder,Model,0.65
+126816-2526,126816,2025/26,Francesco Acerbi,Defender,Centre-back,Model,0.92
+856123-2425,856123,2024/25,Emerson Royal,Defender,Full-back,Model,0.86
+1410148-2526,1410148,2025/26,Mamadou Coulibaly,Midfielder,Defensive midfielder,Model,0.36
+1094106-2526,1094106,2025/26,Marc Pubill,Defender,Centre-back,Model,0.83
+1129751-2425,1129751,2024/25,Julien Le Cardinal,Defender,Centre-back,Model,0.88
+794995-2425,794995,2024/25,Niklas Dorsch,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.53
+1127313-2526,1127313,2025/26,Tom Louchet,Midfielder,Winger,Model,0.55
+935543-2425,935543,2024/25,Dwight McNeil,Midfielder,Winger,Model,0.63
+860307-2526,860307,2025/26,Facundo Medina,Defender,Full-back,Model,0.56
+983066-2526,983066,2025/26,Andrew Omobamidele,Defender,Centre-back,Model,0.96
+1088565-2425,1088565,2024/25,Ramón Terrats,Midfielder,Winger,Model,0.89
+814594-2526,814594,2025/26,Achraf Hakimi,Defender,Full-back,Model,1.0
+964994-2526,964994,2025/26,Joško Gvardiol,Defender,Centre-back,Model,0.62
+1468090-2425,1468090,2024/25,Alfon González,Attacker,Winger,Model,0.47
+547410-2526,547410,2025/26,Martin Ødegaard,Midfielder,Box-to-box midfielder,Model,0.47
+255389-2425,255389,2024/25,Leandro Paredes,Midfielder,Defensive midfielder,Model,0.73
+985086-2526,985086,2025/26,Morato,Defender,Centre-back,Model,0.95
+958380-2425,958380,2024/25,Antony,Midfielder,Winger,Sofascore,1.0
+307284-2425,307284,2024/25,Mario Lemina,Midfielder,Full-back,Model,0.34
+1130307-2526,1130307,2025/26,Karim Dermane,Attacker,Attacking midfielder,Model,0.74
+1154605-2526,1154605,2025/26,Désiré Doué,Attacker,Attacking midfielder,Model,0.77
+966849-2526,966849,2025/26,Saud Abdulhamid,Midfielder,Full-back,Model,0.49
+256219-2526,256219,2025/26,Paulo Dybala,Attacker,Attacking midfielder,Model,0.55
+1100646-2526,1100646,2025/26,Martim Neto,Midfielder,Box-to-box midfielder,Model,0.29
+1649918-2526,1649918,2025/26,Carlos Espí,Attacker,Striker,Model,0.95
+146866-2526,146866,2025/26,Gerard Moreno,Attacker,Attacking midfielder,Model,0.6
+1108450-2526,1108450,2025/26,Zaid Romero,Defender,Centre-back,Model,0.55
+1471671-2526,1471671,2025/26,Jaydee Canvot,Defender,Centre-back,Model,0.89
+1154935-2526,1154935,2025/26,Hugo Álvarez,Midfielder,Winger,Model,0.8
+979222-2425,979222,2024/25,Francisco Conceição,Attacker,Winger,Sofascore (main role chosen by model),0.77
+1120669-2526,1120669,2025/26,Hugo Sotelo,Midfielder,Defensive midfielder,Model,0.57
+95381-2526,95381,2025/26,Kevin Stöger,Midfielder,Defensive midfielder,Model,0.62
+939830-2526,939830,2025/26,Jonathan Burkardt,Attacker,Striker,Model,0.93
+826004-2425,826004,2024/25,Manu Morlanes,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.57
+814023-2526,814023,2025/26,Eray Cömert,Defender,Centre-back,Model,0.78
+1109771-2425,1109771,2024/25,Adam Wharton,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.59
+1146148-2526,1146148,2025/26,Jean-Mattéo Bahoya,Attacker,Winger,Model,0.77
+122573-2425,122573,2024/25,Steven Skrzybski,Attacker,Attacking midfielder,Model,0.69
+94758-2425,94758,2024/25,Ben Davies,Defender,Centre-back,Model,0.93
+156019-2425,156019,2024/25,Hernani,Midfielder,Defensive midfielder,Model,0.63
+1156353-2425,1156353,2024/25,Kamory Doumbia,Midfielder,Attacking midfielder,Sofascore,1.0
+69256-2425,69256,2024/25,Kieran Trippier,Defender,Full-back,Model,0.98
+859026-2526,859026,2025/26,Amine Gouiri,Attacker,Winger,Model,0.35
+1464641-2526,1464641,2025/26,Chema Andrés,Midfielder,Box-to-box midfielder,Model,0.46
+1085913-2526,1085913,2025/26,Martin Vitík,Defender,Centre-back,Model,0.89
+184661-2425,184661,2024/25,Leon Goretzka,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.6
+1129935-2526,1129935,2025/26,Tom Bischof,Midfielder,Defensive midfielder,Model,0.51
+906963-2526,906963,2025/26,Andrias Edmundsson,Defender,Centre-back,Model,0.79
+1864760-2526,1864760,2025/26,Hennes Behrens,Defender,Full-back,Model,1.0
+978062-2526,978062,2025/26,Alexander Prass,Midfielder,Box-to-box midfielder,Model,0.36
+888340-2425,888340,2024/25,Michael Svoboda,Defender,Centre-back,Model,0.69
+944660-2526,944660,2025/26,Thiago Almada,Midfielder,Attacking midfielder,Model,0.57
+1398526-2526,1398526,2025/26,Miguel Román,Midfielder,Defensive midfielder,Model,0.49
+609752-2526,609752,2025/26,Guido Rodríguez,Midfielder,Box-to-box midfielder,Model,0.49
+1154657-2526,1154657,2025/26,Mamadou Sarr,Defender,Centre-back,Model,0.92
+576266-2526,576266,2025/26,Philipp Lienhart,Defender,Centre-back,Model,0.64
+930189-2526,930189,2025/26,Samuele Ricci,Midfielder,Box-to-box midfielder,Model,0.51
+891651-2425,891651,2024/25,Keven Schlotterbeck,Defender,Centre-back,Sofascore (main role chosen by model),0.75
+359272-2526,359272,2025/26,Sofyan Amrabat,Midfielder,Defensive midfielder,Model,0.76
+252343-2526,252343,2025/26,Adam Dźwigała,Defender,Centre-back,Model,0.65
+850993-2425,850993,2024/25,David Neres,Attacker,Winger,Model,0.96
+965357-2425,965357,2024/25,Osame Sahraoui,Midfielder,Winger,Model,0.63
+922928-2526,922928,2025/26,Alessandro Zanoli,Midfielder,Full-back,Model,0.6
+1190933-2526,1190933,2025/26,João Neves,Midfielder,Box-to-box midfielder,Model,0.54
+368120-2526,368120,2025/26,Nabil Bentaleb,Midfielder,Defensive midfielder,Model,0.45
+804909-2425,804909,2024/25,Albert Guðmundsson,Attacker,Striker,Sofascore (main role chosen by model),0.55
+280441-2425,280441,2024/25,Kingsley Coman,Midfielder,Winger,Model,0.93
+1861975-2526,1861975,2025/26,Lennart Karl,Midfielder,Attacking midfielder,Model,0.73
+1428699-2526,1428699,2025/26,Andrés Castrin,Defender,Centre-back,Model,0.74
+1142249-2425,1142249,2024/25,Frans Krätzig,Defender,Full-back,Model,0.98
+1105779-2526,1105779,2025/26,Andrey Santos,Midfielder,Defensive midfielder,Model,0.59
+859024-2425,859024,2024/25,Yacine Adli,Midfielder,Box-to-box midfielder,Model,0.54
+887500-2425,887500,2024/25,Danel Sinani,Attacker,Attacking midfielder,Sofascore (main role chosen by model),0.58
+1012657-2526,1012657,2025/26,Lucas Gourna-Douath,Midfielder,Defensive midfielder,Model,0.6
+1091116-2425,1091116,2024/25,Arda Güler,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.4
+979479-2526,979479,2025/26,Gennaro Borrelli,Attacker,Striker,Model,0.99
+980916-2425,980916,2024/25,Alexander Bernhardsson,Midfielder,Winger,Model,0.65
+825681-2425,825681,2024/25,Romain Del Castillo,Midfielder,Winger,Sofascore,1.0
+989186-2425,989186,2024/25,Ignace Van der Brempt,Defender,Full-back,Model,0.9
+861981-2526,861981,2025/26,Nikolas Nartey,Midfielder,Winger,Model,0.44
+1022084-2425,1022084,2024/25,Tanner Tessmann,Midfielder,Defensive midfielder,Sofascore,1.0
+1493689-2425,1493689,2024/25,Assane Diao,Midfielder,Winger,Model,0.55
+1084399-2526,1084399,2025/26,Carlos Vicente,Midfielder,Winger,Model,0.95
+787941-2526,787941,2025/26,Frank Anguissa,Midfielder,Box-to-box midfielder,Model,0.54
+1153270-2425,1153270,2024/25,Fermín López,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.95
+793988-2425,793988,2024/25,Orel Mangala,Midfielder,Box-to-box midfielder,Model,0.41
+960114-2526,960114,2025/26,Olivier Deman,Defender,Full-back,Model,0.96
+35166-2425,35166,2024/25,Thomas Müller,Midfielder,Attacking midfielder,Model,0.71
+234142-2425,234142,2024/25,Florian Tardieu,Midfielder,Box-to-box midfielder,Model,0.5
+989768-2526,989768,2025/26,Nuno Mendes,Defender,Full-back,Model,0.99
+909966-2526,909966,2025/26,Largie Ramazani,Midfielder,Attacking midfielder,Model,0.92
+187433-2425,187433,2024/25,Serge Gnabry,Midfielder,Winger,Model,0.95
+1048820-2425,1048820,2024/25,Noah Weißhaupt,Midfielder,Winger,Model,0.99
+1035695-2526,1035695,2025/26,Fodé Doucouré,Midfielder,Winger,Model,0.79
+190883-2526,190883,2025/26,Branco Van den Boomen,Midfielder,Defensive midfielder,Model,0.61
+229740-2526,229740,2025/26,Alberto Moreno,Defender,Full-back,Model,0.89
+1083007-2425,1083007,2024/25,Mika Biereth,Attacker,Striker,Model,0.97
+859999-2526,859999,2025/26,Lisandro Martínez,Defender,Centre-back,Model,0.77
+606346-2526,606346,2025/26,Eric Bailly,Defender,Centre-back,Model,0.83
+814882-2425,814882,2024/25,Nikola Moro,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.55
+879746-2425,879746,2024/25,Leo Østigård,Defender,Centre-back,Sofascore,1.0
+187433-2526,187433,2025/26,Serge Gnabry,Midfielder,Attacking midfielder,Model,0.64
+305278-2526,305278,2025/26,Diego Llorente,Defender,Centre-back,Model,0.95
+966547-2526,966547,2025/26,Noni Madueke,Attacker,Winger,Model,0.96
+547838-2425,547838,2024/25,Dani Ceballos,Midfielder,Defensive midfielder,Model,0.81
+294597-2526,294597,2025/26,Federico Bernardeschi,Attacker,Attacking midfielder,Model,0.78
+831246-2526,831246,2025/26,Igor Silva,Defender,Full-back,Model,0.86
+789071-2425,789071,2024/25,Dani Olmo,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.86
+1174937-2526,1174937,2025/26,Endrick,Attacker,Striker,Model,0.81
+1102503-2526,1102503,2025/26,Ahmadou Bamba Dieng,Attacker,Striker,Model,0.99
+991479-2425,991479,2024/25,Anthony Rouault,Defender,Centre-back,Sofascore,1.0
+21555-2526,21555,2025/26,César Azpilicueta,Defender,Full-back,Model,0.66
+149370-2526,149370,2025/26,Moi Gómez,Midfielder,Box-to-box midfielder,Model,0.55
+286909-2526,286909,2025/26,Przemysław Frankowski,Midfielder,Full-back,Model,0.83
+940054-2526,940054,2025/26,Karim Adeyemi,Attacker,Winger,Model,0.81
+846036-2425,846036,2024/25,Ben White,Defender,Full-back,Model,0.94
+927405-2526,927405,2025/26,Woo-Yeong Jeong,Attacker,Winger,Model,0.79
+983601-2526,983601,2025/26,Kieron Bowie,Attacker,Striker,Model,0.95
+927405-2425,927405,2024/25,Woo-Yeong Jeong,Attacker,Winger,Model,0.49
+1137814-2526,1137814,2025/26,Sergi Altimira,Midfielder,Defensive midfielder,Model,0.68
+982778-2526,982778,2025/26,Devyne Rensch,Midfielder,Full-back,Model,0.72
+1401005-2526,1401005,2025/26,Remy Labeau Lascary,Attacker,Striker,Model,0.68
+1136409-2425,1136409,2024/25,Jordan James,Midfielder,Defensive midfielder,Model,0.53
+871765-2526,871765,2025/26,Nicolás Domínguez,Midfielder,Defensive midfielder,Model,0.54
+889259-2425,889259,2024/25,Khvicha Kvaratskhelia,Attacker,Attacking midfielder,Model,0.81
+1069703-2425,1069703,2024/25,Carlos Domínguez,Defender,Centre-back,Model,0.91
+1049515-2526,1049515,2025/26,Alidu Seidu,Defender,Full-back,Model,0.88
+1410217-2526,1410217,2025/26,Pape Diop,Midfielder,Defensive midfielder,Model,0.78
+575952-2425,575952,2024/25,Mathias Honsak,Midfielder,Winger,Model,0.53
+1100836-2526,1100836,2025/26,Samuel Mbangula,Attacker,Winger,Model,0.83
+1069244-2526,1069244,2025/26,Tijjani Noslin,Attacker,Striker,Model,0.71
+907668-2425,907668,2024/25,Billy Gilmour,Midfielder,Defensive midfielder,Model,0.66
+325355-2526,325355,2025/26,José María Giménez,Defender,Centre-back,Model,0.92
+923894-2425,923894,2024/25,Wesley Fofana,Defender,Centre-back,Sofascore (main role chosen by model),0.65
+1526628-2526,1526628,2025/26,Fer López,Midfielder,Box-to-box midfielder,Model,0.27
+1440948-2526,1440948,2025/26,Can Uzun,Midfielder,Attacking midfielder,Model,0.71
+848458-2425,848458,2024/25,Arnaud Nordin,Attacker,Winger,Model,0.78
+803031-2526,803031,2025/26,Matthijs de Ligt,Defender,Centre-back,Model,0.91
+858977-2425,858977,2024/25,Christopher Operi,Defender,Full-back,Model,1.0
+1050692-2526,1050692,2025/26,Diego Coppola,Defender,Centre-back,Model,0.89
+795064-2526,795064,2025/26,Trent Alexander-Arnold,Defender,Full-back,Model,0.99
+70996-2526,70996,2025/26,Kevin De Bruyne,Midfielder,Attacking midfielder,Model,0.68
+791642-2425,791642,2024/25,Josip Juranović,Defender,Full-back,Model,1.0
+1089582-2526,1089582,2025/26,Freddie Potts,Midfielder,Box-to-box midfielder,Model,0.31
+871706-2425,871706,2024/25,Randal Kolo Muani,Attacker,Striker,Model,0.99
+58351-2425,58351,2024/25,Christian Kabasele,Defender,Centre-back,Sofascore (main role chosen by model),0.86
+1127057-2425,1127057,2024/25,Valentín Barco,Midfielder,Full-back,Sofascore (main role chosen by model),0.59
+355528-2425,355528,2024/25,Harry Wilson,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.76
+318963-2425,318963,2024/25,Aleksandr Golovin,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.93
+822600-2425,822600,2024/25,Exequiel Palacios,Midfielder,Box-to-box midfielder,Model,0.67
+19356-2526,19356,2025/26,Iago Aspas,Attacker,Attacking midfielder,Model,0.94
+1386651-2425,1386651,2024/25,Leo Scienza,Midfielder,Winger,Model,0.97
+795222-2425,795222,2024/25,Frenkie de Jong,Midfielder,Defensive midfielder,Model,0.53
+980624-2425,980624,2024/25,Lazar Samardžić,Midfielder,Attacking midfielder,Model,0.91
+887055-2425,887055,2024/25,Cucho Hernández,Attacker,Striker,Sofascore,1.0
+822519-2526,822519,2025/26,Éder Militão,Defender,Centre-back,Model,0.86
+361696-2526,361696,2025/26,Wout Faes,Defender,Centre-back,Model,0.82
+845486-2425,845486,2024/25,Tanguy Ndombélé,Midfielder,Attacking midfielder,Model,0.4
+856638-2425,856638,2024/25,Mitchel Bakker,Defender,Full-back,Model,1.0
+910024-2425,910024,2024/25,Sergio Camello,Attacker,Striker,Model,0.68
+965264-2425,965264,2024/25,Emil Holm,Defender,Full-back,Model,0.97
+789192-2526,789192,2025/26,Jean-Luc Dompé,Attacker,Winger,Model,0.79
+996820-2526,996820,2025/26,Kristjan Asllani,Midfielder,Defensive midfielder,Model,0.58
+1084730-2526,1084730,2025/26,Bryan Zaragoza,Attacker,Winger,Model,0.9
+976037-2425,976037,2024/25,Jakub Kiwior,Defender,Centre-back,Model,0.64
+1116570-2425,1116570,2024/25,Nicolás Valentini,Defender,Centre-back,Model,0.91
+1048009-2425,1048009,2024/25,El Chadaille Bitshiabu,Defender,Centre-back,Model,0.86
+1445628-2425,1445628,2024/25,Djaoui Cissé,Midfielder,Defensive midfielder,Model,0.61
+784655-2526,784655,2025/26,Fabián Ruiz,Midfielder,Box-to-box midfielder,Model,0.5
+579576-2425,579576,2024/25,Ruben Aguilar,Midfielder,Full-back,Sofascore (main role chosen by model),0.57
+345195-2526,345195,2025/26,Ayoze Pérez,Attacker,Striker,Model,0.53
+1003400-2425,1003400,2024/25,Mory Gbane,Midfielder,Full-back,Model,0.99
+1002347-2526,1002347,2025/26,Alejandro Francés,Defender,Full-back,Model,0.76
+303638-2425,303638,2024/25,Tyrone Mings,Defender,Centre-back,Model,0.87
+857178-2425,857178,2024/25,Kike Pérez,Midfielder,Defensive midfielder,Model,0.47
+1464966-2526,1464966,2025/26,Rayan,Midfielder,Winger,Model,0.52
+865651-2425,865651,2024/25,Giacomo Raspadori,Attacker,Attacking midfielder,Model,0.54
+907667-2425,907667,2024/25,Tino Anjorin,Midfielder,Defensive midfielder,Model,0.48
+1153265-2425,1153265,2024/25,Badredine Bouanani,Midfielder,Attacking midfielder,Model,0.8
+45925-2425,45925,2024/25,Stephan El Shaarawy,Attacker,Winger,Model,0.89
+280551-2526,280551,2025/26,Manolis Saliakas,Defender,Full-back,Model,0.98
+161717-2526,161717,2025/26,James Ward-Prowse,Midfielder,Defensive midfielder,Model,0.3
+855833-2425,855833,2024/25,Ferran Torres,Attacker,Winger,Sofascore (main role chosen by model),0.66
+125407-2425,125407,2024/25,Álvaro Morata,Attacker,Striker,Model,0.84
+1103693-2425,1103693,2024/25,Gavi,Midfielder,Defensive midfielder,Model,0.65
+802142-2526,802142,2025/26,Jonathan Ikoné,Attacker,Attacking midfielder,Model,0.5
+1013842-2526,1013842,2025/26,Emmanuel Agbadou,Defender,Centre-back,Model,0.78
+253517-2425,253517,2024/25,Gerrit Holtmann,Midfielder,Winger,Model,0.96
+1128063-2526,1128063,2025/26,Federico Gatti,Defender,Centre-back,Model,0.88
+973838-2425,973838,2024/25,Abner Vinícius,Defender,Full-back,Sofascore,1.0
+822600-2526,822600,2025/26,Exequiel Palacios,Midfielder,Defensive midfielder,Model,0.37
+859027-2425,859027,2024/25,Maxence Caqueret,Midfielder,Box-to-box midfielder,Model,0.29
+945830-2526,945830,2025/26,Himad Abdelli,Midfielder,Defensive midfielder,Model,0.5
+973887-2425,973887,2024/25,Eduardo Camavinga,Midfielder,Defensive midfielder,Model,0.74
+1087359-2425,1087359,2024/25,Renato Veiga,Defender,Centre-back,Sofascore,1.0
+35428-2425,35428,2024/25,Pedro,Attacker,Attacking midfielder,Model,0.73
+105734-2425,105734,2024/25,Christian Eriksen,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.43
+101882-2526,101882,2025/26,Fabian Schär,Defender,Centre-back,Model,0.94
+1493689-2526,1493689,2025/26,Assane Diao,Midfielder,Winger,Model,0.76
+1384847-2526,1384847,2025/26,Daniele Ghilardi,Defender,Centre-back,Model,0.68
+962883-2526,962883,2025/26,Ansu Fati,Attacker,Attacking midfielder,Model,0.44
+946158-2526,946158,2025/26,Mohammed Salisu,Defender,Centre-back,Model,0.87
+930272-2425,930272,2024/25,Tom Krauß,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.6
+794953-2425,794953,2024/25,Kevin Danso,Defender,Centre-back,Model,0.7
+946381-2425,946381,2024/25,Akor Adams,Attacker,Striker,Sofascore,1.0
+108484-2425,108484,2024/25,Juan Jesus,Defender,Centre-back,Model,0.97
+822470-2526,822470,2025/26,Samuel Chukwueze,Midfielder,Winger,Model,0.71
+826186-2425,826186,2024/25,Luca Pellegrini,Defender,Full-back,Model,1.0
+219572-2526,219572,2025/26,Joël Veltman,Defender,Full-back,Model,0.83
+885908-2425,885908,2024/25,Reece James,Defender,Defensive midfielder,Sofascore (main role chosen by model),0.45
+925097-2526,925097,2025/26,Ronald Araújo,Defender,Centre-back,Model,0.92
+934510-2425,934510,2024/25,Gonçalo Ramos,Attacker,Striker,Model,0.98
+1122806-2526,1122806,2025/26,Arthur Chaves,Defender,Centre-back,Model,0.79
+875548-2526,875548,2025/26,Aiyegun Tosin,Attacker,Striker,Model,0.82
+944164-2425,944164,2024/25,Sofiane Diop,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.68
+1202024-2425,1202024,2024/25,Ernest Nuamah,Midfielder,Winger,Model,0.65
+1149144-2425,1149144,2024/25,Matías Fernández-Pardo,Attacker,Striker,Sofascore,1.0
+367056-2425,367056,2024/25,Jérémie Boga,Attacker,Striker,Model,0.67
+592560-2425,592560,2024/25,Giorgos Masouras,Midfielder,Winger,Model,0.99
+818244-2526,818244,2025/26,Ousmane Dembélé,Attacker,Winger,Model,0.54
+1548910-2526,1548910,2025/26,Kacper Potulski,Defender,Centre-back,Model,0.89
+962068-2526,962068,2025/26,Sebastian Nanasi,Midfielder,Winger,Model,0.71
+787540-2425,787540,2024/25,Angelo Fulgini,Midfielder,Attacking midfielder,Model,0.67
+168937-2425,168937,2024/25,Niklas Süle,Defender,Centre-back,Model,0.91
+952222-2526,952222,2025/26,Víctor García,Midfielder,Winger,Model,0.9
+877262-2425,877262,2024/25,Edu Expósito,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.43
+1407484-2526,1407484,2025/26,Samuel Amo-Ameyaw,Attacker,Winger,Model,0.78
+1065216-2526,1065216,2025/26,Oscar Bobb,Midfielder,Box-to-box midfielder,Model,0.48
+98212-2425,98212,2024/25,Charalampos Lykogiannis,Defender,Full-back,Model,0.99
+155995-2526,155995,2025/26,Marquinhos,Defender,Centre-back,Model,0.94
+110846-2425,110846,2024/25,Michael Keane,Defender,Centre-back,Sofascore,1.0
+605552-2425,605552,2024/25,Irvin Cardona,Attacker,Winger,Model,0.46
+866191-2526,866191,2025/26,Sean Longstaff,Midfielder,Box-to-box midfielder,Model,0.4
+856744-2425,856744,2024/25,Myron Boadu,Attacker,Striker,Model,0.97
+983540-2526,983540,2025/26,Tiago Tomás,Attacker,Winger,Model,0.59
+1085381-2526,1085381,2025/26,Nicolas Jackson,Attacker,Striker,Model,0.66
+946158-2425,946158,2024/25,Mohammed Salisu,Defender,Centre-back,Model,0.9
+845693-2526,845693,2025/26,André Almeida,Midfielder,Box-to-box midfielder,Model,0.48
+592010-2526,592010,2025/26,Mikel Merino,Midfielder,Attacking midfielder,Model,0.39
+72998-2425,72998,2024/25,Rémy Cabella,Midfielder,Winger,Model,0.55
+284441-2425,284441,2024/25,Ruben Loftus-Cheek,Midfielder,Defensive midfielder,Model,0.49
+980624-2526,980624,2025/26,Lazar Samardžić,Midfielder,Attacking midfielder,Model,0.9
+257205-2526,257205,2025/26,Sofiane Boufal,Attacker,Winger,Model,0.94
+873534-2526,873534,2025/26,Krépin Diatta,Midfielder,Full-back,Model,0.62
+838232-2425,838232,2024/25,Eljif Elmas,Midfielder,Attacking midfielder,Sofascore (main role chosen by model),0.75
+1016788-2425,1016788,2024/25,Cesare Casadei,Midfielder,Box-to-box midfielder,Sofascore (main role chosen by model),0.66
+41013-2425,41013,2024/25,Aridane Hernández,Defender,Centre-back,Model,0.97
+847030-2526,847030,2025/26,Noussair Mazraoui,Defender,Full-back,Model,0.79
+836694-2526,836694,2025/26,Mason Mount,Midfielder,Box-to-box midfielder,Model,0.44
+1142612-2526,1142612,2025/26,Emirhan İlkhan,Midfielder,Box-to-box midfielder,Model,0.57
+916654-2425,916654,2024/25,Manuel Fuster,Midfielder,Attacking midfielder,Model,0.39
+877201-2526,877201,2025/26,Gabriel Strefezza,Attacker,Winger,Model,0.65
+142390-2526,142390,2025/26,Jonas Hofmann,Midfielder,Attacking midfielder,Model,0.38
+978521-2425,978521,2024/25,Victor Okoh Boniface,Attacker,Striker,Model,0.96
+831253-2425,831253,2024/25,Toni Martínez,Attacker,Striker,Sofascore,1.0
+997033-2526,997033,2025/26,Peque Fernández,Midfielder,Winger,Model,0.41
+987491-2526,987491,2025/26,Bryan Okoh,Defender,Centre-back,Model,0.68
+1002813-2526,1002813,2025/26,Yan Couto,Defender,Full-back,Model,1.0
+902031-2526,902031,2025/26,João Mário,Defender,Full-back,Model,0.99
+996820-2425,996820,2024/25,Kristjan Asllani,Midfielder,Defensive midfielder,Model,0.7
+1144630-2526,1144630,2025/26,Cristhian Mosquera,Defender,Centre-back,Model,0.54
+1003012-2526,1003012,2025/26,Ezequiel Fernández,Midfielder,Defensive midfielder,Model,0.65
+361420-2526,361420,2025/26,Dominic Solanke,Attacker,Striker,Model,0.55
+1590918-2526,1590918,2025/26,Ibrahim Mbaye,Attacker,Winger,Model,0.67
+35428-2526,35428,2025/26,Pedro,Attacker,Attacking midfielder,Model,0.72
+894733-2526,894733,2025/26,Marshall Munetsi,Midfielder,Winger,Model,0.51
+907152-2425,907152,2024/25,Lewis Ferguson,Midfielder,Defensive midfielder,Model,0.58
+887766-2425,887766,2024/25,Edon Zhegrova,Attacker,Winger,Model,0.87
+138605-2425,138605,2024/25,Piotr Zieliński,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.52
+957602-2425,957602,2024/25,Riccardo Calafiori,Defender,Full-back,Model,0.98
+1397882-2425,1397882,2024/25,Yanis Zouaoui,Defender,Full-back,Sofascore,1.0
+931278-2526,931278,2025/26,Rayan Aït-Nouri,Defender,Full-back,Model,0.98
+138572-2526,138572,2025/26,Dani Carvajal,Defender,Full-back,Model,0.76
+1194333-2425,1194333,2024/25,Abdukodir Khusanov,Defender,Centre-back,Model,0.82
+1418623-2526,1418623,2025/26,Assan Ouédraogo,Midfielder,Attacking midfielder,Model,0.6
+105951-2526,105951,2025/26,Benjamin Stambouli,Midfielder,Defensive midfielder,Model,0.55
+875890-2425,875890,2024/25,Chidera Ejuke,Attacker,Winger,Model,0.87
+1107439-2526,1107439,2025/26,Ali Youssef,Defender,Centre-back,Model,0.83
+149728-2425,149728,2024/25,Budu Zivzivadze,Attacker,Striker,Model,0.9
+868715-2526,868715,2025/26,Jorge Cuenca,Defender,Centre-back,Model,0.85
+138892-2526,138892,2025/26,João Cancelo,Defender,Full-back,Model,1.0
+875890-2526,875890,2025/26,Chidera Ejuke,Attacker,Winger,Model,0.97
+238612-2526,238612,2025/26,Chancel Mbemba,Defender,Centre-back,Model,0.93
+352544-2526,352544,2025/26,Sheraldo Becker,Attacker,Striker,Model,0.88
+944660-2425,944660,2024/25,Thiago Almada,Midfielder,Attacking midfielder,Model,0.39
+893640-2425,893640,2024/25,Riccardo Sottil,Attacker,Winger,Model,0.89
+822470-2425,822470,2024/25,Samuel Chukwueze,Midfielder,Winger,Model,0.54
+1401702-2425,1401702,2024/25,Ethan Nwaneri,Midfielder,Winger,Model,0.97
+867887-2526,867887,2025/26,Douglas Luiz,Midfielder,Defensive midfielder,Model,0.66
+979144-2526,979144,2025/26,Luca Netz,Defender,Full-back,Model,0.93
+989186-2526,989186,2025/26,Ignace Van der Brempt,Defender,Full-back,Model,0.94
+558320-2526,558320,2025/26,Ulisses Garcia,Defender,Full-back,Model,0.98
+953767-2425,953767,2024/25,Andrej Ilić,Attacker,Striker,Sofascore,1.0
+794927-2425,794927,2024/25,Arthur,Midfielder,Defensive midfielder,Model,0.7
+822519-2425,822519,2024/25,Éder Militão,Defender,Centre-back,Model,0.88
+17651-2526,17651,2025/26,Santi Cazorla,Midfielder,Box-to-box midfielder,Model,0.48
+319857-2425,319857,2024/25,Benjamin Henrichs,Defender,Full-back,Model,0.88
+1445799-2526,1445799,2025/26,Ayden Heaven,Defender,Centre-back,Model,0.92
+558320-2425,558320,2024/25,Ulisses Garcia,Defender,Full-back,Model,0.97
+873189-2526,873189,2025/26,Juan Foyth,Defender,Centre-back,Model,0.89
+1048888-2425,1048888,2024/25,Mathys Tel,Attacker,Winger,Model,0.46
+873106-2526,873106,2025/26,Hiroki Itō,Defender,Centre-back,Model,0.53
+608362-2425,608362,2024/25,Oliver Burke,Attacker,Striker,Sofascore (main role chosen by model),0.81
+1445625-2425,1445625,2024/25,Jérémy Jacquet,Defender,Centre-back,Sofascore,1.0
+111483-2526,111483,2025/26,Michael Gregoritsch,Attacker,Striker,Model,0.89
+1146148-2425,1146148,2024/25,Jean-Mattéo Bahoya,Attacker,Winger,Model,0.71
+850993-2526,850993,2025/26,David Neres,Attacker,Winger,Model,0.89
+1127590-2526,1127590,2025/26,Mohamed Kaba,Midfielder,Defensive midfielder,Model,0.66
+16632-2425,16632,2024/25,Mats Hummels,Defender,Centre-back,Model,0.86
+78352-2425,78352,2024/25,Ismaily,Defender,Full-back,Model,0.88
+833213-2425,833213,2024/25,Erhan Mašović,Defender,Centre-back,Model,0.72
+1130946-2425,1130946,2024/25,Elias Saad,Attacker,Attacking midfielder,Model,0.39
+847128-2425,847128,2024/25,Marc Roca,Midfielder,Defensive midfielder,Sofascore (main role chosen by model),0.54
+913942-2425,913942,2024/25,Romain Faivre,Midfielder,Winger,Model,0.9
+548188-2526,548188,2025/26,Lewis Cook,Midfielder,Defensive midfielder,Model,0.39
+780014-2425,780014,2024/25,Nordi Mukiele,Defender,Full-back,Sofascore (main role chosen by model),0.87
+862223-2526,862223,2025/26,Manor Solomon,Attacker,Winger,Model,0.86
+1466116-2425,1466116,2024/25,Jon Martin,Defender,Centre-back,Sofascore,1.0
+57627-2425,57627,2024/25,Karol Mets,Defender,Centre-back,Sofascore (main role chosen by model),0.86
+1127823-2526,1127823,2025/26,Luca Jaquez,Defender,Centre-back,Model,0.86

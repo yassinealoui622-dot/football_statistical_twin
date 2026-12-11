@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Statistical Twin Finder: scouting file</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: a scout's file on one player. Left: the player's file card
+   (a folder tab carries his role) and his three closest matches. Right: a
+   head-to-head with the selected match: a radar of area percentiles, the
+   stats they share and the ones that set them apart, then a mirrored stat
+   sheet. The similarity map and the method close the file. */
+:root {
+  color-scheme: light;
+  --paper: #e6e9e3;   /* page */
+  --sheet: #f5f6f1;   /* panels */
+  --sheet-2: #eceee8; /* inset areas */
+  --ink: #1a2320;
+  --ink-2: #55605b;
+  --ink-3: #838c87;
+  --rule: #cbd1c8;
+  --track: #dce0d8;
+  --me: #14594f;      /* the player on file */
+  --t1: #8e2f4f;      /* closest match */
+  --t2: #2e5c9a;
+  --t3: #9a6b12;
+  --font: "Archivo", "Helvetica Neue", Arial, system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --paper: #141917; --sheet: #1c2320; --sheet-2: #222a27;
+    --ink: #e8ece6; --ink-2: #a9b3ad; --ink-3: #78827c;
+    --rule: #2f3834; --track: #2a332f;
+    --me: #3fa593; --t1: #d0688a; --t2: #6c9be0; --t3: #d5a53f;
+  }
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  background: var(--paper); color: var(--ink);
+  font-family: var(--font); font-size: 15px; line-height: 1.5;
+  font-variation-settings: "wdth" 100;
+  -webkit-font-smoothing: antialiased;
+}
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--me); outline-offset: 2px; }
+.num { font-variant-numeric: tabular-nums; }
+.cond { font-stretch: 70%; font-variation-settings: "wdth" 70; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 24px 64px; }
+
+/* ---- Header and controls ---- */
+.masthead { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; padding: 26px 0 16px; }
+.masthead h1 { margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -.01em; font-variation-settings: "wdth" 112; }
+.masthead p { margin: 0; color: var(--ink-2); font-size: 13px; }
+.controls { display: flex; gap: 10px; flex-wrap: wrap; align-items: stretch; margin-bottom: 26px; }
+.search { position: relative; flex: 1 1 360px; }
+.search label { position: absolute; left: -9999px; }
+.search input {
+  width: 100%; height: 46px; padding: 0 14px 0 42px; font: inherit; font-size: 16px;
+  background: var(--sheet); color: var(--ink); border: 1px solid var(--rule); border-radius: 6px;
+}
+.search input:focus { outline: none; border-color: var(--me); box-shadow: 0 0 0 3px color-mix(in srgb, var(--me) 20%, transparent); }
+.search svg { position: absolute; left: 14px; top: 14px; color: var(--ink-3); pointer-events: none; }
+.suggest { position: absolute; z-index: 20; top: 52px; left: 0; right: 0; list-style: none; margin: 0; padding: 5px;
+  background: var(--sheet); border: 1px solid var(--rule); border-radius: 6px; box-shadow: 0 10px 30px rgba(20, 30, 25, .14);
+  max-height: 340px; overflow-y: auto; }
+.suggest[hidden] { display: none; }
+.suggest li { display: flex; justify-content: space-between; gap: 12px; padding: 8px 10px; border-radius: 4px; cursor: pointer; }
+.suggest li[aria-selected="true"], .suggest li:hover { background: var(--sheet-2); }
+.suggest .meta { color: var(--ink-3); font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.suggest .empty { color: var(--ink-2); cursor: default; }
+.toggle { display: flex; align-items: center; gap: 8px; }
+.toggle > span { font-size: 13px; color: var(--ink-2); }
+.seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 6px; background: var(--sheet); padding: 3px; height: 46px; }
+.seg button { border: 0; background: transparent; padding: 0 12px; border-radius: 4px; cursor: pointer; color: var(--ink-2); font-size: 14px; font-weight: 500; }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--sheet); }
+.seg button:disabled { cursor: default; opacity: .4; }
+.gk-note { align-self: center; font-size: 13px; color: var(--ink-2); }
+
+/* ---- Page switch ---- */
+.views { display: flex; gap: 4px; border-bottom: 1px solid var(--rule); margin-bottom: 20px; }
+.views button { border: 0; background: transparent; padding: 10px 14px 9px; font-size: 15px; font-weight: 600; color: var(--ink-2); cursor: pointer; border-bottom: 3px solid transparent; margin-bottom: -1px; }
+.views button[aria-current="page"] { color: var(--ink); border-bottom-color: var(--me); }
+.views button:hover { color: var(--ink); }
+
+/* ---- File layout ---- */
+.file { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 22px; align-items: start; }
+.panel { background: var(--sheet); border: 1px solid var(--rule); border-radius: 6px; }
+
+/* Player file card with a folder tab */
+.card-wrap { position: sticky; top: 16px; padding-top: 30px; }
+.tab { position: absolute; top: 0; left: 0; height: 31px; padding: 6px 16px 0; background: var(--me); color: #fff;
+  border-radius: 6px 6px 0 0; font-size: 13px; font-weight: 600; display: flex; gap: 8px; align-items: baseline; }
+.tab .est { font-weight: 400; opacity: .85; border-bottom: 1px dotted currentColor; cursor: help; }
+.idcard { border-top: 3px solid var(--me); border-top-left-radius: 0; padding: 20px 20px 18px; }
+.idcard h2 { margin: 0; font-size: 46px; line-height: .95; font-weight: 850; letter-spacing: -.01em; font-variation-settings: "wdth" 66; text-wrap: balance; }
+.idcard .club { margin-top: 8px; color: var(--ink-2); }
+.facts { display: grid; grid-template-columns: repeat(3, 1fr); margin: 18px 0 4px; border-top: 1px solid var(--rule); }
+.fact { padding: 10px 0 6px; border-bottom: 1px solid var(--rule); }
+.fact b { display: block; font-size: 26px; font-weight: 750; line-height: 1.1; font-variation-settings: "wdth" 72; }
+.fact span { font-size: 12px; color: var(--ink-3); }
+.matches h3 { margin: 22px 0 8px; font-size: 15px; font-weight: 700; }
+.matches p.note { margin: 0 0 10px; font-size: 12.5px; color: var(--ink-3); }
+.match { display: grid; grid-template-columns: 1fr auto; border: 1px solid var(--rule); border-radius: 5px; margin-bottom: 8px; background: var(--sheet); overflow: hidden; }
+.match[aria-current="true"] { border-color: var(--c); box-shadow: inset 4px 0 0 var(--c); }
+.match .pick { display: grid; grid-template-columns: 22px 1fr auto; gap: 4px 10px; align-items: center; padding: 10px 10px 10px 12px; border: 0; background: transparent; text-align: left; cursor: pointer; }
+.match .pick:hover { background: var(--sheet-2); }
+.match .rk { font-weight: 700; color: var(--c); font-size: 15px; }
+.match .nm { font-weight: 650; line-height: 1.2; }
+.match .sub { grid-column: 2 / 3; font-size: 12.5px; color: var(--ink-2); line-height: 1.3; }
+.match .pc { grid-row: 1 / 3; grid-column: 3; font-size: 26px; font-weight: 800; font-variation-settings: "wdth" 70; color: var(--c); }
+.match .pc small { font-size: 13px; font-weight: 600; }
+.match .go { border: 0; border-left: 1px solid var(--rule); background: transparent; padding: 0 12px; font-size: 12.5px; color: var(--ink-2); cursor: pointer; }
+.match .go:hover { background: var(--sheet-2); color: var(--ink); }
+
+/* Head-to-head */
+.h2h { padding: 20px 22px 22px; }
+.h2h-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+.h2h-head h2 { margin: 0; font-size: 30px; line-height: 1.05; font-weight: 800; font-variation-settings: "wdth" 72; }
+.h2h-head h2 .me { color: var(--me); }
+.h2h-head h2 .tw { color: var(--c); }
+.h2h-head h2 .yr { font-size: 15px; font-weight: 600; color: var(--ink-3); font-variation-settings: "wdth" 100; }
+.h2h-head p { margin: 4px 0 0; color: var(--ink-2); font-size: 13.5px; max-width: 60ch; }
+.stamp { border: 2.5px solid var(--c); color: var(--c); border-radius: 6px; padding: 4px 12px 5px; text-align: center; transform: rotate(-3deg); line-height: 1; }
+.stamp b { display: block; font-size: 36px; font-weight: 850; font-variation-settings: "wdth" 66; }
+.stamp span { font-size: 12px; font-weight: 600; }
+.h2h-body { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 10px 28px; margin-top: 10px; align-items: center; }
+.radar svg { display: block; width: 100%; height: auto; }
+.radar .ring { fill: none; stroke: var(--rule); }
+.radar .spoke { stroke: var(--rule); }
+.radar .ax { font-size: 14px; font-weight: 650; fill: var(--ink); }
+.radar .ax-v { font-size: 13px; fill: var(--ink-2); font-weight: 500; }
+.radar .tick { font-size: 10.5px; fill: var(--ink-3); }
+.radar .other { fill: none; stroke-width: 1.2; stroke-dasharray: 3 3; opacity: .55; }
+.radar .poly { stroke-width: 2.4; stroke-linejoin: round; }
+.radar .vx { stroke: var(--sheet); stroke-width: 2; }
+.key { display: flex; gap: 16px; flex-wrap: wrap; font-size: 13px; color: var(--ink-2); margin-top: 2px; }
+.key span { display: inline-flex; align-items: center; gap: 6px; }
+.key i { width: 14px; height: 3px; background: var(--c); display: inline-block; border-radius: 2px; }
+.key i.dash { background: repeating-linear-gradient(90deg, var(--ink-3) 0 3px, transparent 3px 6px); }
+.facts-list h3 { margin: 0 0 6px; font-size: 15px; font-weight: 700; }
+.facts-list h3 + .pairs { margin-bottom: 18px; }
+.pairs { display: grid; grid-template-columns: 1fr auto auto; gap: 0 14px; font-size: 14px; }
+.pairs > div { padding: 7px 0; border-bottom: 1px solid var(--rule); }
+.pairs .v { text-align: right; font-weight: 650; }
+.pairs .v.me { color: var(--me); }
+.pairs .v.tw { color: var(--c); }
+.pairs .hd { font-size: 12px; color: var(--ink-3); padding-top: 0; }
+.matched { margin: 16px 0 0; font-size: 12.5px; color: var(--ink-3); }
+
+/* Stat sheet: mirrored bars */
+.section-title { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin: 34px 0 10px; }
+.section-title h2 { margin: 0; font-size: 24px; font-weight: 800; font-variation-settings: "wdth" 80; }
+.section-title p { margin: 0; color: var(--ink-2); font-size: 13px; max-width: 70ch; }
+.section-note { margin: -4px 0 12px; color: var(--ink-2); font-size: 13px; }
+.area { padding: 14px 20px 8px; margin-bottom: 12px; }
+.area-head { display: grid; grid-template-columns: 1fr auto 1fr; align-items: baseline; gap: 12px; padding-bottom: 8px; border-bottom: 1px solid var(--rule); }
+.area-head h3 { margin: 0; font-size: 17px; font-weight: 750; text-align: center; grid-column: 2; }
+.area-head .s { font-size: 13px; color: var(--ink-2); }
+.area-head .s b { font-size: 18px; font-weight: 800; font-variation-settings: "wdth" 72; }
+.area-head .s.me b { color: var(--me); }
+.area-head .s.tw { text-align: right; }
+.area-head .s.tw b { color: var(--c); }
+.row { display: grid; grid-template-columns: 64px minmax(0, 1fr) 190px minmax(0, 1fr) 64px; gap: 10px; align-items: center; padding: 7px 0; border-bottom: 1px solid var(--rule); }
+.row:last-child { border-bottom: 0; }
+.row .lab { text-align: center; font-size: 13.5px; line-height: 1.25; }
+.row .lab small { display: block; font-size: 11.5px; color: var(--ink-3); }
+.row .val { font-weight: 700; font-size: 15px; }
+.row .val small { display: block; font-size: 11.5px; font-weight: 500; color: var(--ink-3); }
+.row .val.r { text-align: right; }
+.bar { position: relative; height: 12px; background: var(--track); border-radius: 2px; }
+.bar i { position: absolute; top: 0; bottom: 0; background: var(--c); border-radius: 2px; min-width: 2px; }
+.bar.l i { right: 0; }
+.bar.r i { left: 0; }
+.bar::after { content: ""; position: absolute; left: 50%; top: -3px; bottom: -3px; width: 1px; background: var(--ink-3); opacity: .5; }
+.bar .o { position: absolute; top: -3px; bottom: -3px; width: 2px; background: var(--c); opacity: .45; }
+.bar.w i { opacity: 1; }
+
+/* Links between the two pages */
+.link-btn { border: 1px solid var(--rule); background: var(--sheet); border-radius: 5px; padding: 7px 12px; font-size: 13.5px; font-weight: 600; cursor: pointer; color: var(--ink); }
+.link-btn:hover { border-color: var(--ink-3); }
+.idcard .link-btn { width: 100%; margin-top: 4px; }
+
+/* Compare page */
+.pickers { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 10px; align-items: end; margin-bottom: 14px; }
+.picker label { display: block; font-size: 13px; font-weight: 650; color: var(--c); margin-bottom: 5px; }
+.picker .search { flex: none; }
+.picker .search input { border-left: 4px solid var(--c); }
+.swap { height: 46px; width: 46px; border: 1px solid var(--rule); background: var(--sheet); border-radius: 6px; cursor: pointer; font-size: 18px; color: var(--ink-2); }
+.swap:hover { color: var(--ink); border-color: var(--ink-3); }
+.cmp-bar { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; justify-content: space-between; margin-bottom: 22px; }
+.cmp-head { padding: 20px 22px; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 18px; align-items: start; }
+.who h2 { margin: 0; font-size: 38px; line-height: .95; font-weight: 850; font-variation-settings: "wdth" 66; color: var(--c); text-wrap: balance; }
+.who .club { margin-top: 6px; color: var(--ink-2); font-size: 14px; }
+.who .mini { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 10px; font-size: 12.5px; color: var(--ink-3); }
+.who .mini b { display: block; font-size: 20px; color: var(--ink); font-weight: 750; font-variation-settings: "wdth" 72; }
+.who.b { text-align: right; }
+.who.b .mini { justify-content: flex-end; }
+.sims { min-width: 200px; text-align: center; padding: 4px 0; }
+.sims .stamp { display: inline-block; margin-bottom: 10px; }
+.sims ul { list-style: none; margin: 0; padding: 0; font-size: 13px; color: var(--ink-2); }
+.sims li { padding: 3px 0; }
+.sims li b { color: var(--ink); }
+.cmp-body { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 10px 28px; align-items: center; margin-top: 14px; }
+.leads { font-size: 14px; }
+.leads p { margin: 0 0 12px; color: var(--ink-2); }
+.leads .tally { display: flex; height: 16px; border-radius: 2px; overflow: hidden; margin: 6px 0 4px; background: var(--track); }
+.leads .tally i { display: block; height: 100%; }
+.leads .tally-k { display: flex; justify-content: space-between; font-size: 13px; font-weight: 650; }
+.cmp-msg { padding: 22px; color: var(--ink-2); }
+.cmp-tools { display: flex; gap: 10px; align-items: center; }
+
+/* Map */
+.mapcard { display: grid; grid-template-columns: minmax(0, 1fr) 300px; overflow: hidden; }
+.map-wrap { padding: 12px; border-right: 1px solid var(--rule); }
+.map-wrap svg { display: block; width: 100%; height: auto; max-height: 680px; }
+.map-ring { fill: none; stroke: var(--rule); }
+.map-ring.inner { stroke-dasharray: 3 4; }
+.map-ring-label { font-size: 11px; fill: var(--ink-3); paint-order: stroke; stroke: var(--sheet); stroke-width: 4px; stroke-linejoin: round; pointer-events: none; }
+.map-axis { stroke: var(--rule); }
+.map-dir { font-size: 12.5px; fill: var(--ink-2); font-weight: 500; }
+.map-dir tspan.k { fill: var(--ink-3); font-weight: 400; }
+.pt { fill: var(--ink-3); opacity: .5; pointer-events: none; }
+.pt.hl { opacity: .9; }
+.pt.twin { opacity: 1; stroke: var(--sheet); stroke-width: 2; }
+.pt.me { fill: var(--me); stroke: var(--sheet); stroke-width: 3; opacity: 1; pointer-events: auto; }
+.hit { fill: transparent; cursor: pointer; }
+.hit:hover + .pt, .hit:focus + .pt { opacity: 1; stroke: var(--ink); stroke-width: 2; }
+.map-label { font-size: 12.5px; font-weight: 650; fill: var(--ink); paint-order: stroke; stroke: var(--sheet); stroke-width: 4px; stroke-linejoin: round; pointer-events: none; }
+.map-side { padding: 16px 18px; display: flex; flex-direction: column; gap: 14px; background: var(--sheet-2); }
+.map-side label { font-size: 13px; color: var(--ink-2); display: flex; flex-direction: column; gap: 6px; }
+.map-side input[type=range] { width: 100%; accent-color: var(--me); }
+.map-side select { font: inherit; font-size: 13px; padding: 6px 8px; border-radius: 4px; border: 1px solid var(--rule); background: var(--sheet); color: var(--ink); }
+.near h3 { margin: 0 0 6px; font-size: 15px; font-weight: 700; }
+.near ol { list-style: none; margin: 0; padding: 0; font-size: 13px; }
+.near li button { width: 100%; display: grid; grid-template-columns: 20px 1fr auto; gap: 8px; align-items: baseline; padding: 5px 6px; border: 0; background: transparent; border-radius: 4px; cursor: pointer; text-align: left; }
+.near li button:hover { background: var(--sheet); }
+.near .n { color: var(--ink-3); font-size: 12px; }
+.near .t { display: block; font-size: 11.5px; color: var(--ink-3); }
+.near .s { font-weight: 650; }
+
+/* Method */
+.method { margin-top: 34px; padding: 18px 22px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; font-size: 13px; color: var(--ink-2); }
+.method h4 { margin: 0 0 4px; font-size: 14px; color: var(--ink); }
+.method p { margin: 0; }
+
+.tip { position: fixed; z-index: 50; pointer-events: none; background: var(--ink); color: var(--sheet); font-size: 12.5px; padding: 7px 10px; border-radius: 4px; max-width: 280px; line-height: 1.4; }
+.tip[hidden] { display: none; }
+
+@media (max-width: 1020px) {
+  .cmp-body { grid-template-columns: 1fr; }
+  .duo { grid-template-columns: 1fr; }
+  .who.b { text-align: left; }
+  .who.b .mini { justify-content: flex-start; }
+  .file { grid-template-columns: 1fr; }
+  .card-wrap { position: relative; top: 0; }
+  .h2h-body { grid-template-columns: 1fr; }
+  .mapcard { grid-template-columns: 1fr; }
+  .map-wrap { border-right: 0; border-bottom: 1px solid var(--rule); }
+  .method { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .pickers { grid-template-columns: 1fr; }
+  .swap { width: 100%; }
+  .wrap { padding: 0 14px 48px; }
+  .row { grid-template-columns: 48px minmax(0, 1fr) 110px minmax(0, 1fr) 48px; gap: 6px; }
+  .idcard h2 { font-size: 38px; }
+  .toggle > span { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <h1>Statistical twin finder</h1>
+    <p id="scope"></p>
+  </header>
+
+  <nav class="views" aria-label="Pages">
+    <button type="button" data-view="file">Player file</button>
+    <button type="button" data-view="cmp">Compare two players</button>
+  </nav>
+
+  <div id="view-file">
+  <div class="controls">
+    <div class="search">
+      <label for="q">Search a player</label>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" autocomplete="off" placeholder="Open a player's file: Pedri, Kane, Oblak…" role="combobox" aria-expanded="false" aria-controls="suggest" aria-autocomplete="list">
+      <ul id="suggest" class="suggest" role="listbox" hidden></ul>
+    </div>
+    <div class="toggle">
+      <span id="mode-label">Compare on</span>
+      <div class="seg" id="mode-seg" role="group" aria-labelledby="mode-label">
+        <button type="button" data-mode="position" title="The stats that matter for his role">Role stats</button>
+        <button type="button" data-mode="all-round" title="The same stats for every outfield player">All-round</button>
+      </div>
+    </div>
+    <div class="toggle">
+      <span id="pref-label" title="Twins can come from any role. A stronger preference pushes players of other roles further away; neighbouring roles, such as full-back and winger, count half.">Same-role preference</span>
+      <div class="seg pref-seg" role="group" aria-labelledby="pref-label"></div>
+    </div>
+    <div class="gk-note" id="gk-note" hidden>Goalkeepers are compared with goalkeepers only.</div>
+  </div>
+
+  <div class="file">
+    <aside class="card-wrap">
+      <div class="tab" id="tab"></div>
+      <section class="panel idcard" aria-live="polite">
+        <h2 id="name"></h2>
+        <div class="club" id="club"></div>
+        <div class="facts num" id="facts"></div>
+        <div class="matches">
+          <h3>Closest matches</h3>
+          <p class="note">Pick one to compare it head to head.</p>
+          <div id="matches"></div>
+          <button type="button" class="link-btn" id="cmp-any">Compare with any player</button>
+        </div>
+      </section>
+    </aside>
+
+    <main>
+      <section class="panel h2h" id="h2h"></section>
+
+      <div class="section-title"><h2>Stat sheet</h2><p>Per 90 minutes unless marked. Bars show the percentile among all outfield players (goalkeepers: among goalkeepers); the line marks the median, faint ticks the other two matches.</p></div>
+      <div id="areas"></div>
+
+    </main>
+  </div>
+
+    <div class="section-title"><h2>Similarity map</h2><p>Distance from the centre is the distance used to find twins. Players on the same side differ from him in the same way.</p></div>
+    <section class="panel mapcard">
+      <div class="map-wrap"><svg id="map" viewBox="0 0 920 720" role="img" aria-label="Similarity map"></svg></div>
+      <aside class="map-side">
+        <label for="map-n">Players on the map: <b id="map-n-out" class="num"></b>
+          <input id="map-n" type="range" min="20" max="300" step="10" value="120"></label>
+        <label for="map-hl">Highlight
+          <select id="map-hl"></select></label>
+        <div class="near"><h3>Nearest players</h3><ol id="near"></ol></div>
+      </aside>
+    </section>
+
+  </div>
+
+  <div id="view-cmp" hidden>
+    <div class="pickers">
+      <div class="picker" style="--c: var(--me)">
+        <label for="qa">First player</label>
+        <div class="search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="qa" type="search" autocomplete="off" placeholder="Search a player" role="combobox" aria-expanded="false" aria-controls="sa" aria-autocomplete="list">
+          <ul id="sa" class="suggest" role="listbox" hidden></ul>
+        </div>
+      </div>
+      <button type="button" class="swap" id="swap" title="Swap the two players" aria-label="Swap the two players">⇄</button>
+      <div class="picker" style="--c: var(--t1)">
+        <label for="qb">Second player</label>
+        <div class="search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="qb" type="search" autocomplete="off" placeholder="Search a player" role="combobox" aria-expanded="false" aria-controls="sb" aria-autocomplete="list">
+          <ul id="sb" class="suggest" role="listbox" hidden></ul>
+        </div>
+      </div>
+    </div>
+    <div class="cmp-bar">
+      <div class="toggle">
+        <span id="pref-label-2" title="Used for the similarity scores. A stronger preference pushes players of different roles further apart.">Same-role preference</span>
+        <div class="seg pref-seg" role="group" aria-labelledby="pref-label-2"></div>
+      </div>
+    </div>
+    <section class="panel cmp-head" id="cmp-head"></section>
+    <div class="section-title">
+      <h2>Every metric</h2>
+      <div class="cmp-tools">
+        <div class="seg" id="sort-seg" role="group" aria-label="Order">
+          <button type="button" data-sort="area">By area</button>
+          <button type="button" data-sort="gap">Biggest gaps first</button>
+        </div>
+      </div>
+    </div>
+    <p class="section-note" id="cmp-note"></p>
+    <div id="cmp-areas"></div>
+  </div>
+
+  <section class="panel method">
+    <div><h4>Who is on file</h4><p id="m-who"></p></div>
+    <div><h4>How matches are found</h4><p id="m-how"></p></div>
+    <div><h4>Reading percentiles</h4><p>A percentile of 90 means the player is ahead of 90% of the comparison group on that stat. Where less is better, such as possession lost, the scale is flipped so a longer bar is always better. Area scores on the radar are the average percentile of the area's stats.</p></div>
+  </section>
+</div>
+<div class="tip" id="tip" role="tooltip" hidden></div>
+
+<script id="data" type="application/json">__DATA__</script>
+<script>
+(() => {
+  const DATA = JSON.parse(document.getElementById("data").textContent);
+  const SERIES = ["--me", "--t1", "--t2", "--t3"];
+  const $ = id => document.getElementById(id);
+  const NS = "http://www.w3.org/2000/svg";
+
+  // ---- Data, percentiles, role gap ----------------------------------------
+  const LEVELS = DATA.penaltyLevels;
+  const NEIGHBOURS = new Set(DATA.neighbourRoles.map(([a, b]) => a + "|" + b));
+  // role gap: 0 same role, 0.5 neighbouring roles, 1 otherwise (as features.role_gap)
+  const roleGap = (a, b) => a === b ? 0 : (NEIGHBOURS.has(a + "|" + b) || NEIGHBOURS.has(b + "|" + a)) ? 0.5 : 1;
+  // Most alike / most different stats of a pair, from their z-scores (as twins.explain).
+  const explainZ = (za, zb, n = 3) => {
+    const gap = za.map((x, i) => Math.abs(zb[i] - x)), idx = gap.map((_, i) => i);
+    return [idx.slice().sort((a, b) => gap[a] - gap[b] || a - b).slice(0, n),
+            idx.slice().sort((a, b) => gap[b] - gap[a] || a - b).slice(0, n)];
+  };
+  const groups = {};
+  for (const key of ["outfield", "goalkeeper"]) {
+    const g = DATA[key];
+    // The data file is compact: z-scores are lists in player order and twins are
+    // [twin, similarity, ...] with twin = position in the player list. Unpack them.
+    for (const M of Object.values(g.map)) { const z = {}; M.z.forEach((row, i) => { z[g.players[i].id] = row; }); M.z = z; }
+    for (const byProfile of Object.values(g.twins)) for (const [prof, packedAll] of Object.entries(byProfile)) {
+      const Z = g.map[prof].z, out = {};
+      for (const [i, packed] of Object.entries(packedAll)) {
+        const me = g.players[+i], list = [];
+        for (let k = 0; k < packed.length; k += 2) {
+          const t = g.players[packed[k]], [alike, different] = explainZ(Z[me.id], Z[t.id]);
+          list.push({ id: t.id, similarity: packed[k + 1], alike, different });
+        }
+        out[me.id] = list;
+      }
+      byProfile[prof] = out;
+    }
+    const byId = new Map(g.players.map(p => [p.id, p]));
+    const sorted = g.stats.map((_, j) => g.players.map(p => p.v[j]).sort((a, b) => a - b));
+    const pct = (j, x) => {
+      const arr = sorted[j], n = arr.length;
+      let lo = 0, hi = n; while (lo < hi) { const m = (lo + hi) >> 1; if (arr[m] < x) lo = m + 1; else hi = m; }
+      let eq = lo; while (eq < n && arr[eq] === x) eq++;
+      const p = (lo + (eq - lo) / 2) / n * 100;
+      return Math.round(g.stats[j].lowerIsBetter ? 100 - p : p);
+    };
+    const statIndex = new Map(g.stats.map((s, j) => [s.label, j]));
+    groups[key] = { ...g, key, byId, pct, statIndex };
+  }
+  const all = [...groups.outfield.players.map(p => [p, "outfield"]), ...groups.goalkeeper.players.map(p => [p, "goalkeeper"])];
+
+  const fold = s => s.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  const short = name => { const parts = name.split(" "); if (parts.length >= 3 && /^[a-z]/.test(parts[parts.length - 2])) return parts.slice(-2).join(" "); return parts[parts.length - 1]; };
+  const fmt = (v, unit) => (v = Math.abs(v) < 0.005 ? 0 : v, unit === "%" ? v.toFixed(1) + "%" : unit === "share" ? Math.round(v * 100) + "%" : unit === "n" ? String(Math.round(v)) : v.toFixed(2));
+  const unitNote = unit => unit === "%" ? "rate" : unit === "share" ? "share" : unit === "n" ? "season total" : unit === "ratio" ? "ratio" : "per 90";
+  const ord = n => { const s = ["th", "st", "nd", "rd"], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); };
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const svgEl = (parent, tag, attrs) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); parent.appendChild(e); return e; };
+
+  const nOut = groups.outfield.players.length, nGk = groups.goalkeeper.players.length;
+  $("scope").textContent = `Top 5 European leagues, ${DATA.seasons.slice().reverse().join(" and ")}: ${(nOut + nGk).toLocaleString("en")} player-seasons with 900+ minutes`;
+  $("m-who").textContent = `For each season (${DATA.seasons.slice().reverse().join(", ")}), the top 200 players by average Sofascore rating in each of the Premier League, La Liga, Serie A, Bundesliga and Ligue 1 with at least 900 minutes: ${nOut} outfield and ${nGk} goalkeeper seasons. A player who appears in several seasons is in once per season, and his other seasons can be among his matches. Roles come from Sofascore's detailed positions; where Sofascore lists none or several, a classifier trained on the listed players picks one from the stats ("estimated" on the file tab).`;
+
+  // ---- State ----------------------------------------------------------------
+  let state = { view: "file", id: null, group: "outfield", mode: "position", level: DATA.defaultLevel, cmp: 0, a: null, b: null, sort: "area" };
+  for (const seg of document.querySelectorAll(".pref-seg"))
+    seg.innerHTML = Object.keys(LEVELS).map(l => `<button type="button" data-level="${l}">${l}</button>`).join("");
+  const groupOf = id => groups.outfield.byId.has(id) ? "outfield" : groups.goalkeeper.byId.has(id) ? "goalkeeper" : null;
+
+  // One mirrored row: player a on the left, player b on the right (b in colour cB).
+  function statRow(g, j, a, b, cB, extraRight = "") {
+    const s = g.stats[j], pa = g.pct(j, a.v[j]), pb = g.pct(j, b.v[j]);
+    return `<div class="row">
+      <div class="val num" style="color: var(--me)">${fmt(a.v[j], s.unit)}<small>${ord(pa)}</small></div>
+      <div class="bar l" style="--c: var(--me)" data-tip="${esc(a.name)}: ${fmt(a.v[j], s.unit)}, ${ord(pa)} percentile"><i style="width:${pa}%"></i></div>
+      <div class="lab">${esc(s.label)}<small>${unitNote(s.unit)}${s.lowerIsBetter ? ", lower is better" : ""}</small></div>
+      <div class="bar r" style="--c: var(${cB})" data-tip="${esc(b.name)}: ${fmt(b.v[j], s.unit)}, ${ord(pb)} percentile"><i style="width:${pb}%"></i>${extraRight}</div>
+      <div class="val r num" style="color: var(${cB})">${fmt(b.v[j], s.unit)}<small>${ord(pb)}</small></div>
+    </div>`;
+  }
+
+  // Similarity of any two players on one profile: same distance as the twin search.
+  function pairSimilarity(g, profile, a, b) {
+    // a pair that appears on a twin card keeps that card's exact score
+    const T = g.twins[state.level][profile];
+    const card = (T[a.id] || []).find(t => t.id === b.id) || (T[b.id] || []).find(t => t.id === a.id);
+    if (card) return card.similarity;
+    const M = g.map[profile], za = M.z[a.id], zb = M.z[b.id], k = za.length, diff = za.map((x, i) => x - zb[i]);
+    let d2 = 0;
+    for (let j = 0; j < k; j++) { let s = 0; for (let i = 0; i < k; i++) s += diff[i] * M.w[i][j]; d2 += s * s; }
+    d2 += (LEVELS[state.level] * roleGap(a.role, b.role)) ** 2;
+    return simFromDist(Math.sqrt(d2), M.quantiles[state.level]);
+  }
+
+  // ---- Radar of area percentiles ----------------------------------------------
+  function radar(names, scoresBy, cast, cmp) {
+    const W = 520, H = 410, cx = W / 2, cy = H / 2 + 4, R = 122, n = names.length;
+    const svg = document.createElementNS(NS, "svg");
+    svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.setAttribute("role", "img");
+    svg.setAttribute("aria-label", `Area percentiles of ${cast[0].name} and ${cast[cmp + 1].name}`);
+    const ang = i => -Math.PI / 2 + i * 2 * Math.PI / n;
+    const pt = (i, v) => [cx + Math.cos(ang(i)) * R * v / 100, cy + Math.sin(ang(i)) * R * v / 100];
+    for (const v of [25, 50, 75, 100]) {
+      svgEl(svg, "polygon", { class: "ring", points: names.map((_, i) => pt(i, v).join(",")).join(" ") });
+      const [x, y] = pt(0, v); svgEl(svg, "text", { class: "tick", x: x + 5, y: y + 4 }).textContent = v;
+    }
+    names.forEach((a, i) => {
+      const [x, y] = pt(i, 100); svgEl(svg, "line", { class: "spoke", x1: cx, y1: cy, x2: x, y2: y });
+      const [lx, ly] = pt(i, 118), c = Math.cos(ang(i));
+      const anchor = Math.abs(c) < .3 ? "middle" : c > 0 ? "start" : "end";
+      const t = svgEl(svg, "text", { class: "ax", x: lx, y: ly + (Math.sin(ang(i)) > .5 ? 10 : Math.sin(ang(i)) < -.5 ? -8 : 0), "text-anchor": anchor });
+      t.textContent = a;
+      const v = svgEl(t, "tspan", { class: "ax-v", x: lx, dy: 16 });
+      v.textContent = `${scoresBy[0][i]} vs ${scoresBy[cmp + 1][i]}`;
+    });
+    // the other matches, faint, for context
+    cast.forEach((p, k) => {
+      if (k === 0 || k === cmp + 1) return;
+      svgEl(svg, "polygon", { class: "other", stroke: `var(${SERIES[k]})`, points: names.map((_, i) => pt(i, scoresBy[k][i]).join(",")).join(" ") });
+    });
+    for (const k of [cmp + 1, 0]) {
+      svgEl(svg, "polygon", { class: "poly", fill: `color-mix(in srgb, var(${SERIES[k]}) ${k === 0 ? 22 : 16}%, transparent)`, stroke: `var(${SERIES[k]})`,
+        points: names.map((_, i) => pt(i, scoresBy[k][i]).join(",")).join(" ") });
+      names.forEach((a, i) => {
+        const [x, y] = pt(i, scoresBy[k][i]);
+        svgEl(svg, "circle", { class: "vx", cx: x, cy: y, r: 5, fill: `var(${SERIES[k]})`, "data-tip": `${cast[k].name}, ${a}: average percentile ${scoresBy[k][i]}` });
+      });
+    }
+    return svg;
+  }
+
+  // ---- Similarity map -----------------------------------------------------------
+  const mapN = $("map-n"), mapHl = $("map-hl");
+  const leagues = [...new Set(all.map(([p]) => p.league))].sort();
+  const roleNames = ["Centre-back", "Full-back", "Defensive midfielder", "Box-to-box midfielder", "Attacking midfielder", "Winger", "Striker"];
+  mapHl.innerHTML = `<option value="">Nothing</option>`
+    + `<optgroup label="Role">${roleNames.map(x => `<option value="pos:${x}">${x}s</option>`).join("")}</optgroup>`
+    + `<optgroup label="League">${leagues.map(l => `<option value="league:${esc(l)}">${esc(l)}</option>`).join("")}</optgroup>`;
+  const simFromDist = (d, q) => {
+    // share of all player pairs further apart than d (same idea as the twin score)
+    let k = 0; while (k < 100 && q[k + 1] <= d) k++;
+    const frac = k >= 100 ? 0 : (d - q[k]) / Math.max(q[k + 1] - q[k], 1e-9);
+    return Math.max(0, Math.min(99, Math.round(100 - (k + frac))));
+  };
+  function renderMap(g, profile, me, twins) {
+    const M = g.map[profile], q = M.quantiles[state.level], zMe = M.z[me.id], pen = LEVELS[state.level];
+    const twinIds = twins.map(t => t.id), twinSim = new Map(twins.map(t => [t.id, t.similarity]));
+    const n = +mapN.value; $("map-n-out").textContent = n;
+    const hl = mapHl.value;
+    const others = g.players.filter(p => p.id !== me.id).map(p => {
+      // distance = sqrt(|(z_player - z_me) W|^2 + (penalty * role gap)^2), as the twin search
+      const z = M.z[p.id], k = z.length, diff = new Array(k);
+      let x = 0, y = 0;
+      for (let i = 0; i < k; i++) { diff[i] = z[i] - zMe[i]; x += diff[i] * M.axes[0].w[i]; y += diff[i] * M.axes[1].w[i]; }
+      let d2 = 0;
+      for (let j = 0; j < k; j++) { let s = 0; for (let i = 0; i < k; i++) s += diff[i] * M.w[i][j]; d2 += s * s; }
+      d2 += (pen * roleGap(me.role, p.role)) ** 2;  // same-role preference (features.player_distances)
+      return { p, d: Math.sqrt(d2), ang: Math.atan2(y, x) };
+    }).sort((a, b) => a.d - b.d).slice(0, n);
+    const C = 460, CY = 360, R = 300, maxD = others[others.length - 1].d * 1.04;
+    const rOf = d => d / maxD * R;
+    const svg = $("map"); svg.innerHTML = "";
+    svgEl(svg, "line", { x1: C - R - 6, y1: CY, x2: C + R + 6, y2: CY, class: "map-axis" });
+    svgEl(svg, "line", { x1: C, y1: CY - R - 6, x2: C, y2: CY + R + 6, class: "map-axis" });
+    const dirLabel = (x, y, anchor, feats) => {
+      const t = svgEl(svg, "text", { x, y, "text-anchor": anchor, class: "map-dir" });
+      const k = svgEl(t, "tspan", { class: "k", x }); k.textContent = "More";
+      feats.forEach(f => { const s = svgEl(t, "tspan", { x, dy: 16 }); s.textContent = f; });
+    };
+    dirLabel(C + R + 18, CY - 20, "start", M.axes[0].plus);
+    dirLabel(C - R - 18, CY - 20, "end", M.axes[0].minus);
+    svgEl(svg, "text", { x: C, y: CY - R - 22, "text-anchor": "middle", class: "map-dir" }).textContent = "More " + M.axes[1].plus.join(", ");
+    svgEl(svg, "text", { x: C, y: CY + R + 34, "text-anchor": "middle", class: "map-dir" }).textContent = "More " + M.axes[1].minus.join(", ");
+    for (const sim of [90, 75, 50, 25]) {
+      const d = q[100 - sim]; if (d > maxD) continue;
+      const r = rOf(d);
+      svgEl(svg, "circle", { cx: C, cy: CY, r, class: "map-ring" + (sim >= 75 ? " inner" : "") });
+      svgEl(svg, "text", { x: C + r * Math.cos(-Math.PI / 4) + 4, y: CY + r * Math.sin(-Math.PI / 4) - 4, class: "map-ring-label" }).textContent = sim + "% similar";
+    }
+    svgEl(svg, "circle", { cx: C, cy: CY, r: R, class: "map-ring" });
+    const order = [...others].sort((a, b) => (twinIds.includes(a.p.id) ? 1 : 0) - (twinIds.includes(b.p.id) ? 1 : 0));
+    for (const o of order) {
+      const r = rOf(o.d), x = C + r * Math.cos(o.ang), y = CY - r * Math.sin(o.ang);
+      const ti = twinIds.indexOf(o.p.id);
+      const sim = ti >= 0 ? twinSim.get(o.p.id) : simFromDist(o.d, q);
+      const tip = `${o.p.name} ${o.p.season}, ${o.p.role}, ${o.p.team} (${o.p.league}): ${sim}% similar${ti >= 0 ? `, match ${ti + 1}` : ""}`;
+      const grp = svgEl(svg, "g", {});
+      const hit = svgEl(grp, "circle", { cx: x, cy: y, r: ti >= 0 ? 12 : 9, class: "hit", "data-tip": tip, "data-open": o.p.id, tabindex: "0", role: "button", "aria-label": tip });
+      hit.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(o.p.id); } });
+      const isHl = hl && (hl.startsWith("pos:") ? o.p.role === hl.slice(4) : o.p.league === hl.slice(7));
+      const dot = svgEl(grp, "circle", { cx: x, cy: y, r: ti >= 0 ? 8 : (isHl ? 5 : 4), class: "pt" + (ti >= 0 ? " twin" : "") + (isHl ? " hl" : "") });
+      if (ti >= 0) dot.style.fill = `var(${SERIES[ti + 1]})`;
+      else if (isHl) dot.style.fill = "var(--ink)";
+      if (ti >= 0) svgEl(svg, "text", { x: x + 12, y: y + 4, class: "map-label" }).textContent = short(o.p.name);
+    }
+    svgEl(svg, "circle", { cx: C, cy: CY, r: 11, class: "pt me", "data-tip": `${me.name}, the player on file` });
+    svgEl(svg, "text", { x: C + 15, y: CY + 18, class: "map-label" }).textContent = short(me.name);
+    $("near").innerHTML = others.slice(0, 10).map((o, i) => {
+      const sim = twinSim.has(o.p.id) ? twinSim.get(o.p.id) : simFromDist(o.d, q);
+      return `<li><button type="button" data-open="${o.p.id}"><span class="n">${i + 1}</span><span>${esc(o.p.name)}<span class="t">${esc(o.p.role)}, ${esc(o.p.team)}, ${esc(o.p.season)}</span></span><span class="s num">${sim}%</span></button></li>`;
+    }).join("");
+  }
+
+  // ---- Render ---------------------------------------------------------------
+  function render() {
+    for (const b of document.querySelectorAll(".views button")) b.setAttribute("aria-current", b.dataset.view === state.view ? "page" : "false");
+    $("view-file").hidden = state.view !== "file";
+    $("view-cmp").hidden = state.view !== "cmp";
+    if (state.view === "cmp") return renderCompare();
+    const g = groups[state.group];
+    const me = g.byId.get(state.id);
+    const isGk = state.group === "goalkeeper";
+    const profile = isGk ? "goalkeeper" : state.mode === "position" ? g.roleProfile[me.role] : "all-round";
+    const layout = g.areas[me.role];
+    const twins = g.twins[state.level][profile][me.id];
+    const cast = [me, ...twins.map(t => g.byId.get(t.id))];
+    const cmp = Math.min(state.cmp, twins.length - 1), tw = cast[cmp + 1], t = twins[cmp];
+    const feats = g.features[profile];
+
+    // controls
+    for (const b of document.querySelectorAll("#mode-seg button")) { b.disabled = isGk; b.setAttribute("aria-pressed", String(!isGk && b.dataset.mode === state.mode)); }
+    for (const b of document.querySelectorAll("#view-file .pref-seg button")) { b.disabled = isGk; b.setAttribute("aria-pressed", String(!isGk && b.dataset.level === state.level)); }
+    $("gk-note").hidden = !isGk;
+    $("q").value = `${me.name} (${me.season})`;
+
+    // file card
+    $("tab").innerHTML = `${esc(me.role)}${me.roleSource === "Model" ? ` <span class="est" title="Not listed by Sofascore: role estimated from his stats (${Math.round(me.roleConfidence * 100)}% confidence)">estimated</span>` : ""}`;
+    $("name").textContent = me.name;
+    $("club").textContent = `${me.team}, ${me.league}, ${me.season}`;
+    const facts = [[me.rating.toFixed(2), "Average rating"], [me.minutes.toLocaleString("en"), "Minutes"], [`${me.apps}`, `Apps, ${me.starts} starts`]];
+    if (!isGk) facts.push([me.goals, "Goals"], [me.assists, "Assists"], [Math.round(me.minutes / Math.max(me.apps, 1)), "Minutes per app"]);
+    $("facts").innerHTML = facts.map(([v, l]) => `<div class="fact"><b>${v}</b><span>${l}</span></div>`).join("");
+    $("matches").innerHTML = twins.map((x, i) => {
+      const p = cast[i + 1];
+      return `<div class="match" style="--c: var(${SERIES[i + 1]})" aria-current="${i === cmp}">
+        <button type="button" class="pick" data-cmp="${i}" aria-pressed="${i === cmp}" aria-label="Compare with ${esc(p.name)}, ${x.similarity}% similar">
+          <span class="rk">${i + 1}</span><span class="nm">${esc(p.name)}</span>
+          <span class="pc num">${x.similarity}<small>%</small></span>
+          <span class="sub">${esc(p.role)}, ${esc(p.team)}, ${esc(p.season)}</span>
+        </button>
+        <button type="button" class="go" data-open="${p.id}" title="Open ${esc(p.name)}'s file">Open file</button>
+      </div>`;
+    }).join("");
+
+    // head-to-head
+    const areaIdx = a => layout.find(([name]) => name === a)[1];
+    const areaScore = (p, a) => { const js = areaIdx(a); return Math.round(js.reduce((s, j) => s + g.pct(j, p.v[j]), 0) / js.length); };
+    const names = layout.map(([a]) => a);
+    const scoresBy = cast.map(p => names.map(a => areaScore(p, a)));
+    const pairRows = idxs => `<div class="hd"></div><div class="hd v">${esc(short(me.name))}</div><div class="hd v">${esc(short(tw.name))}</div>` + idxs.map(f => {
+      const label = feats[f], j = g.statIndex.get(label);
+      if (j === undefined) return `<div>${esc(label)}</div><div class="v"></div><div class="v"></div>`;
+      const s = g.stats[j];
+      return `<div>${esc(label)}</div><div class="v me num">${fmt(me.v[j], s.unit)}</div><div class="v tw num">${fmt(tw.v[j], s.unit)}</div>`;
+    }).join("");
+    $("h2h").style.setProperty("--c", `var(${SERIES[cmp + 1]})`);
+    $("h2h").innerHTML = `
+      <div class="h2h-head">
+        <div>
+          <h2><span class="me">${esc(me.name)} <small class="yr">${esc(me.season)}</small></span> and <span class="tw">${esc(tw.name)} <small class="yr">${esc(tw.season)}</small></span></h2>
+          <p>Match ${cmp + 1} of 3: ${esc(tw.role.toLowerCase())} at ${esc(tw.team)}, ${tw.minutes.toLocaleString("en")} minutes. Closer than ${t.similarity}% of all player pairs.</p>
+        </div>
+        <div class="stamp num" title="Closer than ${t.similarity}% of all player pairs"><b>${t.similarity}%</b><span>similar</span></div>
+      </div>
+      <div class="h2h-body">
+        <div class="radar" id="radar"></div>
+        <div class="facts-list">
+          <h3>Where they match</h3><div class="pairs">${pairRows(t.alike)}</div>
+          <h3>Where they differ</h3><div class="pairs">${pairRows(t.different)}</div>
+        </div>
+      </div>
+      <div class="key">
+        <span style="--c: var(--me)"><i></i>${esc(me.name)} ${esc(me.season)}</span>
+        <span style="--c: var(${SERIES[cmp + 1]})"><i></i>${esc(tw.name)} ${esc(tw.season)}</span>
+        ${twins.length > 1 ? `<span><i class="dash"></i>Other matches</span>` : ""}
+      </div>
+      <p class="matched"><button type="button" class="link-btn" data-compare="${me.id}~${tw.id}">See every metric for these two</button></p>
+      <p class="matched">${isGk ? `Matched on ${feats.length} goalkeeper stats` : `Matched on ${state.mode === "position" ? `${me.role.toLowerCase()} stats` : "all-round stats"} (${feats.length})`}: ${esc(feats.join(", "))}.${isGk ? "" : ` Same-role preference: ${state.level.toLowerCase()}.`}</p>`;
+    $("radar").appendChild(radar(names, scoresBy, cast, cmp));
+
+    // stat sheet
+    const others = [1, 2, 3].filter(k => k !== cmp + 1 && cast[k]);
+    $("areas").innerHTML = layout.map(([a, js]) => {
+      const rows = js.map(j => {
+        const s = g.stats[j];
+        const ticks = others.map(k => { const pk = g.pct(j, cast[k].v[j]); return `<span class="o" style="--c: var(${SERIES[k]}); left: calc(${pk}% - 1px)" data-tip="${esc(cast[k].name)}: ${fmt(cast[k].v[j], s.unit)}, ${ord(pk)} percentile"></span>`; }).join("");
+        return statRow(g, j, me, tw, SERIES[cmp + 1], ticks);
+      }).join("");
+      return `<section class="panel area">
+        <div class="area-head">
+          <div class="s me">${esc(short(me.name))} <b class="num">${areaScore(me, a)}</b></div>
+          <h3>${esc(a)}</h3>
+          <div class="s tw" style="--c: var(${SERIES[cmp + 1]})"><b class="num">${areaScore(tw, a)}</b> ${esc(short(tw.name))}</div>
+        </div>${rows}</section>`;
+    }).join("");
+
+    renderMap(g, profile, me, twins);
+
+    $("m-how").textContent = isGk
+      ? `Each goalkeeper is a point in space built from ${feats.length} stats, each scaled to a z-score. Matches are his nearest neighbours. Similarity says how close a pair is compared with every other pair of goalkeepers.`
+      : `Each player is a point in space built from the ${feats.length} stats of ${state.mode === "position" ? "his role" : "the all-round set"}, each scaled to a z-score across all outfield players, three of them about where he plays (share of passes in the opposition half, crosses as a share of passes, offsides). Distance is a 50/50 blend of plain and Mahalanobis distance, so stats that move together, like shots and xG, are not fully counted twice. Matches can play any role; with the same-role preference at ${state.level.toLowerCase()}, a player from another role gets a penalty of ${LEVELS[state.level]} (half for a neighbouring role), combined with the stats distance d as √(d² + penalty²). Two random players are about 4.4 apart. Similarity: 90% means closer than 90% of all pairs.`;
+  }
+
+  // ---- Compare page ----------------------------------------------------------
+  function renderCompare() {
+    const ga = groupOf(state.a), gb = groupOf(state.b);
+    const a = groups[ga].byId.get(state.a), b = groups[gb].byId.get(state.b);
+    $("qa").value = `${a.name} (${a.season})`; $("qb").value = `${b.name} (${b.season})`;
+    for (const btn of document.querySelectorAll("#sort-seg button")) btn.setAttribute("aria-pressed", String(btn.dataset.sort === state.sort));
+    const sameGroup = ga === gb, isGk = ga === "goalkeeper";
+    for (const btn of document.querySelectorAll("#view-cmp .pref-seg button")) { btn.disabled = !sameGroup || isGk; btn.setAttribute("aria-pressed", String(sameGroup && !isGk && btn.dataset.level === state.level)); }
+    if (!sameGroup) {
+      $("cmp-head").innerHTML = `<p class="cmp-msg">${esc(a.name)} is ${ga === "goalkeeper" ? "a goalkeeper" : "an outfield player"} and ${esc(b.name)} is ${gb === "goalkeeper" ? "a goalkeeper" : "an outfield player"}. They are measured on different stats, so pick two outfield players or two goalkeepers.</p>`;
+      $("cmp-areas").innerHTML = ""; $("cmp-note").textContent = "";
+      return;
+    }
+    const g = groups[ga];
+    if (state.a === state.b) {
+      $("cmp-head").innerHTML = `<p class="cmp-msg">Both sides show ${esc(a.name)}. Pick a different second player.</p>`;
+      $("cmp-areas").innerHTML = ""; $("cmp-note").textContent = "";
+      return;
+    }
+    // similarity on each relevant set of stats
+    const sets = isGk ? [["goalkeeper stats", "goalkeeper"]]
+      : [...new Map([[`${a.role.toLowerCase()} stats`, g.roleProfile[a.role]], [`${b.role.toLowerCase()} stats`, g.roleProfile[b.role]], ["all-round stats", "all-round"]])];
+    const sims = sets.map(([label, prof]) => [label, pairSimilarity(g, prof, a, b)]);
+    // area scores and stat-by-stat tally
+    const cats = g.statGroups.map(([n]) => n);
+    const catScore = (p, js) => Math.round(js.reduce((s, j) => s + g.pct(j, p.v[j]), 0) / js.length);
+    const scoresBy = [a, b].map(p => g.statGroups.map(([, js]) => catScore(p, js)));
+    let leadA = 0, leadB = 0, level = 0;
+    for (let j = 0; j < g.stats.length; j++) { const pa = g.pct(j, a.v[j]), pb = g.pct(j, b.v[j]); if (pa > pb) leadA++; else if (pb > pa) leadB++; else level++; }
+    const n = g.stats.length;
+    const who = (p, cls, c) => `<div class="who ${cls}" style="--c: var(${c})">
+        <h2>${esc(p.name)}</h2>
+        <div class="club">${esc(p.season)}: ${esc(p.role)}${p.roleSource === "Model" ? " (estimated)" : ""}, ${esc(p.team)}, ${esc(p.league)}</div>
+        <div class="mini num"><span><b>${p.rating.toFixed(2)}</b>Rating</span><span><b>${p.minutes.toLocaleString("en")}</b>Minutes</span>${isGk ? "" : `<span><b>${p.goals}</b>Goals</span><span><b>${p.assists}</b>Assists</span>`}</div>
+        <button type="button" class="link-btn" data-open="${p.id}" style="margin-top: 12px">Open ${esc(short(p.name))}'s file</button>
+      </div>`;
+    $("cmp-head").style.setProperty("--c", "var(--t1)");
+    $("cmp-head").innerHTML = `
+      <div class="duo">
+        ${who(a, "a", "--me")}
+        <div class="sims">
+          <div class="stamp num" title="Similarity on ${esc(sims[0][0])}"><b>${sims[0][1]}%</b><span>similar</span></div>
+          <ul>${sims.map(([label, v]) => `<li><b class="num">${v}%</b> on ${esc(label)}</li>`).join("")}</ul>
+        </div>
+        ${who(b, "b", "--t1")}
+      </div>
+      <div class="cmp-body">
+        <div class="radar" id="cmp-radar"></div>
+        <div class="leads">
+          <p>Across all ${n} metrics, compared by percentile:</p>
+          <div class="tally" aria-hidden="true"><i style="width:${leadA / n * 100}%; background: var(--me)"></i><i style="width:${level / n * 100}%"></i><i style="width:${leadB / n * 100}%; background: var(--t1)"></i></div>
+          <div class="tally-k num"><span style="color: var(--me)">${esc(short(a.name))} ahead on ${leadA}</span>${level ? `<span style="color: var(--ink-3)">level on ${level}</span>` : ""}<span style="color: var(--t1)">${esc(short(b.name))} ahead on ${leadB}</span></div>
+          <p style="margin-top: 16px">Similarity says how close the pair is compared with every other pair of ${isGk ? "goalkeepers" : "outfield players"}${isGk ? "" : `, with the same-role preference at ${state.level.toLowerCase()}`}: 90% means closer than 90% of all pairs. "Ahead" means a better percentile; for stats where less is better, such as possession lost, fewer counts as ahead.</p>
+        </div>
+      </div>`;
+    $("cmp-radar").appendChild(radar(cats, scoresBy, [a, b], 0));
+    // every metric
+    $("cmp-note").textContent = `Per 90 minutes unless marked. Bars show the percentile among all ${isGk ? "goalkeepers" : "outfield players"}; the line marks the median.`;
+    if (state.sort === "gap") {
+      const order = g.stats.map((_, j) => j).sort((x, y) => Math.abs(g.pct(y, a.v[y]) - g.pct(y, b.v[y])) - Math.abs(g.pct(x, a.v[x]) - g.pct(x, b.v[x])));
+      $("cmp-areas").innerHTML = `<section class="panel area">
+        <div class="area-head"><div class="s me">${esc(short(a.name))}</div><h3>All metrics, biggest gaps first</h3><div class="s tw" style="--c: var(--t1)">${esc(short(b.name))}</div></div>
+        ${order.map(j => statRow(g, j, a, b, "--t1")).join("")}</section>`;
+    } else {
+      $("cmp-areas").innerHTML = g.statGroups.map(([area, js], i) => `<section class="panel area">
+        <div class="area-head">
+          <div class="s me">${esc(short(a.name))} <b class="num">${scoresBy[0][i]}</b></div>
+          <h3>${esc(area)}</h3>
+          <div class="s tw" style="--c: var(--t1)"><b class="num">${scoresBy[1][i]}</b> ${esc(short(b.name))}</div>
+        </div>${js.map(j => statRow(g, j, a, b, "--t1")).join("")}</section>`).join("");
+    }
+  }
+
+  const setHash = h => { if (location.hash !== h) { try { history.replaceState(null, "", h); } catch (e) { location.hash = h.slice(1); } } };
+  const toTop = () => window.scrollTo({ top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+
+  function open(id, push = true) {
+    const group = groupOf(id);
+    if (!group) return;
+    state.view = "file"; state.id = id; state.group = group; state.cmp = 0;
+    render();
+    if (push) setHash("#p" + id);
+    toTop();
+  }
+
+  function openCompare(a, b, push = true) {
+    if (!groupOf(a) || !groupOf(b)) return;
+    state.view = "cmp"; state.a = a; state.b = b;
+    render();
+    if (push) setHash(`#c${a}~${b}`);
+    toTop();
+  }
+
+  function defaultPartner(id) {
+    // a sensible second player: the first match on the player file
+    const g = groups[groupOf(id)], p = g.byId.get(id);
+    const prof = g.key === "goalkeeper" ? "goalkeeper" : g.roleProfile[p.role];
+    return g.twins[state.level][prof][id][0].id;
+  }
+
+  // ---- Search with suggestions ---------------------------------------------
+  function makeSearch(input, list, onPick) {
+    let matches = [], active = -1;
+    const close = () => { list.hidden = true; input.setAttribute("aria-expanded", "false"); };
+    const show = () => {
+      const term = fold(input.value.trim());
+      if (!term) return close();
+      matches = all.filter(([p]) => fold(p.name).includes(term) || fold(p.team).includes(term))
+        .sort((a, b) => (fold(a[0].name).startsWith(term) ? 0 : 1) - (fold(b[0].name).startsWith(term) ? 0 : 1) || b[0].rating - a[0].rating)
+        .slice(0, 12);
+      active = matches.length ? 0 : -1;
+      list.innerHTML = matches.length
+        ? matches.map(([p], i) => `<li role="option" data-id="${p.id}" aria-selected="${i === active}"><span>${esc(p.name)}</span><span class="meta">${esc(p.season)}, ${esc(p.role)}, ${esc(p.team)}</span></li>`).join("")
+        : `<li class="empty">No player matches “${esc(input.value)}”. The file covers the top 200 per league with 900+ minutes.</li>`;
+      list.hidden = false; input.setAttribute("aria-expanded", "true");
+    };
+    const highlight = () => [...list.children].forEach((li, i) => li.setAttribute("aria-selected", String(i === active)));
+    input.addEventListener("input", show);
+    input.addEventListener("focus", () => input.select());
+    input.addEventListener("keydown", e => {
+      if (list.hidden) return;
+      if (e.key === "ArrowDown") { active = Math.min(active + 1, matches.length - 1); highlight(); e.preventDefault(); }
+      else if (e.key === "ArrowUp") { active = Math.max(active - 1, 0); highlight(); e.preventDefault(); }
+      else if (e.key === "Enter" && active >= 0) { close(); onPick(matches[active][0].id); input.blur(); e.preventDefault(); }
+      else if (e.key === "Escape") close();
+    });
+    list.addEventListener("mousedown", e => { const li = e.target.closest("li[data-id]"); if (li) { e.preventDefault(); close(); onPick(li.dataset.id); input.blur(); } });
+    document.addEventListener("click", e => { if (!input.parentElement.contains(e.target)) close(); });
+  }
+  makeSearch($("q"), $("suggest"), id => open(id));
+  makeSearch($("qa"), $("sa"), id => openCompare(id, state.b));
+  makeSearch($("qb"), $("sb"), id => openCompare(state.a, id));
+
+  // ---- Controls and clicks ----------------------------------------------------
+  for (const b of document.querySelectorAll("#mode-seg button")) b.addEventListener("click", () => { state.mode = b.dataset.mode; state.cmp = 0; render(); });
+  for (const b of document.querySelectorAll(".pref-seg button")) b.addEventListener("click", () => { state.level = b.dataset.level; state.cmp = 0; render(); });
+  for (const b of document.querySelectorAll("#sort-seg button")) b.addEventListener("click", () => { state.sort = b.dataset.sort; render(); });
+  for (const b of document.querySelectorAll(".views button")) b.addEventListener("click", () => {
+    if (b.dataset.view === "file") open(state.id || state.a);
+    else { const a = state.a || state.id; openCompare(a, state.b && state.b !== a ? state.b : defaultPartner(a)); }
+  });
+  $("swap").addEventListener("click", () => openCompare(state.b, state.a));
+  $("cmp-any").addEventListener("click", () => openCompare(state.id, state.b && state.b !== state.id ? state.b : defaultPartner(state.id)));
+  document.addEventListener("click", e => {
+    const pick = e.target.closest("[data-cmp]");
+    if (pick) { state.cmp = +pick.dataset.cmp; render(); return; }
+    const c = e.target.closest("[data-compare]");
+    if (c) { const [a, b] = c.dataset.compare.split("~"); openCompare(a, b); return; }
+    const o = e.target.closest("[data-open]");
+    if (o) open(o.dataset.open);
+  });
+  mapN.addEventListener("input", () => render());
+  mapHl.addEventListener("change", () => render());
+
+  // ---- Tooltip --------------------------------------------------------------
+  const tip = $("tip");
+  document.addEventListener("mousemove", e => {
+    const t = e.target.closest("[data-tip]");
+    if (!t) { tip.hidden = true; return; }
+    tip.textContent = t.dataset.tip; tip.hidden = false;
+    const x = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8), y = e.clientY + 16 + tip.offsetHeight > innerHeight ? e.clientY - tip.offsetHeight - 10 : e.clientY + 16;
+    tip.style.left = x + "px"; tip.style.top = y + "px";
+  });
+
+  // ---- Start ----------------------------------------------------------------
+  const route = () => {
+    const c = location.hash.match(/^#c([\w-]+)~([\w-]+)$/);
+    if (c && groupOf(c[1]) && groupOf(c[2])) { state.id = c[1]; state.group = groupOf(c[1]); openCompare(c[1], c[2], false); return true; }
+    const p = location.hash.match(/^#p([\w-]+)$/);
+    if (p && groupOf(p[1])) { open(p[1], false); return true; }
+    return false;
+  };
+  window.addEventListener("hashchange", route);
+  if (!route()) open((all.find(([p]) => p.name === "Pedri" && p.season === DATA.seasons[0]) || all[0])[0].id, false);
+})();
+</script>
+</body>
+</html>
